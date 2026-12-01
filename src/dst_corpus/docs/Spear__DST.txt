@@ -1,0 +1,27 @@
+Spear (Don't Starve Together)
+
+Spear
+Description: "Use the pointy end."
+Damage: 34
+Equipable: Equip slot hud
+Durability: 150 Uses
+Stack: Does not stack
+Dropped by: Ornate Chest
+Ingredient1: Twigs ×2 Rope ×1 Flint ×1
+Filters: 
+Tier: Science Machine
+Spawn code: "spear"
+
+The Spear is a Melee Weapon found in the Weapons Filter . It requires 1 Flint , 1 Rope , and 2 Twigs to craft and a Science Machine to prototype.
+
+The Spear's Durability allows for 150 hits, meaning each hit will reduce it by 0.66%.
+
+## Usage
+
+Spear | Blue Gem | Prestihatitator | Ice Staff
+
+Spear | Nightmare Fuel | × 2 | Red Gem | Shadow Manipulator | Fire Staff
+
+Spear | × 2 | Boards | × 5 | Tentacle Spots | Alchemy Engine | Merm Flort-ifications | Wurt
+
+Spear | × 1 | Flint | × 2 | Alchemy Engine | Fencing Sword

@@ -1,0 +1,78 @@
+Day-Night Cycle (Don't Starve Together)
+
+Harp Statue | This article is incomplete because it lacks SW, HAM and DST specific info, as well as still lacking some ROG info. . Please help to improve the article , or discuss the issue with the community on the talk page according to the talk page etiquette or on our Discord.
+
+A full day in-game lasts for 8 real-time minutes by default (split into sixteen 30-second segments). After this time, the day counter will increase. The day consists of 3 phases: Day, Dusk, and Night.
+
+## Day
+
+The Day phase is the brightest and is represented by the yellow segments of the clock in the top-right corner of the screen. The Day phase is generally the safest phase of the day and also the time when most Animals are active. Most Monsters, like Spiders and Spider Warriors , sleep during the Day. Neutral and passive mobs, including Pigmen , roam outside their houses until dusk. Merms , an aggressive mob, are less active during the Day phase, and this is the only time Red Mushrooms sprout up to be picked. Crops in Farms are only grown in daylight.
+
+## Dusk
+
+The Dusk phase is shown by red segments on the clock and is the part of the day when the sun is setting and the world becomes darker, although a light source is not yet required. At Dusk, Bees , Butterflies , Frogs , Gobblers , Pigs/Bores, Ballphins, Rabbits , and Tallbirds all return to their homes until morning. Spiders and Mosquitoes become active at this time while Beefalo move closer together as a herd. Merms are much more active at Dusk than any other phase. Bunnymen will also come out of their houses during this phase and stay out until daybreak. Pigs who are trapped outside at Dusk will panic and run around searching for light. The temperature begins to drop as well, and Green Mushrooms sprout to be picked. Dusk drains an average character's Sanity by 5/minute. If harvested, Mandrakes will dance around and mock the player as well as follow until the break of dawn. Elder Mandrakes will also be active and stay out until dawn.
+
+## Night
+
+The Night phase is represented by dark blue segments on the clock. When Night falls, the world quickly becomes completely dark and a light source is necessary. Most neutral and passive mobs still outside go to sleep on the spot. Redbirds , Snowbirds , and Crows who do not take flight before night comes settle down to sleep. Most aggressive mobs continue to be active at night. A light source is required during this phase not only to see, but also because Charlie will attack in complete darkness. Also, in total darkness, the character cannot interact with anything (they can still place Campfires and Fire Pits down, provided they aren't obstructed by terrain), and Sanity drains at a rate of 50/minute. While close to an active light source, sanity drains at 5/minute. Night is the coldest phase and the time when Blue Mushrooms , the rarest of the three mushrooms and a potent healing item, may be picked.
+
+## Mob Behavior
+
+Surface mobs not listed here have the same behavior throughout the day, despite the phase.
+
+Mob: Butterfly Summer; Day: Spawns from flower , and flies around aimlessly.; Dusk: Retreats to nearest flower and despawns. Keeps flying aimlessly if there are no flowers nearby.; Night: Retreats to nearest flower and despawns if released from player. Keeps flying aimlessly if there are no flowers nearby.
+Mob: Butterfly Winter; Day: Doesn't spawn from flowers. Retreats to nearest flower and despawns if released from player. Keeps flying aimlessly if there are no flowers nearby.; Dusk: Retreats to nearest flower and despawns if released from player. Keeps flying aimlessly if there are no flowers nearby.; Night: Retreats to nearest flower and despawns if released from player. Keeps flying aimlessly if there are no flowers nearby.
+Mob: Bee Summer; Day: Leaves the hive to gather honey from nearby flowers.; Dusk: Heads back into hive. Continue to pollinate any flowers, evil or not, if stuck outside.; Night: Stays inside hive or fall asleep if homeless.
+Mob: Bee Winter; Day: Stays inside hive unless provoked. Continue to pollinate any flowers, if stuck outside.; Dusk: Stay inside hive unless provoked. Continue to pollinate any flowers, if stuck outside.; Night: Stays inside hive unless provoked. Any and all bees stuck outside will fall asleep.
+Mob: Killer Bee; Day: Leaves Bee Hive only when hive or bees are attacked. Leaves Killer Bee Hive when player is nearby or hive is attacked.; Dusk: Heads back to hive. Flies aimlessly if stuck outside.; Night: Stays inside hive or fall asleep if homeless.
+Mob: Mosquito Summer; Day: Stays inside Pond . Flies aimlessly if released from player.; Dusk: Leaves pond and fly near it.; Night: Keeps flying near pond.
+Mob: Mosquito Winter; Day: Stays inside frozen pond. Flies aimlessly if released from player.; Dusk: Stays inside frozen pond. Flies aimlessly if released from player.; Night: Stays inside frozen pond. Flies aimlessly if released from player.
+Mob: Crow Redbird Summer Only Snowbird Winter Only; Day: Occasionally lands on the ground. Mobs that get near will scare a bird into taking flight.; Dusk: Continues to fly and land.; Night: Takes flight, though sometimes a bird left on the ground will go to sleep. It won't wake up when other creatures get near. Birds in Birdcages go to sleep unless the player offers them something.
+Mob: Gobbler; Day: Spawns from Berry Bush . Wanders around looking for berries.; Dusk: Runs to nearest Berry Bush to hide. Wanders aimlessly if no bushes are nearby.; Night: Falls asleep if no bushes are nearby.
+Mob: Rabbit Rabbit Winter Only; Day: Leaves hole to wander.; Dusk: Retreats to hole. Wanders aimlessly if left outside.; Night: Falls asleep if left outside.
+Mob: Mandrake; Day: Dies instantly when picked. When picked the dusk/night before, it replants itself.; Dusk: Becomes a follower when picked.; Night: Becomes a follower when picked. If done already, continues to follow until the next day.
+
+Mob: Frog Summer; Day: Comes out of pond and roams near it.; Dusk: Goes back inside pond. Stays idle if no pond is nearby.; Night: Stays inside pond. Stays idle if no pond is nearby.
+Mob: Frog Winter; Day: Stays inside frozen pond. Roams around if left outside.; Dusk: Stays inside frozen pond. Stays idle if left outside.; Night: Stays inside frozen pond. Stays idle if left outside.
+Mob: Beefalo Baby Beefalo; Day: Roams around, generally in a savannah biome.; Dusk: Beefalo huddle together.; Night: Beefalo fall asleep. Babies roam near their parents.
+Mob: Tallbird; Day: Roams around its nest .; Dusk: Returns to nest to sleep.; Night: Keeps sleeping in nest.
+Mob: Smallbird Smallish Tallbird; Day: Follows the player. Only if hatched from a Tallbird Egg.; Dusk: Keeps following the player.; Night: Falls asleep if player is not moving away from it, otherwise keeps following the player.
+Mob: Pengull Winter Only; Day: Can spawn from the ocean . Walks toward its nesting ground, if not already on it, otherwise roams around the nesting ground.; Dusk: Can spawn from the ocean. Walks toward its nesting ground, if not already on it, otherwise roams around the nesting ground.; Night: Can spawn from the ocean. Falls asleep.
+Mob: Hound Blue Hound Winter Only Red Hound Summer Only; Day: Wanders around looking for things to attack.; Dusk: Keeps wandering around looking for things to attack.; Night: Falls asleep if there are no things around to attack.
+Mob: Krampus; Day: Wanders around looking for things to steal. Hops into his sack after a while.; Dusk: Keeps wandering around looking for things to steal. Hops into his sack after a while.; Night: Falls asleep.
+Mob: MacTusk WeeTusk Winter Only; Day: Roams around the landscape.; Dusk: Returns to Walrus Camp .; Night: Stays inside Igloo or falls asleep if left outside.
+Mob: Pig; Day: Wanders around and away from home.; Dusk: Returns to home. When following or homeless, they become anxious when there's no light source but gather around one.; Night: They enter their houses. Following Pigs will fall asleep unless they are threatened by hostile mobs. Shivers instead of sleeping if current season is Winter. Will search for light source.
+Mob: Merm; Day: Only one comes out to wander around the Rundown House. All Merms come out if one is attacked.; Dusk: All come out and wander around.; Night: All continue wandering.
+Mob: Bunnyman; Day: Stays inside their hutch or fall asleep if stuck outside.; Dusk: Leaves to wander around and away from home.; Night: Continues wandering.
+Mob: Spider Warrior; Day: Hide in their Spider Den and comes out only when creatures step on a web.; Dusk: Exit their nests and wander a short distance away, looking for food.; Night: They continue wandering around their base.
+Mob: Treeguard Summer; Day: Can spawn from Evergreen . Roams around aimlessly if neutral.; Dusk: Can spawn from Evergreen. Roams around aimlessly if neutral.; Night: Can spawn from Evergreen. Falls asleep if neutral.
+
+Mob: Spider Queen Summer; Day: Can spawn from Spider Den . Roams around aimlessly if neutral.; Dusk: Can spawn from Spider Den. Roams around aimlessly if neutral.; Night: Can spawn from Spider Den. Falls asleep if neutral.
+
+## Seasons
+
+Note: This section relates to Sandbox/Survival mode only.
+
+The amount of daylight varies throughout the game. In mid- Summer (starting around Day 3) the Day phase is more than half of the total clock, while Night lasts only 2 segments. In Winter , Night is about 1/3 of the clock and Dusk nearly half. One complete cycle of the seasons lasts 36 days; 20 Summer and 16 Winter. Below is a chart showing the amount of each phase throughout the seasons:
+
+## Caves
+
+Caves have a unique Day-Night Cycle. Time doesn't pass the same as it does on the surface, but there's still a Day-Night cycle. The only way to tell which phase the Day-Night Cycle is at is from the natural shafts of light, and mushrooms that are pickable. The lighted area becomes more narrow with each phase until darkness engulfs the area at night. The player still loses sanity as if it were night despite the phase. Mob activity during the phases is the same as on the surface. Naturally, Seasons do not impact caves with day length (as there is no day) or temperature. Players who are freezing from the cold warm up as soon as they go underground.
+
+Trees , Saplings , Grass , and Berry Bushes grow as they do on the surface, but the player is blind to the passage of time while underground. Crops will only grow if they are near a light source, though they can still grow with the help of fertilizer.
+
+In Don't Starve Together, the caves share the same day-night cycle as the surface, and are in sync with eachother. This also applies to the ruins as they exist in the same layer as the caves. All other mechanics are the same as in singleplayer.
+
+## Ruins
+
+The Ruins have their own cycle called the Nightmare Cycle , with a full one being much longer than a Day-Night Cycle on the surface. As with Caves, the Ruins are still considered as being in permanent night, and mob activity abides to the night phase.
+
+The phases in the Nightmare Cycle are signaled by the Ancient Statues , Nightmare Lights , Splumonkeys , and Runic Turf changing appearance and behavior, among other things.
+
+## Downloadable Content
+
+In the Reign of Giants DLC, The number of segments per phase changes drastically from the vanilla game depending on season. Also, during the full moon, the moon will give enough light to walk around. When it rains on the Surface World , it rains inside the Caves as well. Caves can now only partially protect the player from overheating/freezing.
+
+In the Shipwrecked DLC, the number of segments per phase differs a lot from vanilla game and Reign of Giants . Full moon effects are also present.
+
+In the Hamlet DLC, when being in any interior , there is no loss of sanity in the Dusk or Night phase. The full moon effect is also present.

@@ -1,0 +1,62 @@
+Bee Queen (Don't Starve Together)
+
+Bee Queen
+Health: 22500
+Walking Speed: 5.6
+Special Ability: Spawns and boosts Grumble Bees. Leaves a slowing trail of honey.
+Drops: Honey ×3-4, Honeycomb ×1-2, Stinger ×1, Royal Jelly ×6-7, Bee Queen Crown , Blueprint (rare) for Bundling Wrap , Sketch for Bee Queen Figure
+Damage: 60 (to players) (45 Wigfrid ) 120 (to mobs)
+Attack Period: 2
+Attack Range: 4
+Ice staff: 4
+Sleep dart: 4
+Spawns From: Gigantic Beehive
+Spawn code: "beequeen"
+
+The Bee Queen is a Boss Monster exclusive to Don't Starve Together , introduced in A New Reign . She has the appearance of a gigantic Bee with two large wings, a stinger, black and yellow stripes on her thorax and a beehive on her abdomen. The Bee Queen is spawned after a Gigantic Beehive is Hammered sufficiently. She will emerge from the hive, leaving a honey blotch behind. She immediately spawns Grumble Bees , and will auto-target any player that approaches.
+
+If left alone long enough without being attacked, the Bee Queen will return to her patch and replant herself. The Gigantic Beehive can be immediately hammered again to respawn her.
+
+Upon death, the Bee Queen drops 3-4 Honey , 1-2 Honeycomb , 1 Stinger , 6-7 Royal Jelly , a Bee Queen Crown , and the rare Blueprint for Bundling Wraps .
+
+The Bee Queen deals 10 more damage to Walter due to his allergy to bees.
+
+## Behavior
+
+She attacks by initially spawning 4-5 Grumble Bees at a time. Grumble Bees attack the player, with the Bee Queen in pursuit. In close range, the Bee Queen can stab the player with her stinger, dealing 60 damage. Since she is considered a bee, the damage she deals is reduced by a Beekeeper Hat .
+
+The amount of Grumble Bees she spawns will increase as her health decreases, reaching up to 8 at a time in the second half of the fight. She will additionally start boosting her minions by screeching. Boosted Grumble Bees attack much faster and are challenging to kite in larger groups.
+
+At 100% to 75% health (22500 to 16875 hp), she spawns a first batch of Grumble Bees. During this part of the fight, only 3 to 6 bees can be present at a time (unless the Bee Queen strays too far from her current bees). Between 75% to 50% health (16875 to 11250 hp), she will spawn another batch of bees, increasing the number of grumble bees to 6 to 9. From 50% to 25% health (11250 to 5625 hp), she will begin screeching. The screeches in this phase usually don't happen so frequently, appearing to be around 30 seconds. The number of minion bees still stays at 6-9. Below 25% health (5625 to 0 hp), she will screech almost constantly, with a time of around 5 seconds before each bout. She will attempt to melee the player with her stinger more frequently while screeching, and the number of minion bees stays at 6-9.
+
+Below is the number of hits it takes with each weapon to kill a Bee Queen when playing with characters with a default damage modifier. The Weather Pain , Brightshade Staff , and Bee Mine are not included due to their random natures. This table does not take into account the damage bonus gained from characters with a lunar or shadow affinity . It also does not take into account the 40% damage bonus Wendy gets from attacking the same mob as Abigail , Wanda's damage bonus with Shadow weapons (except for the Alarming Clock , which does accurately reflect that bonus), or Wolfgang's damage multiplier when he isn't mighty .
+
+It takes 4 blasts with an Ice Staff to freeze Bee Queen, and 4 Sleep Darts to put it to sleep.
+
+## Strategy
+
+One of the most common, yet also very resource expensive tactics used to defeat the Bee Queen, is to construct around 20-30 Rabbit Hutches . The player(s) can construct them near the Gigantic Beehive so that the Bunnymen can engage on Bee Queen's awakening. The player should equip them with at least 15 Beekeeper Hats to significantly reduce the damage they are going to take. The Bunnymen will help take out the Grumble Bee minions allowing for the attackers to take focus on the Bee Queen herself. If using this tactic, one must be sure to bring healing items that are not meat , such as Blue Caps , as otherwise the Bunnymen are going to attack the players with said items in the inventory.
+
+A more classic and simple way to deal with the Bee Queen is to use two or more Pan Flutes along with a classic equipment to sleep the Bee Queen and the Grumble Bees when enraged, and then completely focus on the main target while landing hits. This method is particularly effective in cases where there are several players that can sustain the fight fairly easily dealing heavy damage per second, especially for characters specialized in combat, such as Wolfgang or Wigfrid .
+
+Another strategy involves summoning a group of Clockwork Bishops near the Bee Queen Hive by hammering Bishop Figures during a Full Moon . This strategy can be especially effective for WX-78 players who have mastered the Gamma Circuits Tinkering I Insight and equipped the Chessmaster Circuit , making the Bishops neutral toward them. Other characters can use a Pan Flute , Sleepytime Stories , or another method of putting the Bishops to sleep long enough to summon the Bee Queen and move away.
+
+If a player is playing as Wendy , Abigail's area attack can deal with the Grumble Bees effectively. The player might want to use the Nightshade Nostrum elixir (crafted exclusively by Wendy) on Abigail or fight during night, preferably during Winter , if the player wishes to use other elixirs and retain Abigail's damage. Wendy players should be careful to heal Abigail throughout the fight while earning time to deal damage to the main target.
+
+If a player is playing Wormwood , Bramble Husks are similarly effective against the Grumble Bees , and have the same armor stats as a Log Suit . Wormwood's ability to make Living Logs makes them relatively easy to produce in bulk, allowing everyone in the fighting party to have access to them to deal large amounts of recoil damage. His ability to create sleep cloud from eating Moon Shroom with Moon Shroom Cloud skill makes it easier to control the Grumble Bees from overwhelming.
+
+If a player chooses to play Walter, it is best to have a Slingshot with a Thulecite Slingshot Frame (from his Skill Tree ) with lots of Slow-Down Rounds put on the top slot to trigger an AoE slowness effects to the Bee Queen and her minions. Use Woby to move around, and shoot her until she is defeated.
+
+With the T.I.N.G.L.E. Node the player can construct an electric barrier (with two layers) to trap the Grumble Bees and keep them from participating in the fight. From then, the player can fight the Bee Queen while tanking the damage without needing to worry about her minions.
+
+Like against other bosses, it's recommended to bring several armor pieces to mitigate most of the damage taken from both the Bee Queen and the Grumble Bees, since it can be difficult to kite in this fight in particular, hence tanking damage can be more beneficial (except for Walter). It is recommended to wear the Beekeeper Hat as it provides the same amount of defense as a Football Helmet while having more than triple the durability. In addition, the player is advised to bring a Walking Cane / Magiluminescence in order to chase the Bee Queen and/or evade Grumble Bees attacks with more ease.
+
+## Honey Trail
+
+Her attacks spawn honey at where attack location for a short amount of time that can slow players movement speed by 60%. Because of this, players should avoid going back to the same location after each dodge, instead going to a slightly different spot.
+
+She also leaves behind a trail of honey as she moves that slows down the player if they run on it, making it potentially difficult to chase her directly. The honey will eventually disperse after a short time.
+
+## Sounds
+
+The Bee Queen's battle theme.

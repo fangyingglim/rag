@@ -1,0 +1,84 @@
+Meat (Don't Starve Together)
+
+Meat
+Hunger: 25; Health: 1; Sanity Restored: -10
+Food type: Meat Food Type
+Food value: Meats × 1
+Spoil: 6 Days
+Stack: 20
+Haunt: 25% chance to turn into Monster Meat
+Description: Transmute Morsels into Meat.
+Ingredient1: Morsel ×3 ( Wilson only)
+Filters: 
+Skill: Transmute Icky I (for Wilson/Don't Starve Together ).
+Spawn code: "meat"
+
+Meat is a Food item dropped by numerous fleshy creatures( Pigs , Beefalo , Deerclops etc.) It can be used to make the Ham Bat , or as an ingredient in multiple Crock Pot Dishes . It also can be dried on a Drying Rack for 2 days to make Jerky . Its less-filling alternative is a morsel , which only provides 12.5 hunger .
+
+Meat can be crafted by Wilson if he has the " Transmute Icky I " skill.
+
+### Drop Table
+
+Mob: Bunnyman; Chance: 37.5%; Quantity: 1
+Mob: Pig Guardian Pig; Chance: 75%; Quantity: 1
+Mob: MacTusk WeeTusk Rock Lobster Teenbird Mosling Catcoon Imposing Claw Marotter; Chance: 100%; Quantity: 1
+Mob: Werepig Tallbird Volt Goat Red Gem Deer Blue Gem Deer; Chance: 100%; Quantity: 2
+Mob: Teen Beefalo; Chance: 100%; Quantity: 3
+Mob: Beefalo Ewecus Antlion; Chance: 100%; Quantity: 4
+Mob: Goose Dragonfly Crab King; Chance: 100%; Quantity: 6
+Mob: Malbatross; Chance: 100%; Quantity: 7
+Mob: Koalefant Winter Koalefant Deerclops Ancient Guardian Bearger; Chance: 100%; Quantity: 8
+
+## Cooked Meat
+
+Cooked Meat
+Hunger: 25; Health: 3; Sanity Restored: 0
+Food type: Meat Food Type
+Food value: Meats × 1
+Spoil: 10 Days
+Stack: 20
+Haunt: 25% chance to turn into Cooked Monster Meat
+Spawn code: "cookedmeat"
+
+Cooked Meat is Meat that has been cooked on a Campfire , Fire Pit , or Star . It can also be used in multiple Crock Pot recipes . Mobs that ordinarily drop Meat and die from being set on fire will drop Cooked Meat instead.
+
+## Jerky
+
+Meat
+Hunger: 25; Health: 20; Sanity Restored: 15
+Food type: Meat Food Type
+Food value: Meats × 1
+Spoil: 20 Days
+Stack: 20
+Haunt: 25% chance to turn into Monster Jerky
+Dropped by: Pirate Stash
+Spawn code: "meat_dried"
+
+Jerky is a product of drying raw Meat on the Drying Rack for two game days. Jerky has a low rate of spoilage of 20 days, and restores 25 Hunger , 20 Health , and 15 Sanity . Jerky provides the same amount of Hunger, but more Health and Sanity than its raw or cooked counterparts. Jerky can also be used in a Crock Pot as 1 Meat Food Value .
+
+Due to the fact that Jerky restores Health, Hunger and Sanity at the same time, this item can be useful for recovering from Woodie's Werebeaver transformation. The same effect can be achieved with Small Jerky , albeit, with weaker restorative properties than normal Jerky.
+
+## Usage
+
+Meat | Cooking | Cooked Meat
+
+Meat | × 1 | Drying Rack | Jerky
+
+Normal Meats | Birdcage | Egg
+
+Normal Meats | Pig King Icon | Gold Nugget
+
+Meat | × 2 | Twigs | × 2 | Pig Skin | × 1 | Alchemy Engine | Ham Bat
+
+Normal Meats | × 1 | Meats | × 2 | Filler | × 1 | Crock Pot | Meaty Stew | Meat value of at least 3
+
+Jerky | Birdcage | Egg
+
+Jerky | Pig King | Gold Nugget
+
+Meat/DST | × 1 | Interface arrow right | Morsel | × 2 | Wilson | Transmute Icky I
+
+## Tips
+
+- Without Crock Pots, Jerky is the meat food with the highest Sanity restoration. This makes it great for restoring sanity for Wickerbottom , who can't sleep due to her insomnia, and Wigfrid , who can only eat meat-based food.
+- It is best to convert all Meat into Jerky, as Meat in a Salt Box will last up to 24 days (12 Days on an Ice Box ), whereas Jerky on an Ice Box lasts for 40 Days.

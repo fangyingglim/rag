@@ -1,0 +1,118 @@
+Celestial Champion (Don't Starve Together)
+
+Exclusive to: Don't Starve Together Don't Starve Together. The Celestial Champion is a Boss Monster exclusive to Don't Starve Together , and introduced in the Return of Them update.
+
+It is spawned from a meteor that crashes down after the player finishes assembling the Lunar Siphonator built over the Mysterious Energy summoned from having all three Lunar Altars completed near each other on the Lunar Island . It will initially be inert before absorbing the three Altars along with the Celestial Orb and becoming active.
+
+Upon the destruction of its first form, the Celestial Champion will drop 5-7 Moon Rocks . Its second form will drop 2-4 Moon Rocks and 4-6 Moon Shards . Its final form will drop 8-14 Moon Rocks, 13-26 Moon Shards, and 6-12 Infused Moon Shards, as well as its remains which can be mined to obtain an Enlightened Crown , the pieces of the Celestial Altar, Sanctum, and Tribute, and an upgraded Celestial Orb that emits light when a player is nearby and has access to all Celestial Filter recipes.
+
+## Phase 1
+
+Celestial Champion
+Health: 10000
+Walking Speed: 5
+Mob sanity: +100/min (out of combat) +400/min
+Lunar aligned: Lunar Aligned
+Special Ability: Shields itself from 80% of damage taken Summons Gestalts
+Drops: Moon Rock ×5-7
+Damage: (player) / (mob) 125 / 166.66 (Roll) (93.75 Wigfrid ) 50 / 66.66 (AoE) (37.5 Wigfrid )
+Attack Period: 7.5
+Attack Range: 4.25
+Ice staff: Immune
+Sleep dart: Immune
+Spawn code: "alterguardian_phase1"
+
+In its first form the Celestial Champion will roll towards nearby players, destroying structures and damaging players who are caught in its path. It will change direction suddenly while rolling to target nearby players. After colliding with a player it will come to a stop and slam the ground multiple times, dealing damage in an area around it.
+
+The Celestial Champion will plant its feet into the ground and emit light, summoning multiple Gestalts that attack in random directions, each time it has taken more than 2,000 cumulative damage since the last time it did so — starting once it has dropped below roughly 8,000 HP, and then recurring near every 2,000 damage taken afterward (i.e. also close to 6,000, 4,000, and 2,000 HP). This can cause nearby players to quickly fall asleep. Each time it triggers, it remains in this state for a minimum of 8.5 seconds regardless of further hits, during which the Celestial Champion gains 80% Damage Reduction .
+
+Upon reaching 0 HP the Celestial Champion will collapse. It will then reawaken in its second form a few seconds later.
+
+## Phase 2
+
+Celestial Champion
+Health: 13000
+Walking Speed: 4.5
+Running Speed: 7.6 (spinning)
+Mob sanity: +100/min (out of combat) +400/min
+Lunar aligned: Lunar Aligned
+Special Ability: Summons Greater Gestalts Creates Moonglass Spikes Can heal up to 20k health when unloaded
+Drops: Moon Shard ×4-6, Moon Rock ×2-4
+Damage: (player) / (mob) 100 / 133.33 (chop) (75 Wigfrid ) 100 / 133.33 (spin) (75 Wigfrid ) 37.5 / 50 (spike) (28.125 Wigfrid ) 180 (greater gestalt) (135 Wigfrid )
+Attack Period: 6.0
+Attack Range: 4.5 (chop) 18 (spin) 10 (spike)
+Ice staff: Immune
+Sleep dart: Immune
+Spawn code: "alterguardian_phase2"
+
+It is the second form of the Celestial Champion. It primarily attacks by spinning its legs outward while chasing nearby players, destroying any structures in its path and dealing heavy damage to anything caught in its range. When starting this attack the Celestial Champion will match the speed of its target, and walking cane and/or magiluminesce are most effective when equipped after the spin attack has started.
+
+Between spin attacks it will stop to chop the ground 3 times spawning waves of five Greater Gestalts that launch toward the player with each slam.
+
+If there is a player close to the Celestial Champion it will chop at them using a leg.
+
+It will occasionally stab the ground with a leg, causing Moonglass Spikes to thrust up from the ground around it. Moonglass Spikes can be mined with one swing of a Pickaxe.
+
+Reaching 0 HP in this form will cause the Celestial Champion to collapse again. It will then change into its final form after a few seconds.
+
+## Phase 3
+
+Celestial Champion
+Health: 14000
+Walking Speed: 7.5
+Mob sanity: +100/min (out of combat) +400/min
+Lunar aligned: Lunar Aligned
+Special Ability: Summons Gestalts and Greater Gestalts Summons Enlightening Snares Can heal up to 22500 health if unloaded
+Drops: Enlightened Crown Shard x1 Moon Shard ×13-26, Moon Rock ×8-14, Infused Moon Shard ×6-12, Sketch for Celestial Champion Figure
+Damage: (player) / (mob) 112.5 / 150 (stab) (84.375 Wigfrid ) 90 / 120 (laser) (67.5 Wigfrid ) 37.5 / 50 (snares fall down) (28.125 Wigfrid ) 180 (greater gestalt) (135 Wigfrid )
+Attack Period: 5.0
+Attack Range: 14 (attack) 2 (stab)
+Ice staff: Immune
+Sleep dart: Immune
+Spawn code: "alterguardian_phase3"
+
+In its third and final form, the Celestial Champion gains the ability to fly, and it will now move away from the player if approached. Its primary attack in this stage takes the form of three blue lasers that it will shoot out, either sweeping in concentric semi-circles around itself in a wi-fi pattern or in straight lines that extend outward in a spoke pattern. The radius of the semi-circles and length of the lasers corresponds with the distance of the target it is trying to hit and will destroy any structures caught in their path. These lasers will also create small leaks in boats, often creating tens of leaks in a matter of seconds. Additionally, each time the laser hits the player, it will also increases their lunacy Enlightenment by 10.
+
+If the player is close by, it will plunge into the ground, whipping the prisms above its head wildly to inflict damage multiple times.
+
+It will occasionally plunge into the ground, creating a circular perimeter roughly 20 tiles in radius and summoning many Gestalts and Greater Gestalts to attack every players within range. This attack will continue for thirty seconds, or until the players leave the perimeter or are put to sleep by the Gestalts.
+
+Enlightening Snare
+Special Ability: Puts nearby players and mobs to sleep.
+Damage: 10 Enlightenment
+Tool: Can be Mined Pickaxe
+Spawns From: ink=Celestial Champion
+Resources: Moon Shard ×2-3
+Spawn code: "alterguardian_phase3trap"
+
+The Celestial Champion will occasionally send out vertical beams of light, which come down as ten Enlightening Snares (spawned in two waves of four, then six). These snares will pulse, creating a glowing area around them that deal rapid hits that will quickly put nearby players and mobs to sleep. Each hit from an Enlightening Snare also increases lunacy Enlightenment by 10 but does not deal damage to health, similar to an attack from a Gestalt. This pulse will last a few seconds, after which the Snare will be safe to stand near until it turns on again. Enlightening Snares can be mined with a Pickaxe, taking three hits to break and dropping 2-3 Moon Shards. Enlightening Snares will also shatter on their own after roughly 20-30 seconds. The Celestial Champion will not spawn more Enlightening Snares until four or fewer remain.
+
+After the final form is defeated the Celestial Champion will hover inert, unable to attack. The Grainy Transmission will appear and announce his experiment was a "rousing success." He will then remove the Mysterious Energy that powers the Celestial Champion. It will take 2 minutes for him to completely take the Mysterious Energy, or almost immediately after giving him the Enlightened Crown Shard, which will additionally cause Lunar Rifts to appear on the mainland. Afterwards, he will disappear. If the Enlightened Crown Shard wasn't given to the Grainy Transmission the first time, he will randomly appear on the mainland to give it to him there. The Champion's remains can then be mined with a Pickaxe.
+
+Below is the number of hits it takes with each weapon to kill a Celestial Champion when playing with characters with a default damage modifier. The Weather Pain , Brightshade Staff , and Bee Mine are not included due to their random natures. This table does not take into account the damage bonus gained from characters with a lunar or shadow affinity . It also does not take into account the 40% damage bonus Wendy gets from attacking the same mob as Abigail , Wanda's damage bonus with Shadow weapons (except for the Alarming Clock , which does accurately reflect that bonus), or Wolfgang's damage multiplier when he isn't mighty .
+
+Celestial Champion is immune to being frozen, and it is immune to being put to sleep.
+
+## Defeated Celestial Champion
+
+Defeated Celestial Champion
+Tool: Can be Mined Pickaxe
+Resources: Celestial Altar Base , Celestial Altar Orb , Celestial Altar Idol , Celestial Sanctum Pieces , Celestial Sanctum Pieces , Inactive Celestial Tribute , Celestial Orb , Enlightened Crown
+Spawn code: "alterguardian_phase3dead"
+
+After the Grainy Transmission removes the energy from the Champion the current Day's clock will be completely replaced by Night, as well as setting the moon's phase to a New Moon . This effectively resets the Lunar Cycle, potentially causing New Moons and Full Moons to occur on a different cycle than previous. Additionally, one should be prepared with a light source after the Champion is defeated as to not have their hard work go to waste from Charlie.
+
+## Tips
+
+- Because the Celestial Champion will absorb the altars and Celestial Orb on completion of the Lunar Siphonator, crafting Moon Rock Idols or any other Celestial Filter recipe will be impossible so long as the Champion is alive. Crafting items and switching characters should be done before summoning the boss if one wishes to do so.
+- It is impossible to teleport the Celestial Champion off of the Lunar Island, even if the player has built a Telelocator Focus .
+- Because its third form will run from the player it is possible to chase it back to where it was originally summoned. This will cut down the distance the player has to carry the Celestial Altar pieces to reassemble the altars after its defeat.
+- A good way to prevent other gestalts besides the ones that the Celestial Champion spawns it's by using the Nightmare Amulet or the Bone Helm to lower one's Enlightenment to zero.
+- Using the Telelocator Focus and Telelocator Staff to teleport Klaus on the Lunar Island and letting them fight each other can easily defeat Celestial Champion.
+- Using Glommer's Goop can be a good way to heal yourself during this specific fight. It lowers your Enlightenment, does not spoil unlike healing food, and heals you for a good amount of health. Plus, it's easy to obtain and gather in large quantities, assuming you found Glommer early and kept its goop up until fighting the Celestial Champion. It can be farmed quickly by killing Glommer every full moon night while the Moonstorm is active.
+
+## Sounds
+
+Phase 1 Celestial Champion's battle theme
+Phase 2 Celestial Champion's battle theme
+Phase 3 Celestial Champion's battle theme

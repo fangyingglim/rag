@@ -1,0 +1,120 @@
+Wendy (Don't Starve Together)
+
+Wendy
+Status: Health: 150; Hunger: 150; Sanity: 200
+Special Filter: 
+Damage Modifier: 0.75×
+Sanity Modifier: 0.75× drain
+Special Item(s): Abigail's Flower DST Revenant Restorative Spectral Cure-All Unyielding Draught Distilled Vengeance Nightshade Nostrum Vigor Mortis Sisturn
+Starting Item(s): Abigail's Flower DST
+Favorite Food: Banana Pop
+Code: "wendy"
+
+Wendy's main special power is her ability to summon her dead twin sister, Abigail . Wendy starts with Abigail's Flower in her inventory. She will be able to summon Abigail immediately and gain 15 Sanity . Wendy can ask Abigail to stay close to her or roam more free via Abigail's flower. In the Sooth state Abigail follows Wendy and will attack Mobs that either attack Wendy or that Wendy herself attacks. In the Rile up state Abigail attacks every Mob near Wendy, enemy or neutral. Wendy can decide to retire Abigail by attacking her (using force attack) or clicking on her while dragging an Abigail's Flower, losing 15 Sanity in the process.
+
+Abigail starts with a health pool of 150 Abigail's health . Her health changes to 300 health after 1 day and goes to 600 health after 1 additional day. The process is 4 times faster if there is a fully decorated Sisturn in the World. Abigail goes back to her initial health when she is destroyed by an enemy or when Wendy is revived after death. Abigail has a protective shield. When attacked, a protective shield surrounds her and absorbs all other damage within a small window of time after the first attack.
+
+Wendy can assist Pipspooks to recover their lost toys and gain Mourning Glories as a reward. Wendy does not lose sanity due to Ghosts , Pipspooks and Ghost Characters . Ghosts are neutral towards Wendy, but will attack if provoked.
+
+Wendy can craft 9 Ghostly Elixirs :
+
+Icon: Revenant Restorative; Name: Revenant Restorative; Recipe: Mourning Glory x1 Spider Gland x1; To Abigail Effect: +2 Health /s; To Abigail Duration: 1 day/8 minutes; To Player Character Effect: +1 Health /s; To Player Character Duration: 20 seconds
+Icon: Spectral Cure-All; Name: Spectral Cure-All; Recipe: Mourning Glory x3 Telltale Heart x1; To Abigail Effect: +20 Health /s; To Abigail Duration: 30 seconds; To Player Character Effect: +5 Health /s; To Player Character Duration: 20 seconds
+Icon: Unyielding Draught; Name: Unyielding Draught; Recipe: Mourning Glory x1 Log x1; To Abigail Effect: Doubles the duration of Abigail's protective shield, from 0.5 seconds to 1 second. (the shield absorbs all damage after an initial attack); To Abigail Duration: 1 day/8 minutes; To Player Character Effect: Gain a 50 Health shield that absorbs incoming damage. After being hit, it applies a 10-second cooldown. This effect stacks with armor protection.; To Player Character Duration: 2 minutes
+Icon: Distilled Vengeance; Name: Distilled Vengeance; Recipe: Mourning Glory x3 Living Log x1; To Abigail Effect: Doubles the duration of Abigail's protective shield from 0.5 to 1 seconds In addition to absorbing damage, all Mobs attacking a shield take 20 damage.; To Abigail Duration: 1 day/8 minutes; To Player Character Effect: Gain a 50 Health shield that absorbs incoming damage. After being hit, it applies a 10-second cooldown. This effect stacks with armor protection and deals 20 damage to surrounding mobs when hit.; To Player Character Duration: 2 minutes
+Icon: Nightshade Nostrum; Name: Nightshade Nostrum; Recipe: Mourning Glory x3 Stinger x1; To Abigail Effect: Makes Abigail's attacks deal nighttime damage (40) regardless of the time of the day; To Abigail Duration: 1 day/8 minutes; To Player Character Effect: Night vision.; To Player Character Duration: 6 minutes
+Icon: Vigor Mortis; Name: Vigor Mortis; Recipe: Mourning Glory x1 Honey x1; To Abigail Effect: Increases Abigail's movement speed by 75%; To Abigail Duration: 1 day/8 minutes; To Player Character Effect: Offset up to 25% of slowdown from carrying heavy objects. Grants immunity to the slowdown of Sticky Webbing and Honey Trail .; To Player Character Duration: 1 day/8 minutes
+Icon: Ghastly Experience; Name: Ghastly Experience; Recipe: Forget-Me-Lots x1 Mourning Glory x3 (need Ghastly Experience (Skill) ); To Abigail Effect: Upgrade Abigail to Level 3 immediately.; To Abigail Duration: 2 minutes; To Player Character Effect: +5 Sanity and +12.5 Hunger immediately. Remove 25% of Max Health Penalty immediately.; To Player Character Duration: 0.3 seconds
+
+Icon: Cursed Vexation; Name: Cursed Vexation; Recipe: Pure Horror x1 Mourning Glory x3 (need Shadow Sisterhood II ); To Abigail Effect: Super Elixir, can be used alongside a regular Elixir. Wendy's attacks deal an extra 10 Planar Damage to vexed foes.; To Abigail Duration: 1 day/8 minutes; To Player Character Effect: Can't Drink; To Player Character Duration: Can't Drink
+Icon: Luminous Wrath; Name: Luminous Wrath; Recipe: Pure Brilliance x1 Mourning Glory x3 (need Lunar Sisterhood II ); To Abigail Effect: Super Elixir, can be used alongside a regular Elixir. Abigail's attacks deal an extra 10 Planar Damage. Gestalt Abigail deals an extra 100 Planar Damage.; To Abigail Duration: 2 minutes; To Player Character Effect: Can't Drink; To Player Character Duration: Can't Drink
+
+Wendy can also exclusively craft the Sisturn through the Structures Filter . The Sisturn can be decorated with petals to generate a sanity aura of +25 Sanity /min.
+
+Abigail's attacks beset her opponents with ghostly petals for a short period of time, increasing the damage they receive by 10% for 2 seconds. Wendy players will also deal an additional 40% damage. Combined with Wendy's 0.75x multiplier this results in a net 15.5% extra damage. Beefalo ridden by Wendy benefit from both vex damage multipliers but will not suffer from Wendy's 0.75x mult, resulting in a 54% boost to their damage.
+
+Wendy suffers 25% less Sanity drain from Darkness and from being near insanity auras. The effect only extends to those two cases though, meaning that other things that drain Sanity (e.g. Rain , Dark Sword , Monster Meat etc.) will drain at the normal rate.
+
+## Disadvantage
+
+Wendy's attacks are 25% weaker than most other Characters' in order to balance out the ability to summon Abigail and the lowered sanity drain.
+
+Wendy loses 30 Sanity when Abigail is destroyed by an enemy and her power level is reset. Summoning Abigail will lock Wendy in place for 3 seconds.
+
+## Skill Tree
+
+### Pipspook Quest
+
+Skill: Pipspook Quest I; Prerequisites: Available from start; Description: Pipspook lost toys aren't quite so far away.; Notes: The distance between Lost Toys is smaller.
+Skill: Pipspook Quest II; Prerequisites: Unlock "Pipspook Quest I"; Description: Pipspooks remember more lost toys to find.; Notes: Pipspook can locate 1-2 more lost toys.
+Skill: Pipspook Quest III; Prerequisites: Unlock "Pipspook Quest II"; Description: Pipspooks produce more Mourning Glories.; Notes: Pipspook rewards Wendy with 2 Mourning Glories (instead of 1) for each lost toy found and 6 Mourning Glories for the last one (instead of 4).
+
+### Brews
+
+Skill: Picnic Casket (Skill) Picnic Casket; Prerequisites: Available from start; Description: Wendy can craft a Basket to carry all of Abigail's Elixirs and Mourning Glory.; Notes: Twigs × 6 Boards × 1 Silk × 4 Interface arrow right Picnic Casket
+Twigs | × 6 | Boards | × 1 | Silk | × 4 | Interface arrow right | Picnic Casket
+Skill: Ghastly Experience (Skill) Ghastly Experience; Prerequisites: Unlock "Picnic Casket"; Description: Wendy learns to brew a new Ghostly Elixir which helps Abigail quickly remember her potential.; Notes: Forget-Me-Lots × 1 Mourning Glory × 3 Interface arrow right Ghastly Experience
+Forget-Me-Lots | × 1 | Mourning Glory | × 3 | Interface arrow right | Ghastly Experience
+Skill: Strong Brew; Prerequisites: Unlock "Ghastly Experience"; Description: Elixirs with one day duration will now last two.; Notes: All elixirs, except for Spectral Cure-All , will have doubled effect duration. This also applies to elixir effects from the Wraith's Wreath.
+Skill: Extra Yield; Prerequisites: Unlock "Strong Brew"; Description: Sometimes, Wendy is able to squeeze extra Elixirs out of the same ingredients.; Notes: Wendy has a 40% chance to craft double and 10% chance to craft triple of the same Elixirs from the same ingredients for free.
+
+### Blessed Sisturn
+
+Skill: Blessed Sisturn I; Prerequisites: Available from start; Description: The chilling aura of death preserves the petals placed in the sisturn longer.; Notes: Petals put inside the Sisturn will stay fresh for 50% longer.
+Skill: Blessed Sisturn II; Prerequisites: Unlock "Blessed Sisturn I"; Description: Wendy's resistance to scary things is increased, and she grants some of that confidence to others nearby.; Notes: If there is a Sisturn filled with Petals in the world, Wendy will have +25% resistance to mobs' negative sanity aura, and being near the Sisturn will give Wendy +40 sanity per minute (instead of +25 sanity per minute). This effect also extends some to other nearby players.
+Skill: Blessed Sisturn III; Prerequisites: Unlock "Blessed Sisturn II"; Description: Lune Tree Blossoms draw Abigail's humanity closer to the Constant. She becomes more resistant to the Giants like the rest of the survivors, but her ghostly healing effects are slowed while she is summoned.; Notes: Wendy can now put Lune Tree Blossoms and Dark Petals into the Sisturn . Putting 4 Dark Petals into the Sisturn causes the Sisturn to drain sanity rather than increasing it. Putting 4 Lune Tree Blossoms into the Sisturn gives Abigail the Player tag (50% protection against Bosses ), but her natural regeneration and other healing Ghostly Elixirs will heal 50% slower while she is summoned. She will still take full damage from normal creatures and mini-bosses.
+
+### Mourning Glory
+
+Skill: Mourning Glory I; Prerequisites: Available from start; Description: Begin the journey of revival with Butterflies and Moths.; Notes: Mourning Glory × 2 Butterfly Wings × 1 Interface arrow right Butterfly Mourning Glory × 4 Moon Moth Wings × 1 Interface arrow right Moon Moth
+Mourning Glory | × 2 | Butterfly Wings | × 1 | Interface arrow right | Butterfly
+Mourning Glory | × 4 | Moon Moth Wings | × 1 | Interface arrow right | Moon Moth
+Skill: Mourning Glory II; Prerequisites: Unlock "Mourning Glory I"; Description: Surround yourself in ghostly nature and taste the power of the elixirs even if not fully.; Notes: While wearing a Wraith's Wreath, players can drink Ghostly Elixirs (except Super Elixirs) by hovering it on the Wreath and right clicking to gain a weaker or similar effect. Mourning Glory × 6 Interface arrow right Wraith's Wreath
+Skill: Mourning Glory; Prerequisites: × 6; Description: Interface arrow right; Notes: Wraith's Wreath
+Skill: Mourning Glory III; Prerequisites: Unlock "Mourning Glory II"; Description: You can bring back friends, but only if they've entered the Constant it seems.; Notes: Mourning Glory × 10 Cut Stone × 1 Health Decrease × 40 Interface arrow right Perennial Altar
+Mourning Glory | × 10 | Cut Stone | × 1 | Health Decrease | × 40 | Interface arrow right | Perennial Altar
+
+### Vengeful Ghost
+
+Skill: Vengeful Ghost; Prerequisites: Available from start; Description: When Wendy or her friends are killed, their spirit is vengeful and able to wreak havoc on the living world for a short time.; Notes: When a teammate dies near Wendy, their Ghost form can now attack back similar to Abigail (without inflicting vex) for 15 seconds. The damage is affected by the day cycle and the character's damage multiplier (Wigfrid with x1.25 damage and Wendy or Wes with x0.75 damage)
+
+### Gravestones
+
+Skill: Grave Beautification; Prerequisites: Available from start; Description: Wendy can adorn graves with flowers to delight their resident spirits. Evil Flowers no longer hold fear for Wendy.; Notes: Wendy can now decorate Headstones with Petals . Giving 3 Petals will spawn a Bigspook from the ground up, regardless of the day/moon cycle. Wendy is limited to summoning 4 Bigspooks at a time. Petals will stay for 6 days (48 mins) on the Headstones . Decorated Headstone will spawn Evil Flowers after 16-24 minutes, in which it can spawn 2-3 Evil Flowers before becoming normal Headstones again. Wendy will gain +5 Sanity when she picks Evil Flowers, but she still suffers from the insanity aura from it.
+Skill: Gravestones By Wendy; Prerequisites: Unlock "Grave Beautification"; Description: Wendy can put to rest the spirits of skeletons with a gravestone. She can also craft a Spirit Vessel to invite friendly phantoms to new homes.; Notes: Wendy can build a Headstone on the Skeleton of fallen survivors. Cut Stone × 1 Dark Petals × 4 Interface arrow right Headstone DST Ash × 1 Broken Shell (DST) × 1 Interface arrow right Spirit Vessel Wendy can relocate the Headstone with the Spirit Vessel by right-clicking on the chosen Headstone.
+Cut Stone | × 1 | Dark Petals | × 4 | Interface arrow right | Headstone DST
+Ash | × 1 | Broken Shell (DST) | × 1 | Interface arrow right | Spirit Vessel
+
+### Team Spirit
+
+Skill: Team Spirit I; Prerequisites: Available from start; Description: Wendy can remind Abigail she's a ghost, able to be unseen by her enemies to escape bad situations.; Notes: Unlock a new ghost command for Abigail's Flower : The "Escape" command makes Abigail turn invisible to avoid damage and de-aggro enemies who previously attacked Abigail and return to Wendy.
+Skill: Team Spirit II; Prerequisites: Unlock "Team Spirit I"; Description: Abigail can dash to anywhere Wendy needs reinforcement.; Notes: Unlock a new ghost command for Abigail's Flower : The "Attack At" command makes Abigail dash to where Wendy calls her. While dashing, Abigail will pierce through enemies and deal damage based on the day cycle. With Lunar Abigail, she will now strike a series of targets until she reaches the selected destination. Her damage starts at 66% of her original damage and diminishes by 33% each hit. This command also has a longer cooldown.
+Skill: Team Spirit III; Prerequisites: Unlock "Team Spirit II"; Description: Abigail can use her powers as a spooky ghost to scare and haunt things.; Notes: Unlock two new ghost commands for Abigail's Flower : The "Scare" command allows Abigail to spook other creatures, sending them into a panic state similar to Wigfrid's Startling Soliloquy . The "Haunt At" command makes Abigail haunt to where Wendy points her. Her haunting mechanic is similar to the Ghost Survivors.
+
+### Affinity
+
+Skill: Lunar Sisterhood I; Prerequisites: Defeat Celestial Champion Have no Shadow Affinity; Description: Abigail attunes with lunar energies and earns some Planar Defense.; Notes: Abigail gains 15 Planar Defense , +10% damage against Shadow Aligned creatures and +10% damage protection against Lunar Aligned creatures. Wendy also gains +10% damage against Shadow Aligned creatures and +10% damage protection against Lunar Aligned creatures.
+Skill: Lunar Sisterhood II; Prerequisites: Unlock "Lunar Sisterhood I"; Description: Wendy can craft a Super Elixir infused with lunar energy that gives Abigail a boost of Planar Damage for its duration. Super Elixirs work in parallel to regular Elixirs.; Notes: Pure Brilliance × 1 Mourning Glory × 3 Interface arrow right Luminous Wrath
+Pure Brilliance | × 1 | Mourning Glory | × 3 | Interface arrow right | Luminous Wrath
+Skill: Lunar Sisterhood III; Prerequisites: Unlock "Lunar Sisterhood II"; Description: Wendy can use the Moon Dial during a waxing or full moon to fill Abigail with lunar energy, turning her into a Gestalt. The Moon Dial can restore her ghost status during a waning or new moon.; Notes: On a waxing or full moon, Wendy can mutate Abigail at the Moon Dial to transform her into Gestalt Abigail. Gestalt Abigail will periodically deal a significant amount of damage to a single target, dealing 100 damage during the day, 150 damage at dusk, and 250 damage at night (applying Luminous Wrath onto Gestalt Abigail adds +100 Planar Damage ). While her attack is on cooldown, she will maintain some distance between herself and her enemies until she is ready to attack. On a waning or new moon, Wendy can change Abigail back to her ghost form at the Moon Dial.
+Skill: Shadow Sisterhood I; Prerequisites: Defeat Ancient Fuelweaver Have no Lunar Affinity; Description: Abigail attunes with the shadows and earns some Planar Defense.; Notes: Abigail gains 15 Planar Defense , +10% damage against Lunar Aligned creatures and +10% damage protection against Shadow Aligned creatures. Wendy also gains +10% damage against Lunar Aligned creatures and +10% damage protection against Shadow Aligned creatures.
+Skill: Shadow Sisterhood II; Prerequisites: Unlock "Shadow Sisterhood I"; Description: Wendy can craft a Super Elixir infused with shadow magic that increases Abigail's Vex damage. Super Elixirs work in parallel to regular Elixirs.; Notes: Pure Horror × 1 Mourning Glory × 3 Interface arrow right Cursed Vexation
+Pure Horror | × 1 | Mourning Glory | × 3 | Interface arrow right | Cursed Vexation
+
+Skill: Shadow Sisterhood III; Prerequisites: Unlock "Shadow Sisterhood II"; Description: Dark Magic is released whenever Wendy uses the Murder action filling Abigail with more power for a short time.; Notes: Wendy can perform the Murder action on small creatures in her inventory to temporarily change Abigail into Shadow Abigail. Shadow Abigail boosts her attacks with +25 Planar Damage when fighting enemies. The effect can be extended for an additional 8 seconds for each creature murdered.
+
+## Tips
+
+- Abigail won't keep fighting Mobs forever and sometimes needs to be ordered to do so mid-fight. Keep an eye on the battle so to keep her focused on the task.
+- Since she can outrun Rabbits , Abigail is a source of easy Morsels .
+- Abigail is extremely effective against Spiders , making it a good idea to farm them for Monster Meat , Spider Glands , and Silk . When combined with a Birdcage , which allows converting Monster Meat into Eggs , spiders can serve as a reliable primary food source. Be careful, however, since Spider Dens can overgrow into a Spider Queen , which is much harder to defeat.
+- Abigail is also very effective against Splumonkeys , making them another excellent source of food in the Caves , as they drop Morsels and Bananas .
+- Although it is always dark in Caves , there's a day-night system in place, meaning Abigail will not always do 40 damage per hit. In the Ruins though it's always considered Night.
+- Abigail can tank and damage Pengulls rather easily, and can take the full camp with Wendy's help at Dusk without too much risk. This means Wendy has a fairly reliable source of Food in the Winter.
+- Wendy can order Abigail to attack and kill monsters and innocent creatures that increase Naughtiness without causing Krampus to spawn.
+- While Abigail is great against groups of weaker foes, fighting stronger Mobs or Giants will result in her death unless she's helped by Wendy. Great support weapons are the Ice Staff and Fire Staff . The Ice Staff can be used to stun enemies before they land a hit on Abigail, preventing her from taking damage. The Fire Staff can stun Mobs for longer while also damaging them but comes at the cost of possibly burning the dropped loot upon the enemy's death.
+- Despite the Sanity icon not displaying an arrow, the Top Hat will not completely keep Sanity from draining in the dark.
+- Weapons that deal indirect damage ( Fire Dart , Gunpowder , etc.) are not affected by Wendy's damage multiplier making them excellent choices for her. A good Melee Weapon for Wendy is the Ham Bat , since it has unlimited uses while fresh, effectively erasing one of the drawbacks of the reduced damage. Alternatively, taming an Ornery Beefalo can be very advantageous for Wendy as it not only provides speed, it also negates her 25% damage reduction and giving her a reliable method of combat when Abigail is unavailable. Whilst attacking with Abigail on a beefalo, Wendy has an effective damage multiplier of x1.54.
+- With a Garland and a Pretty Parasol (or the Wraith's Wreath from the Mourning Glory II skill) equipped, Wendy suffers almost no sanity drain at night, meaning gathering 18 Petals (or 6 Mourning Glories for the Wreath) can keep her sanity up during both night and day during the early days when other sanity-restoring alternatives are unavailable.
+- Care should be taken when fighting alongside Abigail, as a single hit from Wendy dismisses her. This is particularly important on the console versions of the game, as the automatic targeting can accidentally attack her instead of an enemy.
+- Mourning Glory I and Shadow Sisterhood III skills synergize well with eachother for maintaining Shadow Abigail damage.

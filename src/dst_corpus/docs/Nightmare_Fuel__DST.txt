@@ -1,0 +1,149 @@
+Nightmare Fuel (Don't Starve Together)
+
+Nightmare Fuel
+Food value: Inedible × 1 Magic Value × 1
+Perk: Used for dark and ancient magic.
+Burn time: Fuel 3 min.
+Stack: 40
+Dropped by: See below
+Description: Normal Wilson Description Evil residue used by the foolish and crazy. Dark Petals x4 Filters Tier Prestihatitator Description Transmute Pure Horror into Nightmare Fuel. Pure Horror x2 (for Wilson ) Filters Shadow Courtier (for Wilson/Don't Starve Together ).
+Description: Evil residue used by the foolish and crazy.
+Crafting text: Dark Petals x4
+Filters: 
+Tier: Prestihatitator
+Description: Transmute Pure Horror into Nightmare Fuel.
+Crafting text: Pure Horror x2 (for Wilson )
+Filters: 
+Skill: Shadow Courtier (for Wilson/Don't Starve Together ).
+Spawn code: "nightmarefuel"
+
+Nightmare Fuel is a refined item used in the ways of dark and ancient magic. It requires a Prestihatitator to prototype and costs 4 Dark Petals to craft. It can also be obtained as a drop from various mobs and objects.
+
+Nightmare Fuel is used to craft various Magic items. It is also used to fuel Night Lights and Maxwell's Codex Umbra (to summon Shadow Servants). Chester can transform into Shadow Chester by placing Nightmare Fuel in each of his nine inventory slots on a Full Moon .
+
+## Gathering
+
+If a character's sanity decreases below 40% of their maximum (100 for Wickerbottom , 80 for most characters, 48 for Willow , 30 for Wes , and varies for WX-78 based on the upgrade level), all Rabbits change into Beardlings and can be killed to gather Nightmare Fuel (along with Monster Meat and Beard Hair ). An easy way to do this is by trapping a large number of Rabbits and then lowering Sanity to below 40%, after which they can all be murdered all at once while in inventory. However, be careful, as this is liable to trigger the Krampus by advancing the player's naughtiness level beyond the threshold. Unlike Beardlings, Beardlords do not drop Nightmare Fuel.
+
+Alternatively, Nightmare Fuel can be acquired by killing Crawling Horrors and Terrorbeaks. Crawling Horrors are easier to deal with than Terrorbeaks; the latter don't appear until Sanity is very, very low, so it's possible to kill Crawling Horrors one at a time.
+
+A safer, slower but simpler way to get Nightmare Fuel is to capture Bees with a Bug Net and then release them at an Evil Flower patch. This will eventually cause more Evil Flowers to spawn, and their petals can be crafted into Nightmare Fuel.
+
+Perhaps the most dangerous yet lucrative way is to venture into a Ruins or Cave and find a location with Nightmare Lights and Nightmare Fissures .
+
+Nightmare Fuel can be obtained by hammering Pig Heads and Merm Heads during a Full Moon .
+
+All variants of the Reanimated Skeleton drop 2-4 Nightmare Fuel when killed. When the Ancient Fuelweaver is killed, all Woven Shadows will turn into Nightmare Fuel. It can also be used to refuel certain items.
+
+Unlike in the Don't Starve DLCs, Nightmare Fuel no longer gets wet, and Shadow Creatures no longer drop Nightmare Fuel at the end of the Nightmare Cycle.
+
+When the Shadow Rift is active in the caves, the Ink Blights all drop 2-3 Nightmare Fuel and in particular, Ickers drop 4-6 Nightmare Fuel, spawn in groups of up to 10 and are relatively harmless beyond their initial attack, making them an incredible source of Fuel. Grim Harrier also drops Nightmare Fuel when killed.
+
+Wilson can also craft Nightmare Fuels using 2 Pure Horror upon mastering the Shadow Courtier skill.
+
+### Drop table
+
+Source: Grave; Quantity: 1; Chance: 3.07%
+Source: Ornate Chest; Quantity: 1-3; Chance: 20%
+Source: Beardling; Quantity: 1; Chance: 40%
+Source: Shadow Splumonkey Grim Harrier; Quantity: 1; Chance: 50%
+Source: Damaged Knight Damaged Bishop Damaged Rook; Quantity: 1; Chance: 60%
+Source: Ancient Statue (no gems); Quantity: 1; Chance: 100%
+Source: Shadow Merm Guard; Quantity: 1; Chance: 100%
+Source: Touch Stone (after resurrection ); Quantity: 1; Chance: 100%
+Source: Pig Head Merm Head (When Moon Cycle ); Quantity: 1 ( Hammer ); Chance: 100%
+Source: Crawling Horror Terrorbeak Terrorclaw; Quantity: 1-2; Chance: 100%
+Source: Blighted Hound Batilisk Blighted Rock Master Blighted Great Depths Worm; Quantity: 1-2-3; Chance: 100%
+Source: Reanimated Skeleton; Quantity: 2-4; Chance: 100%
+Source: Lurking Nightmare; Quantity: 1-4; Chance: 100%
+Source: Shadow Pieces Shadow Pieces; Quantity: 1-6 (depends on level); Chance: 100%
+Source: Rasp Shriek Jitters Rictus Shrouded Queen Umbral Abomination; Quantity: 2-3; Chance: 100%
+Source: Icker; Quantity: 4-6; Chance: 100%
+Source: Mega Blight; Quantity: 2-5 (per segment); Chance: 100%
+
+## Usage
+
+Nightmare Fuel | × 7 | Living Log | × 3 | Purple Gem | Prestihatitator | Shadow Manipulator
+
+Nightmare Fuel | × 4 | Gold Nugget | × 2 | Pig Skin | × 2 | Prestihatitator | One-man Band
+
+Nightmare Fuel | × 2 | Gold Nugget | × 4 | Red Gem | Prestihatitator | Night Light
+
+Nightmare Fuel | × 2 | Gold Nugget | × 3 | Red Gem | Prestihatitator | Life Giving Amulet
+
+Nightmare Fuel | × 5 | Papyrus | × 3 | Shadow Manipulator | Night Armour
+
+Nightmare Fuel | × 5 | Living Log | Shadow Manipulator | Dark Sword
+
+Nightmare Fuel | × 4 | Gold Nugget | × 6 | Purple Gem | × 1 | Shadow Manipulator | Nightmare Amulet
+
+Nightmare Fuel | × 2 | Spear | Red Gem | Shadow Manipulator | Fire Staff
+
+Nightmare Fuel | × 4 | Living Log | × 2 | Purple Gem | × 2 | Shadow Manipulator | Telelocator Staff
+
+Nightmare Fuel | × 4 | Living Log | × 4 | Gold Nugget | × 8 | Shadow Manipulator | Telelocator Focus
+
+Nightmare Fuel | × 2 | Rope | × 2 | Slurper Pelt | × 6 | Shadow Manipulator | Belt of Hunger
+
+Nightmare Fuel | Rocks | × 2 | Blueprint (rare) | Ancient Flooring | × 4
+
+Nightmare Fuel | Rocks | × 2 | Blueprint (rare) | Ancient Tilework | × 4
+
+Nightmare Fuel | Rocks | × 2 | Blueprint (rare) | Ancient Brickwork | × 4
+
+Nightmare Fuel | × 2 | Thulecite | × 2 | Broken Pseudoscience Station | Thulecite Medallion
+
+Nightmare Fuel | × 3 | Thulecite | × 2 | Yellow Gem | Broken Pseudoscience Station | Magiluminescence
+
+Nightmare Fuel | × 3 | Thulecite | × 2 | Green Gem | Broken Pseudoscience Station | Construction Amulet
+
+Nightmare Fuel | × 4 | Living Log | × 2 | Yellow Gem | × 2 | Broken Pseudoscience Station | Star Caller's Staff
+
+Nightmare Fuel | × 4 | Living Log | × 2 | Green Gem | × 2 | Broken Pseudoscience Station | Deconstruction Staff
+
+Nightmare Fuel | × 3 | Thulecite | × 2 | Orange Gem | Ancient Pseudoscience Station | The Lazy Forager
+
+Nightmare Fuel | × 2 | Walking Cane | Orange Gem | × 2 | Ancient Pseudoscience Station | The Lazy Explorer
+
+Nightmare Fuel | × 4 | Thulecite | × 4 | Ancient Pseudoscience Station | Thulecite Crown
+
+Nightmare Fuel | × 4 | Thulecite | × 6 | Ancient Pseudoscience Station | Thulecite Suit
+
+Nightmare Fuel | × 4 | Thulecite | × 4 | Living Log | × 3 | Ancient Pseudoscience Station | Thulecite Club
+
+Nightmare Fuel | × 5 | Dreadstone | × 2 | Pure Horror | Ancient Pseudoscience Station | Shadowcraft Plinth Kit
+
+Nightmare Fuel | Mourning Glory | Interface arrow right | Abigail's Flower DST | Wendy
+
+Nightmare Fuel | × 1 | Bio Data | × 3 | Processing Circuit | × 1 | Bio Scanalyzer | Super-Processing Circuit | WX-78
+
+Nightmare Fuel/DST | Electrical Doodad/DST | Interface arrow right | Auto-Grabber | WX-78 | Shadow Servitor | With Nightmare Fuel or Pure Horror implanted.
+
+Nightmare Fuel/DST | Electrical Doodad/DST | Interface arrow right | Exploiterator | WX-78 | Shadow Servitor | With Shadow Atrium or Possessed Shadow Atrium implanted.
+
+Nightmare Fuel | × 2 | Papyrus | × 2 | Prestihatitator | Sleepytime Stories | Wickerbottom
+
+Nightmare Fuel | × 5 | Living Log | × 2 | Cut Grass | × 3 | Interface arrow right | Treeguard Idol | Woodie | Treeguard Feller III
+
+Nightmare Fuel/DST | × 2 | Papyrus/DST | × 2 | Health Decrease | × 50 | Interface arrow right | Codex Umbra/DST | Maxwell/DST
+
+Nightmare Fuel/DST | × 2 | Top Hat/DST | Interface arrow right | Magician's Top Hat | Maxwell/DST
+
+Nightmare Fuel/DST | × 9 | Boards/DST | × 4 | Silk/DST | Interface arrow right | Magician's Chest | Maxwell/DST
+
+Nightmare Fuel | Thulecite Fragments | Broken Pseudoscience Station | Cursed Rounds | × 10 | Walter
+
+Nightmare Fuel | × 2 | Thulecite | × 2 | Red Gem | Blue Gem | Broken Pseudoscience Station | Thulecite Slingshot Frame | Walter | Advanced Frames
+
+Nightmare Fuel | × 2 | Onions | Potatoes | Portable Crock Pot | Grim Galette | Warly
+
+Nightmare Fuel | × 2 | Clockmaker's Tools | Thulecite Fragments | × 8 | Interface arrow right | Time Pieces | Wanda | Clockmaker's Tools will not be consumed.
+
+Nightmare Fuel | × 8 | Time Pieces | × 3 | Marble | × 4 | Shadow Manipulator | Alarming Clock | Wanda
+
+Item: Magiluminescence; Name: Magiluminescence; Refuel: 37.5%
+Item: Shadow Thurible; Name: Shadow Thurible; Refuel: 33%
+Item: Alarming Clock Wanda; Name: Alarming Clock; Refuel: 25%
+Item: Bone Armor; Name: Bone Armor; Refuel: 25%
+Item: Codex Umbra; Name: Codex Umbra; Refuel: 25%
+Item: The Lazy Forager; Name: The Lazy Forager; Refuel: 22%

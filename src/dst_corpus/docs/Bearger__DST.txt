@@ -1,0 +1,148 @@
+Bearger (Don't Starve Together)
+
+Exclusive to: Reign of Giants Don't Starve Together Don't Starve Reign of Giants and Together.
+
+Bearger
+Health: 6000
+Walking Speed: 3 (casual) 6 (aggressive)
+Running Speed: 10
+Diet: Meat Meats Veggie Veggie Berry Food Type/DST Generic Generic
+Mob sanity: -400/min (in combat) (-200/min Wortox ) (-300/min Wendy ) (-360/min Walani ) (-440/min Wolfgang Willow ) -100/min (otherwise) (-50/min Wortox ) (-75/min Wendy ) (-90/min Walani ) (-110/min Wolfgang Willow )
+Special Ability: AoE attacks. Eats food from containers and on the ground. Sheds fur every 45 seconds.
+Drops: Meat x8, Thick Fur Sketch for Bearger Figure , Fur Tuft (Periodic)
+Damage: 87.5 to players (65.625 Wigfrid ) 175 to mobs
+Attack Period: 3
+Attack Range: 5
+Ice staff: 4
+Sleep dart: 4
+Spawn code: "bearger"
+
+Bearger is one of the Giants in Don't Starve Together , representing the season of Autumn . If the player starts in Autumn with the default settings, Bearger will not spawn in the first season and will instead appear in the following year.
+
+## Spawn
+
+To spawn a Bearger, two requirements must be met:
+
+- The world is more than 28 days old.
+- The current season is Autumn.
+
+Meeting these requirements starts the countdown for Bearger using this formula:
+
+(Days remaining in autumn) ÷ 4 ± [ (Days remaining in autumn ÷ 4) ÷ 4 ]
+
+With default settings, the spawn time of the first Bearger falls between day 3.75 and day 6.25 of the second Autumn.
+
+One minute before spawning, a warning growl will play that all surface players can hear.
+
+### Respawn
+
+Bearger can respawn only if the original spawn conditions are met and more than 26 days have passed since the previous Bearger was killed.
+
+## States
+
+### Common State
+
+In its Common State, Bearger is neutral. It reverts to its Common State from its Hibernation State during Summer or Autumn .
+
+Once spawned, Bearger wanders around searching for Food to eat. Bearger will eat any Meat , Veggie , Berry , or Generic food. It can also eat food directly from pickable structures like Berry Bushes or Mushrooms .
+
+Bearger can smell food stored inside a Chest , Scaled Chest , or Ice Box and will knock items out of them without destroying the container. However, it will ignore food kept inside a Salt Box or Magician's Chest .It drops a Fur Tuft every 45 seconds while walking.
+
+While Bearger's aggression range is small, approaching it directly causes it to increase its movement speed and attack.
+
+Additionally, it will issue a warning growl if a player picks up food it was intending to eat. If food is stolen a second time, it will growl again. Stealing its food a third time incites Bearger to attack. However, players can pacify it by dropping food on the ground, which it will immediately stop to eat. Dropping and taking food can be repeated to lure Bearger toward or away from specific locations.
+
+After stealing its food three times, Bearger also becomes immediately hostile if a nearby player carries a "honeyed" item in their inventory ( Honey , Honeycomb , Royal Jelly , Taffy , Pumpkin Cookies , Honey Nuggets , Honey Ham , Powdercake , or Jellybeans ).
+
+In this state, Bearger can use its Melee Attack , Ground Pound , and Run Attack when fighting a player or mob.
+
+When Bearger becomes aggressive, it opens with a Ground Pound . It then alternates to its Melee Attack , using a Ground Pound after every three melee hits.
+
+It reverts to a neutral state if the target flees far enough away.
+
+### Hibernation State
+
+During Winter or Spring , Bearger enters its Hibernation State .
+
+During this state, it remains asleep.
+
+If attacked, it wakes up and turns aggressive toward whatever struck it.
+
+It returns to sleep if it loses all targets or is pacified via sleep effects.
+
+While awake in this state, Bearger can use its Melee Attack , Ground Pound , Run Attack , and Yawn .
+
+It alternates between its Melee Attack and Yawn , executing a Ground Pound after every three melee attacks.
+
+## Actions
+
+### Melee Attack
+
+Damage: 87.5 | Damage to mobs: 175 | Period: 3 | Range: 5
+
+An AoE attack that damages all mobs and destroys all structures within its swing arc. Any player (except Wurt ) damaged by this attack will drop their currently equipped hand item.
+
+### Ground Pound
+
+Damage: 87.5 | Damage to mobs: 175 | Period: 3 | Range: 6
+
+An AoE slam that damages all mobs and destroys all structures in its radius.
+
+Bearger opens combat with a Ground Pound , then uses it again every three melee attacks.
+
+Each Ground Pound has a chance to shake loose 3–5 Fur Tufts .
+
+### Run Attack
+
+If a target flees from Bearger during its Yawn or Melee Attack , it will initiate a Run Attack .
+
+During a Run Attack, it accelerates toward the target until they enter Ground Pound range or several seconds elapse, ending the charge with a Ground Pound.
+
+Any structures stepped on during a Run Attack are destroyed.
+
+### Yawn
+
+Range: 24 | Cooldown: 14s | Sleep duration: 10s
+
+Upon waking from sleep, Bearger will use its Yawn .
+
+In its Hibernation State , it can also yawn periodically during combat.
+
+This action puts all mobs within range to sleep for 10 seconds.
+
+Bearger can use this ability every 14 seconds, even interrupting a Run Attack to do so.
+
+## Behavior
+
+- While walking, Bearger destroys everything in its path. Structures destroyed this way that normally require chopping or mining will not drop loot (though they will drop loot if destroyed during a Run Attack ).
+- Food stats affect Bearger identically to players: healing food restores its health, while harmful items like Monster Meat damage it.
+- Bearger always executes a Yawn immediately upon waking up.
+
+## After Defeat
+
+Upon defeat, Bearger drops 8 Meat , one Thick Fur , and a Sketch for a Bearger Figure .
+
+### Winter's Feast
+
+Only during the Event : Winter's Feast Winter's Feast During the Winter's Feast event, it also drops a Bearger Magnificent Adornment .
+
+## Despawn
+
+Bearger does not despawn naturally.
+
+## Tips
+
+- When enraged, Bearger knocks down nearby trees. Players can exploit this to farm wood by leading it through forests, provided they have enough movement speed to avoid its hits.
+- To harvest wood safely without killing Bearger, lead it through Birchnut Trees rather than Evergreens; it defeats Poison Birchnut Trees far more easily than Treeguards. This also yields a steady supply of Living Logs, Twigs, and Birchnuts.
+- If the world setting for Bearger is set to "Tons", a maximum of two Beargers can exist simultaneously.
+- Bearger cannot spawn while the player is in the Ocean , or on Lunar Island , Hermit Island , or Moon Quay .
+
+## Sounds
+
+Bearger sounds: Bearger attacking.; Bearger sounds: Bearger Chew.
+Bearger sounds: Bearger dying.; Bearger sounds: Bearger distant voice.
+Bearger sounds: Bearger destroy structure.; Bearger sounds: Bearger Ground Pound.
+Bearger sounds: Bearger Growl after stealing food.; Bearger sounds: Bearger hurt.
+Bearger sounds: Bearger idle.; Bearger sounds: Bearger Sleep.
+Bearger sounds: Bearger Swhoosh.; Bearger sounds: Bearger Taunt.
+Bearger sounds: Bearger Yawn.; Bearger sounds: Bearger Steps.

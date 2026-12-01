@@ -1,0 +1,90 @@
+Food Value (Don't Starve Together)
+
+To see what type of the Food is, please refer to: Food Type .
+
+The Food Value measures how plentifully an ingredient can fulfill a recipe's need for certain food groups, plays in and only in Crock Pot . Combined ingredients' food values (in addition to recipe priority ) are what determine an attempt's final dish; for example: Honey Ham requires a meat value greater than or equal to 2.0, so in addition to Honey , its ingredients can be 3 Jerky; 2 Jerky & 1 filler; or 1 Jerky & 2 Drumsticks , but 1 Jerky, 1 Drumstick, & 1 filler won't cut it.
+
+The overall set of food values for an attempted dish is the sum of its individual ingredient values. In attempting a dish like Monster Meat Meat Meat Berries , the component values are:
+
+- +1 meat, +1 monster
+- +1 meat
+- +1 meat
+- +0.5 fruit
+
+When added up, the final dish's set of values will be 3.0 meat, 1.0 monster, and 0.5 fruit. resulting in Meaty Stew .
+
+Some ingredients value for two food groups. For example: Monster Meat provides 1.0 meat unit & 1 monster units, and Eel provides 0.5 meat unit & 1 fish units.
+
+## Meat Value
+
+Foods with meat value of 0.25 Barnacles Cooked Barnacles
+
+Foods with meat value of 0.5 Morsel Cooked Morsel Drumstick Fried Drumstick Frog Legs Cooked Frog Legs Small Jerky Cooked Eel Eel Moleworm Naked Nostrils Charred Nostrils Batilisk Wing Cooked Batilisk Wing Heat Gland Cooked Heat Gland Freshwater Fish Fish Morsel Cooked Fish Small Fishy Jerky Runty Guppy Needlenosed Squirt Bitty Baitfish Fallounder Bloomfin Tuna Scorching Sunfish Spittlefish Smolt Fry
+
+Foods with meat value of 1.0 Meat Cooked Meat Jerky Monster Meat Cooked Monster Meat Monster Jerky Leafy Meat Cooked Leafy Meat Wobster (DST) Raw Fish Fish Steak Fishy Jerky Mudfish Deep Bass Dandy Lionfish Black Catfish Dappled Koi Golden Koi Ice Bream Sweetish Fish
+
+## Monster Meat Value
+
+Foods with monster meat value of 0.5 Heat Gland Cooked Heat Gland
+
+Foods with monster meat value of 1.0 Monster Meat Cooked Monster Meat Monster Jerky Durian Extra Smelly Durian
+
+## Fish/Seafood Value
+
+Foods with fish value of 0.25 Barnacles Cooked Barnacles
+
+Foods with fish value of 0.5 Freshwater Fish Fish Morsel Cooked Fish Morsel Small Fishy Jerky Runty Guppy Needlenosed Squirt Bitty Baitfish Fallounder Bloomfin Tuna Scorching Sunfish Spittlefish Smolt Fry
+
+Foods with fish value of 1.0 Raw Fish Fish Steak Fishy Jerky Eel Cooked Eel Wobster (DST) Mudfish Deep Bass Dandy Lionfish Black Catfish Dappled Koi Golden Koi Ice Bream Sweetish Fish
+
+## Fruit Value
+
+Foods with fruit value of 0.5 Berries Roasted Berries Juicy Berries Roasted Juicy Berries Fig Cooked Fig Lesser Glow Berry
+
+Foods with fruit value of 1.0 Pomegranate Sliced Pomegranate Durian Extra Smelly Durian Dragon Fruit Prepared Dragon Fruit Cave Banana Cooked Cave Banana Watermelon Grilled Watermelon Glow Berry Nightberry Cooked Nightberry
+
+## Vegetable Value
+
+Foods with vegetable value of 0.5 Red Cap Cooked Red Cap Green Cap Cooked Green Cap Blue Cap Cooked Blue Cap Moon Shroom Cooked Moon Shroom Kelp Fronds Cooked Kelp Fronds Dried Kelp Fronds Cactus Flower
+
+Foods with vegetable value of 1.0 Carrot Roasted Carrot Corn Popcorn Eggplant Braised Eggplant Pumpkin Hot Pumpkin Lichen Mandrake Cactus Flesh Cooked Cactus Flesh Asparagus Cooked Asparagus Ripe Stone Fruit Cooked Stone Fruit Garlic Roast Garlic Onion Roast Onion Pepper Roasted Pepper Potato Roast Potato Toma Root Roast Toma Root Popperfish Corn Cod
+
+## Egg Value
+
+Foods with egg value of 1.0 Egg Cooked Egg Foods with egg value of 4.0 Tallbird Egg Fried Tallbird Egg
+
+## Sweetener Value
+
+Foods with sweetener value of 1.0 Honey Honeycomb Food with sweetener value of 3.0 Royal Jelly
+
+## Dairy Product Value
+
+Foods with dairy value of 1.0 Butter Electric Milk Milky Whites
+
+## Frozen Value
+
+Foods with Frozen value of 1.0 Ice Ice Bream
+
+## Inedible Value
+
+Foods with Inedible value of 1.0 Twigs Bone Shards Nightmare Fuel Volt Goat Horn
+
+## Decoration Value
+
+Foods with decoration value of 1.0 Dried Petals Dried Dark Petals Dried Foliage Dried Succulent Dried Lune Tree Blossom Dried Fire Nettle Frond Dried Tillweed Forget-Me-Lots Dried Forget-Me-Lots
+
+Foods with decoration value of 2.0 Butterfly Wings Moon Moth Wings Collected Dust
+
+## Fat Value
+
+Foods with Fat value of 1.0 Butter
+
+## Magic Value
+
+Foods with Magic value of 0.5 Dried Dark Petals
+
+Foods with Magic value of 1.0 Nightmare Fuel Mandrake
+
+## Seed Value
+
+Foods with Seed value of 1.0 Birchnut Roasted Birchnut

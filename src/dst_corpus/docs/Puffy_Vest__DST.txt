@@ -1,0 +1,20 @@
+Puffy Vest (Don't Starve Together)
+
+Puffy Vest
+Description: "Warm enough for winter storms."
+Perk: Restores sanity over time. Delays freezing during Winter .
+Object sanity: +2.00/min
+Wears out: 15 days
+Repaired by sewing: Repaired By Sewing
+Stack: Does not stack
+Freezing resistance: 240
+Ingredient1: Winter Koalefant Trunk ×1 Silk ×8 Beefalo Wool ×2
+Filters: 
+Tier: Alchemy Engine
+Spawn code: "trunkvest_winter"
+
+The Puffy Vest is a wearable Dress Item . It requires 1 Winter Koalefant Trunk , 8 Silk , and 2 Beefalo Wool to craft and an Alchemy Engine to prototype. A Sewing Kit repairs 33.3% of its durability.
+
+It restores 2 Sanity /min while worn.
+
+The Puffy Vest is a tier 3 warm clothing, increasing the time a character can be without a fire during the Winter before Freezing . It has an insulation factor of 240. It, along with the Beefalo Hat and the Hibearnation Vest , is one of the warmest Dress items in the game and perfect for Winter .

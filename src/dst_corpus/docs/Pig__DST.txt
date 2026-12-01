@@ -1,0 +1,74 @@
+Pig (Don't Starve Together)
+
+Pig
+Health: 250
+Naughtiness: 3
+Walking Speed: 3
+Running Speed: 5
+Diet: Meat Food Type Veggie Veggie Seeds Food Type Generic Generic Goodies Goodies Horrible Horrible Raw Raw
+Mob sanity: +25/min (when allied)
+Special Ability: Can be befriended with meat.
+Drops: Meat (75%) or Pig Skin (25%) Golden Belt (1%)
+Haunt mob: - Panics - 25% chance to turn into a Werepig
+Damage: 33
+Attack Period: 3
+Attack Range: 3
+Ice staff: 2
+Sleep dart: 2
+Spawns From: Pig House
+Spawn code: "pigman"
+
+Pigs are neutral Mobs that live in Pig Houses , which spawn in a variety of Biomes and Set Pieces . While normally harmless, they will be hostile toward Webber , Wortox , and Wurt . They also attack Monster mobs (e.g. Spiders , Tentacles , Treeguards ) on sight. Pigs drop a Meat or a Pig Skin upon death. They will respawn from their houses in 4 days (32 minutes).
+
+Pigs can be healed with any healing items. They are afraid of the dark and get hungry, but will not die by either, nor will they be damaged by monstrous or spoiled Food . They will try to eat any Food item lying on the ground within 2.5 Tiles . If a Pig eats a Vegetable , Fruit , or Petals , either off the ground or received from the player, it will produce a pile of Manure , which it can do every 15 seconds; this makes them a good source of Manure. Pigs also see Lureplant 's meat lures as food, and will pick and eat the lure if they can get close enough.
+
+Considered innocent creatures, killing one adds 3 points to the player's Naughtiness level, which may spawn Krampus .
+
+## Behavior
+
+Pigs will return home at dusk and night or frantically run around if homeless or loyal to a player. Providing a light source during dusk, such as a Torch or a Campfire , will draw homeless or loyal pigs to its light. During this time, they will stay awake around any light source with dusk dialogue, while displaying a scared animation. They will sleep beside the light source throughout the night and will not wake up even if the light source is removed. When a Pig's loyalty runs out, it will abandon the player and return home.
+
+Feeding a Pig Meats , Eggs , or inedible meat (e.g. Slurper Pelt , Pig Skin, Bunny Puff ) will cause it to follow the player for up to 2.5 days. The length of time that a Pig will remain loyal is based on the hunger value of the given food. For example, feeding a fresh Morsel will cause the Pig to follow for 240 seconds (12.5 hunger value × 19.2 seconds). If a Pig eats 4 pieces of meat-based Monster Food ( Monster Meat , Cooked Monster Meat , Monster Jerky , Monster Lasagna , Monster Tartare ), or is outdoors during a Full Moon , it will turn into a Werepig .
+
+It is possible to attack a friendly Pig by force-attacking it, which will cause it to become hostile and stop following the player. Feeding the Pig meat will stop it from attacking, and feeding another one will cause it to follow again.
+
+## Hunting
+
+Attacking a Pig will aggravate it and up to 5 Pigs within 30m. Aggressive Pigs kite ; they punch once then withdraw, before approaching the target to punch again.
+
+Pigs can be damaged by Tooth Traps set by the player, but this will not make them hostile.
+
+As Pigs are harder to deal with, will be aggravated by their fellow Pigs being attacked, and are not fully guaranteed to drop their loot when killed, it is quite inadvisable to hunt Pigs in their normal form; killing Pigs in their Werepig form is more predictable, won't aggravate normal Pigs, and guarantees richer drops, therefore is more advisable.
+
+Below is the number of hits it takes with each weapon to kill a Pig when playing with characters with a default damage modifier. The Weather Pain , Brightshade Staff , and Bee Mine are not included due to their random natures. This table does not take into account the damage bonus gained from characters with a lunar or shadow affinity . It also does not take into account the 40% damage bonus Wendy gets from attacking the same mob as Abigail , Wanda's damage bonus with Shadow weapons (except for the Alarming Clock , which does accurately reflect that bonus), or Wolfgang's damage multiplier when he isn't mighty .
+
+It takes 2 blasts with an Ice Staff to freeze Pig, and 2 Sleep Darts to put it to sleep.
+
+## Usage
+
+Friendly Pigs have a Sanity aura of +25/min; however, they naturally tend to keep their distance from others unless they are chopping trees , sleeping, or cornered.
+
+When their loyalty time is less than 60 seconds, Pigs may animate as hungry, by which they pout and rub their bellies. If the time is more than 360 seconds, they may animate as happy. If loyalty time runs out or the player dies, they will return to their respective homes (or wander around if homeless).
+
+Befriended Pigs can be commanded to fight; however, they will not attack Shadow Creatures . They can help chop trees. When the player hits any tree with an Axe once, they will join in chopping until the player and the Pigs are apart. If the Pigs spawn a Treeguard, it will attack them. Pigs do not work during dusk or night, nor in the dark.
+
+They can wear headgear items; clicking on a Pig with a headgear selected will equip it on the Pig. They receive a head armor's damage reduction effects; however, durability will still be drained if the Pig takes damage. By wearing the Miner Hat , a Pig will provide light and not panic during dusk or in a Cave , while also preventing nearby Pigs from panicking.
+
+Pigs have a 1% chance to appear with a Golden Belt . It is dropped if the Pig is killed or if it reaches maximum loyalty. The Golden Belt is used to start the Wrestling Match .
+
+When haunted by a Ghost Character , Pigs have a 25% chance to become a Werepig.
+
+## Names
+
+Names are randomly assigned. They can be viewed by mousing over the Pig (and holding the examination key for non-friendly ones).
+
+Possible Pig names:
+
+Aemilian Alex Alia Anatasius Anthemius Antonius Arcadius Augustus Aurelian Avitus Bacon Bagel Balbinus Barley Basiliscus Berry Biscuit Brook Brownie Bryce Bug Butters Cabbage Caligula | Caracalla Carinus Carus Cheddar Cheeky Chris Chip Claudius Clover Coco Commodus Constans Constantine Constantius Corey Crabby Custard Didius Diocletian Domitian Doughnut Dumpling Eggbert Eggy Elagabalus Eugene Florian | Galba Galerius Gallienus Geta Glycerius Gordian Gouda Graham Gratian Hadrian Hamilton Hamms Honorius Hostilian Hugo Jamie Jeff Jerky Joannes Joe Jovian Julian Ju-lian | Julius Justin Justinian Kelly Kevin Kiwi Kris Leo Libius Licinius Lucius Majorian Marcian Marcrinus Marcus Matt Maurice Maxentius Maximian Maximinus Mickey Moon Pie Mr.P Nacho Nero Nerva Numerian | Oatey Oinkey Olive Olybrius Otho Pepper Pertinax Petronius Philip Pickles Porkbun Porkins Porky Probus Puffin Pumpkin Pupienus Quintillus Reuben Romulus Salty Septmius Seth | Severus Smelly Tacitus Tater Tatham Theodosius Tiberius Titus Trajan Trebonianus Truffle Tuna Twinkie Valens Valentinian Valerian Vespasian Vetriano Vitellius Waffle Weiner Wiggles Zeno
+
+## Tips
+
+- The Sanity auras of friendly Pigs stack. Given their relative ease to befriend, and their tendency to sleep near a fire at night, befriending Pigs is a quick way to restore large amounts of Sanity.
+- Pigs will flock toward food left on the ground, even when surrounded by walls. When enough Pigs are bunched up in a group, they will be unable to kite effectively. When combined with the previous tip, Pigs will wipe each other out much more quickly. The food in the walls can even be Rot. Though due to Rot stacks combining while off-screen, it can teleport out of walls.
+- An easy way to farm Pigs is to go to a place with a lot of them (like a Pig Village), befriend one Pig, and order it to attack another. They will start attacking and killing each other off, leaving the player with a few seriously wounded Pigs and the loot; however, the survivors will quickly start eating the loot, unless the player intervenes. Occasionally, one befriended Pig may not be enough to start a full-scale war; players can attempt to create the war by befriending more before the first attack.
+- Aggroed Pigs can be bribed with meat to stop attacking. This allows Webber, Wortox, and Wurt to befriend Pigs, if they also equip the One Man Band.

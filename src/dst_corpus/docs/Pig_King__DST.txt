@@ -1,0 +1,88 @@
+Pig King (Don't Starve Together)
+
+Exclusive to: Don't Starve Reign of Giants Don't Starve Together Don't Starve Don't Starve, Reign of Giants and Together.
+
+The Pig King can be found in one of the Pig Villages that generally spawn in or on the borders of a Deciduous Forest biome, usually at the end of a path. He can be found laying on Wooden Flooring surrounded by Obelisks . He is immune to any damage and cannot be attacked.
+
+During the day, the player can make offerings to the Pig King in exchange for Gold Nuggets . At Night , the Pig King goes to sleep and cannot be traded with. He will not hold any grudge towards the player, even if they kill his fellow Pigs or his Guardian Pigs. Despite Pigs' hostility to Webber and Wortox , the Pig King will still trade with them. However, he will refuse to trade with Wurt .
+
+## Exchange rates
+
+Gold Value: Gold Nugget ×1; Item: Egg Cooked Egg Morsel Cooked Morsel Meat Cooked Meat Drumstick Fried Drumstick Leafy Meat Cooked Leafy Meat Freshwater Fish Cooked Fish Batilisk Wing Cooked Batilisk Wing Koalefant Trunk Winter Koalefant Trunk Steak Small Jerky Monster Jerky Raw Fish Steak Fish Morsel Cooked Fish Morsel Naked Nostrils Charred Nostrils Wobster (DST) Dead Wobster (DST) Delicious Wobster Heat Gland Cooked Heat Gland Pig Skin Slurper Pelt Beach Toy Cubic Zirkonia Ball Spider Ring Monkey Paw Empty Elixir Faux Fangs Broken Stake Lucky Gold Nugget Cawnival Token , Ocean Fishes
+Gold Value: Gold Nugget ×2; Item: Bunny Puff Second-hand Dentures Bent Spork Air Unfreshener
+Gold Value: Gold Nugget ×3; Item: Leaky Teacup Shoe Horn Binoculars Lone Glove Snail Scale Goop Canister Toy Cobra Crocodile Toy Broken Terrarium Odd Radio Broken Hairdryer Beefalo Dolls Beefalo Dolls Beefalo Dolls Beefalo Dolls Beefalo Dolls Wind Charm
+Gold Value: Gold Nugget ×4; Item: Ball and Cup Gord's Knot Melty Marbles Tiny Rocketship Frayed Yarn Wire Hanger
+Gold Value: Gold Nugget ×4, Sketch for Bishop Figure; Item: Black Bishop White Bishop
+Gold Value: Gold Nugget ×4, Sketch for Knight Figure; Item: Black Knight White Knight
+Gold Value: Gold Nugget ×4, Sketch for Rook Figure; Item: Black Rook White Rook
+Gold Value: Gold Nugget ×5; Item: Eel Cooked Eel Frazzled Wires Gnome Gnomette Lying Robot Beaten Beater
+Gold Value: Gold Nugget ×6; Item: Fake Kazoo Toy Trojan Horse Unbalanced Top
+Gold Value: Gold Nugget ×7; Item: Back Scratcher
+Gold Value: Gold Nugget ×8; Item: Dessicated Tentacle Hardened Rubber Bung Lucky Cat Jar Red Crown
+Gold Value: Gold Nugget ×9; Item: Potato Cup
+Gold Value: Gold Nugget ×15; Item: Guard Tower Core Spark Socket Cranky Articulator
+
+## Hallowed Nights
+
+Only during the Event : Hallowed Nights Hallowed Nights During the Hallowed Nights event , the Pig King gives Halloween Candies , Pumpkin Carving Tools and Pumpkin Bombs in addition to Gold Nuggets. If the player is wearing a Halloween Costume Skin , the amount of Candy will be increased. Pumpkin Bombs have a base chance of 20% to be dropped (in addition to other loot, not replacing it), and Pumpkin Carving Tools have similar odds of 15%.
+
+## Wrestling Match
+
+If given a Golden Belt , he will initiate the Pig King Wrestling Match. There are some conditions for the minigame to start.
+
+- The Pig King must be awake.
+- There must be more than two minutes until nighttime.
+- The area around the Pig King must be free of structures, objects and minigame items.
+- It must not be Hound warning phase.
+- The player must not be smoldering or burning.
+- Nothing around the Pig King must have a combat target.
+- There must not be a minigame underway.
+
+If all of the conditions above are met, the minigame will start. All the Obelisks will temporarily be removed and four Elite Pigs will be spawned. The minigame consists of ten rounds, lasting six seconds each. During each round, the Pig King will throw out Signs and Lucky Gold Nuggets. The Elite Pigs will pick up the gold and try to smack the contenders with the signs. If a player or Pig is hit with a sign, they will drop a Lucky Gold Nugget from their Inventory , unless they are holding a Sign, in which case they will drop that instead. The goal of the minigame is to pick up and retain as many Lucky Gold Nuggets as possible. The Pig King will award the player with additional Lucky Gold Nuggets based on the percentage of the Lucky Gold Nuggets the player(s) picked up.
+
+Amount of Gold picked up: Above 60%; Reward: Gold Nugget ×10 Clout Snout ×6
+Amount of Gold picked up: Above 30%; Reward: Gold Nugget ×8 Clout Snout ×4
+Amount of Gold picked up: Above 10%; Reward: Gold Nugget ×6 Clout Snout ×2
+Amount of Gold picked up: Above 0%; Reward: Gold Nugget ×4
+
+It is not possible to trade with the Pig King or build anything around the Pig King during the game. Periodic Hound attacks are paused during the minigame.
+
+Some creatures will start to spectate if they are close enough.
+
+- Abigail
+- Bunnymen
+- Chester
+- Extra-Adorable Lavae
+- Mandrakes
+- Merms
+- Gobblers
+- Pigs
+- Smallish Tallbirds and Smallbirds
+- MacTusk
+- Wee MacTusk
+
+Spectators that are able to talk will comment on the players' and Elite Pigs' performance during the minigame. Attacking the Elite Pigs, putting them to sleep using a Pan Flute , or setting anything in the area on Fire is considered cheating and will be called out by the spectators as such.
+
+## Year of the Pig King
+
+Pig King
+Renewable?: Can't be killed
+Biome: Pig Village
+Spawn code: "pigking"
+
+Only during the Event : Year of the Pig King Year of the Pig King During the Year of the Pig King event, Lucky Gold Nuggets replace Gold Nuggets during the Wrestler Match.
+
+Amount of Gold picked up: Above 60%; Reward: Lucky Gold Nugget ×8
+Amount of Gold picked up: Above 30%; Reward: Lucky Gold Nugget ×4
+Amount of Gold picked up: Above 10%; Reward: Lucky Gold Nugget ×2
+Amount of Gold picked up: Above 0%; Reward: Lucky Gold Nugget ×1
+
+## Tips
+
+- Meat that is not accepted by the King can be converted into Eggs by a Bird in a Birdcage , and then offered to the King. This makes Gold Nuggets an infinite resource, as Meat is a renewable resource in the game.
+- A low cost method of obtaining Gold from the Pig King would be to place Lureplants on turf, such as Rocky Turf or Wooden Flooring, or a Boat , where they can't spawn Eyeplants, and repeatedly harvest the bait.
+- A quick method to amass Gold from the Pig King would be to make a few Fishing Rods and fish for Eels in the Caves , as each Eel trades for 5 Gold whether it is alive, dead or cooked.
+
+## Sounds
+
+Wrestling Match Theme

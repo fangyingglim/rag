@@ -1,0 +1,170 @@
+Gold Nugget (Don't Starve Together)
+
+Gold Nugget
+Hunger: 2; Health: 10; Sanity Restored: 0
+Food type: Elemental Elemental (non-survivor food)
+Stack: 20
+Dropped by: Gold Vein/DST Stalagmite/DST StalagmiteTall Burrow/DST Pirate Stash Pig King/DST King of the Merms Dragonfly/DST ×4-8 Loot Stash
+Description: Transmute Nitre into Gold Nuggets.
+Ingredient1: Nitre/DST ×3 ( Wilson only)
+Filters: 
+Skill: Transmute Ore II (for Wilson/Don't Starve Together ).
+Spawn code: "goldnugget"
+
+A Gold Nugget is a mineral that is a required item for many Crafting recipes.
+
+Gold Nuggets can be found by mining Boulders (with gold veins on their side) or Stalagmites (found only in Caves ). They can be found lying on the ground in Graveyards or Rocky biomes , and fall from the ceiling in Caves during Earthquakes . The Pig King will also exchange Gold Nuggets for certain items. They can be crafted by Wilson using Nitre if he has the " Transmute Ore II " skill unlocked. As some of the aforementioned items exchangeable for Gold Nuggets are renewable, this makes it a fully-renewable resource. Gold can also be farmable using Boulderbough .
+
+Like most other minerals, Gold Nuggets can be eaten by Slurtles and Snurtles , and Slurtles will attack a player carrying it if there aren't any other minerals in the immediate area.
+
+## Usage
+
+Gold Nugget/DST | × 2 | Twigs/DST | × 4 | Alchemy Engine/DST | Luxury Axe/DST
+
+Gold Nugget/DST | × 2 | Twigs/DST | × 4 | Alchemy Engine/DST | Opulent Pickaxe/DST
+
+Gold Nugget/DST | × 2 | Twigs/DST | × 4 | Alchemy Engine/DST | Regal Shovel/DST
+
+Gold Nugget/DST | × 2 | Twigs/DST | × 4 | Alchemy Engine/DST | Snazzy Pitchfork
+
+Gold Nugget/DST | × 4 | Pig Skin/DST | × 4 | Beefalo Wool/DST | × 4 | Alchemy Engine/DST | Saddle/DST
+
+Gold Nugget/DST | × 2 | Walrus Tusk/DST | Steel Wool/DST | Alchemy Engine/DST | Brush/DST
+
+Gold Nugget/DST | Papyrus/DST | Science Machine/DST | Compass/DST
+
+Gold Nugget/DST | Log/DST | × 4 | Rocks/DST | × 4 | Interface arrow right | Science Machine/DST
+
+Gold Nugget/DST | × 2 | Boards/DST | × 2 | Science Machine/DST | Thermal Measurer/DST
+
+Gold Nugget/DST | × 2 | Boards/DST | × 2 | Rope/DST | × 2 | Science Machine/DST | Rainometer/DST
+
+Gold Nugget/DST | Straw Hat/DST | Fireflies/DST | Alchemy Engine/DST | Miner Hat/DST
+
+Gold Nugget/DST | × 2 | Walrus Tusk/DST | Twigs/DST | × 4 | Alchemy Engine/DST | Walking Cane/DST
+
+Gold Nugget/DST | × 6 | Papyrus/DST | × 2 | Seeds/DST | × 2 | Alchemy Engine/DST | Birdcage/DST
+
+Gold Nugget/DST | × 3 | Blue Gem/DST | Prestihatitator/DST | Chilled Amulet/DST
+
+Gold Nugget/DST | × 4 | Nightmare Fuel/DST | × 2 | Red Gem/DST | Prestihatitator/DST | Night Light/DST
+
+Gold Nugget/DST | × 3 | Nightmare Fuel/DST | × 2 | Red Gem/DST | Prestihatitator/DST | Life Giving Amulet/DST
+
+Gold Nugget/DST | × 6 | Nightmare Fuel/DST | × 4 | Purple Gem/DST | × 1 | Shadow Manipulator/DST | Nightmare Amulet/DST
+
+Gold Nugget/DST | × 8 | Living Log/DST | × 4 | Nightmare Fuel/DST | × 4 | Shadow Manipulator/DST | Telelocator Focus/DST
+
+Gold Nugget/DST | × 4 | Cut Stone/DST | Science Machine/DST | Lightning Rod/DST
+
+Gold Nugget/DST | × 2 | Cut Stone/DST | Science Machine/DST | Electrical Doodad/DST
+
+Gold Nugget/DST | × 2 | Gears/DST | Cut Stone/DST | Alchemy Engine/DST | Ice Box/DST
+
+Gold Nugget/DST | × 10 | Boards/DST | × 4 | Scales/DST | Alchemy Engine/DST | Scaled Chest/DST
+
+Gold Nugget/DST | × 1 | Cut Stone/DST | × 1 | Log/DST | × 1 | Science Machine/DST | Pocket Scale
+
+Gold Nugget/DST | Flint/DST | Interface arrow right | Compass/DST
+
+Gold Nugget/DST | Cut Reeds/DST | × 2 | Saffron Feather | Science Machine/DST | Electric Dart
+
+Gold Nugget/DST | × 5 | Think Tank | Lightning Conductor
+
+Gold Nugget/DST | Pig Skin/DST | Science Machine/DST | Fashion Goggles
+
+Gold Nugget/DST | × 2 | Twigs/DST | × 4 | Alchemy Engine/DST | Splendid Garden Hoe
+
+Gold Nugget/DST | × 3 | Flint/DST | × 1 | Science Machine/DST | Beefalo Bell
+
+Gold Nugget/DST | × 1 | Rocks/DST | × 1 | Blueprint (rare) | Gold Flooring | × 4
+
+Gold Nugget/DST | × 1 | Rocks/DST | × 1 | Flint/DST | × 1 | Twigs/DST | × 1 | Sawhorse | Art?
+
+Gold Nugget/DST | × 1 | Twigs/DST | × 2 | Log/DST | × 2 | Feather Pencil/DST | × 1 | Sawhorse
+
+Gold Nugget/DST | × 3 | Electrical Doodad/DST | × 2 | Gears/DST | × 1 | Alchemy Engine/DST | Gramophone
+
+Gold Nugget/DST | Rope/DST | Petals/DST | × 3 | Interface arrow right | Willow's Lighter/DST | Willow
+
+Gold Nugget/DST | × 4 | Twigs/DST | × 1 | Interface arrow right | Golden Dumbbell | Wolfgang
+
+Gold Nugget/DST | × 2 | Charcoal/DST | × 6 | Twigs/DST | × 6 | Interface arrow right | Portable Crock Pot/DST | Warly
+
+Gold Nugget/DST | × 2 | Electrical Doodad/DST | × 2 | Twigs/DST | × 4 | Interface arrow right | Portable Grinding Mill | Warly
+
+Gold Nugget/DST | × 2 | Cut Stone/DST | × 3 | Twigs/DST | × 6 | Interface arrow right | Portable Seasoning Station/DST | Warly
+
+Gold Nugget/DST | × 2 | Trusty Tape | Fireflies/DST | Interface arrow right | Winona's Spotlight | Winona
+
+Gold Nugget/DST | Science Machine/DST | Gold Rounds | × 20 | Walter
+
+Gold Nugget/DST | × 2 | Rocks/DST | × 2 | Interface arrow right | Battle Helm/DST | Wigfrid
+
+Gold Nugget/DST | × 2 | Beefalo Wool/DST | × 2 | Marble/DST | × 1 | Interface arrow right | Commander's Helm | Wigfrid | Commander's Helm (Skill)
+
+Gold Nugget/DST | × 2 | Flint/DST | × 2 | Twigs/DST | × 2 | Interface arrow right | Battle Spear/DST | Wigfrid
+
+Gold Nugget/DST | × 4 | Beefalo Wool/DST | × 3 | Interface arrow right | Battle Rönd | Wigfrid | Battle Rönd (Skill)
+
+Gold Nugget/DST | × 3 | Boards/DST | × 2 | Azure Feather/DST | × 2 | Beeswax/DST | × 2 | Interface arrow right | Battle Call Canister | Wigfrid | Battle Call Canister (Skill)
+
+Gold Nugget/DST | × 4 | Marble/DST | × 3 | Azure Feather/DST | × 6 | Interface arrow right | Battle Saddle | Wigfrid | Battle Saddle (Skill)
+
+Gold Nugget/DST | × 2 | Boards/DST | × 2 | Rope/DST | × 1 | Interface arrow right | Shoo Box | Webber
+
+Gold Nugget/DST | Flint/DST | Twigs/DST | × 3 | Interface arrow right | Clockmaker's Tools | Wanda
+
+Gold Nugget/DST | × 2 | Time Pieces | Interface arrow right | Backstep Watch | Wanda
+
+Gold Nugget/DST | × 2 | Time Pieces | × 2 | Walrus Tusk/DST | Prestihatitator/DST | Backtrek Watch | Wanda
+
+Gold Nugget/DST | × 2 | Interface arrow right | Nitre/DST | × 1 | Wilson | Transmute Ore II
+
+Gold Nugget/DST | × 4 | Boards/DST | × 2 | Interface arrow right | Gobbler Shrine | Only during Year of the Gobbler event
+
+Gold Nugget/DST | × 4 | Boards/DST | × 2 | Interface arrow right | Varg Shrine | Only during Year of the Varg event
+
+Gold Nugget/DST | × 4 | Boards/DST | × 2 | Interface arrow right | Pig Shrine | Only during Year of the Pig King event
+
+Gold Nugget/DST | × 4 | Boards/DST | × 2 | Interface arrow right | Carrat Shrine | Only during Year of the Carrat event
+
+Gold Nugget/DST | × 4 | Boards/DST | × 2 | Interface arrow right | Beefalo Shrine | Only during Year of the Beefalo event
+
+Gold Nugget/DST | × 4 | Boards/DST | × 2 | Interface arrow right | Catcoon Shrine | Only during Year of the Catcoon event
+
+Gold Nugget/DST | × 4 | Boards/DST | × 2 | Interface arrow right | Bunnyman Shrine | Only during Year of the Bunnyman event
+
+Gold Nugget/DST | × 4 | Carrat Shrine | Carrat Item | Only during Year of the Carrat event
+
+Gold Nugget/DST | × 1 | Carrat Shrine | Starting Point Kit | Only during Year of the Carrat event
+
+Gold Nugget/DST | × 1 | Carrat Shrine | Finish Line Kit | Only during Year of the Carrat event
+
+Gold Nugget/DST | × 2 | Boards/DST | × 4 | Beefalo Wool/DST | × 2 | Beefalo Shrine | Judge's Booth Item | Only during Year of the Beefalo event
+
+Gold Nugget/DST | × 1 | Boards/DST | × 2 | Beefalo Shrine | Beefalo Stage Item | Only during Year of the Beefalo event
+
+Gold Nugget/DST | × 1 | Stinger/DST | × 1 | Silk/DST | × 2 | Beefalo Shrine | Sewing Machine Kit | Only during Year of the Beefalo event
+
+Gold Nugget/DST | × 3 | Dragonfly Shrine | Dragonfly Boat Kit | Only during Year of the Dragonfly event
+
+Gold Nugget/DST | × 1 | Dragonfly Shrine | Claw Oar | Only during Year of the Dragonfly event
+
+Gold Nugget/DST | × 4 | Dragonfly Shrine | Start Tower Kit | Only during Year of the Dragonfly event
+
+Gold Nugget/DST | × 1 | Cawnival Tokens | Only during Midsummer Cawnival event
+
+Gold Nugget/DST | × 1 | Seeds/DST | × 3 | Cawnival Sapling | Only during Midsummer Cawnival event
+
+Gold Nugget/DST | × 1 | Seeds/DST | × 3 | Prize Booth Kit | Only during Midsummer Cawnival event
+
+Gold Nugget/DST | × 1 | Seeds/DST | × 3 | Eggs in a Basket Kit | Only during Midsummer Cawnival event
+
+Gold Nugget/DST | × 1 | Seeds/DST | × 3 | Hubbub for Grub Kit | Only during Midsummer Cawnival event
+
+Gold Nugget/DST | × 1 | Seeds/DST | × 3 | Egg Scramble Kit | Only during Midsummer Cawnival event
+
+Gold Nugget/DST | Frog Legs/DST | Sanity Decrease | × 10 | Mad Scientist Lab | Phobic Experiment | Only during the Event : Hallowed Nights
+
+Gold Nugget/DST | × 2 | Silk/DST | × 6 | Pig Skin/DST | × 4 | Interface arrow right | Ammo Pouch | Walter | Ammo Hoarder

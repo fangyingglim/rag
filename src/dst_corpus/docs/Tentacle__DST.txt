@@ -1,0 +1,58 @@
+Tentacle (Don't Starve Together)
+
+Directional Sign For the similar trinket, see Dessicated Tentacle .
+
+Tentacle
+Health: 500
+Mob sanity: -40
+Special Ability: Retreats underground when not attacking
+Drops: Monster Meat ×2 Tentacle Spike 50% Tentacle Spots 20%
+Damage: 34
+Attack Period: 2
+Attack Range: 4
+Ice staff: 3
+Sleep dart: Immune
+Spawns From: On Tentacles (Only available when playing as Wickerbottom )
+Spawn code: "tentacle"
+
+Tentacles are hostile Monsters that specifically spawn in Marshes or Caves , though they will not spawn on world -generated roads . Wickerbottom can summon Tentacles using On Tentacles , one of her self-published books .
+
+When the player or mob approaches an area containing a Tentacle, bubbles will appear on the ground. Getting closer will cause the Tentacle to bulge out of the ground before extending fully. It will then try thrashing at anything within range, and will disappear back into the ground once there are no targets left.
+
+Tentacles take three blasts from the Ice Staff to be frozen and cannot be put to sleep or set on fire . When killed, they will drop 2 Monster Meat and can drop a Tentacle Spike or Tentacle Spots .
+
+## Behavior
+
+Tentacles are very dangerous because of their high damage and high health . They can only be seen once a creature or player gets relatively close, meaning that a careless player can easily walk into an area with many Tentacles without noticing them before being stun-locked and killed.
+
+At first, there will be a barely noticeable bubbling patch on the ground, followed by a piece of tentacle that looks like a purple bubble, which appears just before the Tentacle surfaces. When a creature is in range, the Tentacle will emerge and twirl around once before snapping and standing straight up. There is a brief delay before it strikes again. They will often hit an entity twice during their attack animation.
+
+As long as its current target is still in range, a Tentacle will not change targets even if something else attacks it, similar to Tallbirds .
+
+If its target moves out of range, the Tentacle will sink back down into the ground; it cannot move around or give chase. After going back underground, Tentacles will stay hidden until another target moves into range or directly hits them, at which point they begin to attack again.
+
+Due to Tentacles' aggressive nature, it is common to find drops from creatures they kill or from dead Tentacles killed by other creatures (usually Merms), lying on the Swamps. One Tentacle can sometimes kill a group of 4 Spiders on their own, though it depends on the situation. Due to this behavior, many players like to use Tentacles as a food and item supplier, especially when camping in or near a Marsh.
+
+Tentacles do not respawn upon death, making them a finite resource for most characters. Wickerbottom is the only character who can prevent Tentacles from becoming extinct by using the book On Tentacles . It is worth noting that even though Tentacles do not respawn, players can get the same loot from Big Tentacles (except for Monster Meat).
+
+## Hunting
+
+Tentacles cannot be stun locked. With most characters, it takes 15 strikes with a Spear to kill one. If properly timed, they can be attacked in between their strikes: when the player character is just out of the tentacle's range, the right time to start running toward the Tentacle for a hit is when the Tentacle comes down at the 4 o'clock direction. Attacking even slightly earlier will likely result in damage taken by the player. Although they appear to have an area attack, Tentacles actually attack targets individually. Due to this limitation, Pigs that attack if they get too close can easily kill a Tentacle if there are at least three of them.
+
+Tentacles will still produce an Insanity aura, even if it is still in the ground and out of attack range. Thus, the sanity meter is a good indication that a Tentacle is near. Additionally, there is a low growl that can be heard when a Tentacle is near, and the player can watch for the bubbling patch, though Sanity drain is still the best indication, as the Tentacle growl can easily get confused with the normal growling ambiance of the swamp. During Adventure Mode , the sanity meter indication can be a lifesaver if the player is traveling in a swamp at dusk or night.
+
+A safe, but time-consuming way to fight a Tentacle is to go right next to the spot where the Tentacle will come out, hit it as soon as the little nub appears, and dash to the side, out of its reach. Repeat after the Tentacle retracts into the ground.
+
+It can be easy to kill Tentacles with little to no work by finding some Rundown Houses , waiting for Dusk , and seeing if the Tentacle alarms the Merms . The stiff fight will end in Frog Legs , Monster Meat, Fish , and perhaps Tentacle Spots, or even a Tentacle Spike.
+
+Another easy way to kill a number of tentacles in Caves is to bring 2-3 Rock Lobsters . Tentacles will attack Rock Lobsters when they are led through them. The Rock Lobster that the tentacle attacks will curl up into a boulder, negating most of the incoming damage, while the other Rock Lobsters kill the Tentacle.
+
+Alternatively, one can use Gunpowder . A player can place a stack of three near a tentacle, ignite them and dash away. Even when hidden underground the tentacle will die instantly in the blast. A gunpowder stack of two can also be used, but the tentacle will need to be finished off with 2 swings of a Tentacle Spike. The player is usually fast enough to kill it before it manages to attack in this case. However, this case would require 3 consecutive swings of the Spear, which will allow for retaliation after the second swing.
+
+Below is the number of hits it takes with each weapon to kill a Tentacle when playing with characters with a default damage modifier. The Weather Pain , Brightshade Staff , and Bee Mine are not included due to their random natures. This table does not take into account the damage bonus gained from characters with a lunar or shadow affinity . It also does not take into account the 40% damage bonus Wendy gets from attacking the same mob as Abigail , Wanda's damage bonus with Shadow weapons (except for the Alarming Clock , which does accurately reflect that bonus), or Wolfgang's damage multiplier when he isn't mighty .
+
+It takes 3 blasts with an Ice Staff to freeze Tentacle, and it is immune to being put to sleep.
+
+## Shadow Rift Content
+
+This content is available only after activating the Shadow Rift Shadow Rift If it gets caught in the Acid Rain its attack damage will rise to +50% and damage taken will rise to +25%. The fact that it is subject to the effect can be deduced by the special breath that it will emit.

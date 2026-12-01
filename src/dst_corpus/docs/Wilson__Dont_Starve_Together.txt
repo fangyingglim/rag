@@ -1,0 +1,102 @@
+Wilson (Don't Starve Together)
+
+Wilson
+Status: Health: 150; Hunger: 150; Sanity: 200
+Special Filter: 
+Favorite Food: Bacon and Eggs
+Code: "wilson"
+
+## Unlocking
+
+Like most characters in Don't Starve Together , Wilson is available for free.
+
+## Perks
+
+- Wilson grows a beard over time. It provides varying degrees of Freezing resistance depending on the length, and can be shaved with a Razor to yield Beard Hair and restore +10 Sanity . The statistics of each stage of growth are shown below:
+
+Stage Growth Time Beard Hair Yield Insulation Short 4 days 1 (0.25/day) 15 Long 8 days 3 (0.43/day) 45 Magnificent 16 days 9 (0.6/day) 135
+
+- Wilson's favorite food is Bacon and Eggs , which restores an additional +15 Hunger than usual.
+
+## Skill Tree
+
+### Torch
+
+Skill: Torch Longevity 1 Torch Longevity I; Prerequisites: Available from start; Description: Torches last a little longer.; Notes: Increases the durability of Torches by 19% (total of 90 seconds).
+Skill: Torch Longevity 2 Torch Longevity II; Prerequisites: Unlock "Torch Longevity I"; Description: Torches last a fair amount longer.; Notes: Increases the durability of Torches by 47% (total of 110 seconds).
+Skill: Torch Longevity 3 Torch Longevity III; Prerequisites: Unlock "Torch Longevity II"; Description: Torches last a lot longer.; Notes: Increases the durability of Torches by 100% (total of 150 seconds).
+Skill: Torch Range 1 Torch Range I; Prerequisites: Available from start; Description: Torches are a little brighter.; Notes: Increases the light radius of Torches to 1.5 tiles.
+Skill: Torch Range 2 Torch Range II; Prerequisites: Unlock "Torch Range I"; Description: Torches are a fair amount brighter.; Notes: Increases the light radius of Torches to 2 tiles.
+Skill: Torch Range 3 Torch Range III; Prerequisites: Unlock "Torch Range II"; Description: Torches are a lot brighter.; Notes: Increases the light radius of Torches to 2.5 tiles.
+Skill: Torch Toss; Prerequisites: Learn 3 Torch skills to unlock.; Description: Uses a scientifically formulated trajectory to always land right side up.; Notes: Unlocks the ability to throw Torches on the ground, where they continue to burn and emit light until picked up.
+
+### Alchemy
+
+Skill: Transmutation; Prerequisites: Available from start; Description: Transform 3 Twigs into a Log . Transform a Log into 2 Twigs.; Notes: Twigs × 3 Interface arrow right Log × 1 Log × 1 Interface arrow right Twigs × 2
+Twigs | × 3 | Interface arrow right | Log | × 1
+Log | × 1 | Interface arrow right | Twigs | × 2
+Skill: Transmute Ore I; Prerequisites: Unlock "Transmutation"; Description: Transform 3 Rocks into a Flint . Transform 2 Flint into Rocks.; Notes: Rocks × 3 Interface arrow right Flint × 1 Flint × 2 Interface arrow right Rocks × 1
+Rocks | × 3 | Interface arrow right | Flint | × 1
+Flint | × 2 | Interface arrow right | Rocks | × 1
+Skill: Transmute Ore II; Prerequisites: Unlock "Transmute Ore I"; Description: Transform 3 Nitre into a Gold Nugget . Transform 2 Gold Nuggets into Nitre.; Notes: Nitre × 3 Interface arrow right Gold Nugget × 1 Gold Nugget × 2 Interface arrow right Nitre × 1
+Nitre | × 3 | Interface arrow right | Gold Nugget | × 1
+Gold Nugget | × 2 | Interface arrow right | Nitre | × 1
+Skill: Transmute Ore III; Prerequisites: Unlock "Transmute Ore II"; Description: Transform 2 Cut Stone into Marble . Transform Marble into Cut Stone. Transform 2 Marble into Moon Rock .; Notes: Cut Stone × 2 Interface arrow right Marble × 1 Marble × 1 Interface arrow right Cut Stone × 1 Marble × 2 Interface arrow right Moon Rock × 1
+Cut Stone | × 2 | Interface arrow right | Marble | × 1
+Marble | × 1 | Interface arrow right | Cut Stone | × 1
+Marble | × 2 | Interface arrow right | Moon Rock | × 1
+Skill: Transmute Gems I; Prerequisites: Unlock "Transmutation"; Description: Transform 2 Red Gems into a Blue Gem . Transform 2 Blue Gems into a Red Gem. Transform a Blue and Red Gem into a Purple Gem .; Notes: Red Gem × 2 Interface arrow right Blue Gem × 1 Blue Gem × 2 Interface arrow right Red Gem × 1 Red Gem × 1 Blue Gem × 1 Interface arrow right Purple Gem × 1
+Red Gem | × 2 | Interface arrow right | Blue Gem | × 1
+Blue Gem | × 2 | Interface arrow right | Red Gem | × 1
+Red Gem | × 1 | Blue Gem | × 1 | Interface arrow right | Purple Gem | × 1
+Skill: Transmute Gems II; Prerequisites: Unlock "Transmute Gems I"; Description: Transform 3 Purple Gems into an Orange Gem . Transform 3 Orange Gems into a Yellow Gem .; Notes: Purple Gem × 3 Interface arrow right Orange Gem × 1 Orange Gem × 3 Interface arrow right Yellow Gem × 1
+Purple Gem | × 3 | Interface arrow right | Orange Gem | × 1
+Orange Gem | × 3 | Interface arrow right | Yellow Gem | × 1
+
+Skill: Transmute Gems III; Prerequisites: Unlock "Transmute Gems II"; Description: Transform 3 Yellow Gems into a Green Gem . Transform 6 Gems of different colors into an Iridescent Gem .; Notes: Yellow Gem × 3 Interface arrow right Green Gem × 1 Red Gem × 1 Blue Gem × 1 Purple Gem × 1 Orange Gem × 1 Yellow Gem × 1 Green Gem × 1 Interface arrow right Iridescent Gem × 1
+Yellow Gem | × 3 | Interface arrow right | Green Gem | × 1
+Red Gem | × 1 | Blue Gem | × 1 | Purple Gem | × 1 | Orange Gem | × 1 | Yellow Gem | × 1 | Green Gem | × 1 | Interface arrow right | Iridescent Gem | × 1
+Skill: Transmute Icky I; Prerequisites: Unlock "Transmutation"; Description: Transform 3 Morsels into a Meat . Transform a Meat into 2 Morsels.; Notes: Morsel × 3 Interface arrow right Meat × 1 Meat × 1 Interface arrow right Morsel × 2
+Morsel | × 3 | Interface arrow right | Meat | × 1
+Meat | × 1 | Interface arrow right | Morsel | × 2
+Skill: Transmute Icky II; Prerequisites: Unlock "Transmute Icky I"; Description: Transform 2 Beard Hair into Beefalo Wool . Transform 2 Beefalo Wool into Beard Hair.; Notes: Beard Hair × 2 Interface arrow right Beefalo Wool × 1 Beefalo Wool × 2 Interface arrow right Beard Hair × 1
+Beard Hair | × 2 | Interface arrow right | Beefalo Wool | × 1
+Beefalo Wool | × 2 | Interface arrow right | Beard Hair | × 1
+Skill: Transmute Icky III; Prerequisites: Unlock "Transmute Icky II"; Description: Transform 6 Rot into Manure . Transform 2 Hound's Teeth into a Bone Shards . Transform 2 Bone Shards into a Hound's Tooth.; Notes: Rot × 6 Interface arrow right Manure × 1 Hound's Tooth × 2 Interface arrow right Bone Shards × 1 Bone Shards × 2 Interface arrow right Hound's Tooth × 1
+Rot | × 6 | Interface arrow right | Manure | × 1
+Hound's Tooth | × 2 | Interface arrow right | Bone Shards | × 1
+Bone Shards | × 2 | Interface arrow right | Hound's Tooth | × 1
+
+### Beard
+
+Skill: Beard Insulation 1 Beard Insulation I; Prerequisites: Available from start; Description: Gain high insulation from your beard.; Notes: Increases insulation from Wilson's beard by 20% (equals to 18/54/162 points for each beard stage).
+Skill: Beard Insulation 2 Beard Insulation II; Prerequisites: Unlock "Beard Insulation I"; Description: Gain higher insulation from your beard.; Notes: Increases insulation from Wilson's beard by 40% (equals to 21/63/189 points for each beard stage).
+Skill: Beard Insulation 3 Beard Insulation III; Prerequisites: Unlock "Beard Insulation II"; Description: Gain highest insulation from your beard.; Notes: Increases insulation from Wilson's beard by 60% (equals to 24/72/216 points for each beard stage).
+Skill: Beard Growth 1 Beard Growth I; Prerequisites: Available from start; Description: Your magnificent beard grows a little faster.; Notes: Accelerates Wilson's beard growth to 3/7/15 days for each beard stage.
+Skill: Beard Growth 2 Beard Growth II; Prerequisites: Unlock "Beard Growth I"; Description: Your magnificent beard grows a fair amount faster.; Notes: Accelerates Wilson's beard growth to 3/6/12 days for each beard stage.
+Skill: Beard Growth 3 Beard Growth III; Prerequisites: Unlock "Beard Growth II"; Description: Your magnificent beard grows much faster.; Notes: Accelerates Wilson's beard growth to 2/5/10 days for each beard stage.
+Skill: Beard Hair Storage; Prerequisites: Learn 3 Beard skills to unlock.; Description: Stash food in your beard.; Notes: Unlocks the ability to store food items in Wilson's beard. The number of slots ranges from 1-3 , depending on the beard stage.
+
+### Affinity
+
+Skill: Shadow Courtier; Prerequisites: Unlock a total of 12 skills. Defeat Ancient Fuelweaver . Have no Lunar Affinity; Description: The Queen will reward your loyalty with the secrets of Shadow Transmutation.; Notes: Wilson gains +10% protection from Shadow Aligned creatures and deal +10% damage to Lunar Aligned creatures. Unlocks the following crafting recipes for Pure Horror , Dreadstone , and Nightmare Fuel : Dreadstone × 1 Interface arrow right Pure Horror × 2 Pure Horror × 3 Interface arrow right Dreadstone × 1 Pure Horror × 1 Interface arrow right Nightmare Fuel × 2
+Dreadstone | × 1 | Interface arrow right | Pure Horror | × 2
+Pure Horror | × 3 | Interface arrow right | Dreadstone | × 1
+Pure Horror | × 1 | Interface arrow right | Nightmare Fuel | × 2
+Skill: Lunar Innovator; Prerequisites: Unlock a total of 12 skills. Defeat Celestial Champion . Have no Shadow Affinity; Description: The Cryptic Founder will reward your curiosity with the secrets of Lunar Transmutation.; Notes: Wilson gains +10% protection from Lunar Aligned creatures and deal +10% damage to Shadow Aligned creatures. Unlocks the following crafting recipes for Pure Brilliance and Infused Moon Shards : Infused Moon Shard × 3 Interface arrow right Pure Brilliance × 1 Pure Brilliance × 1 Interface arrow right Infused Moon Shard × 2
+Infused Moon Shard | × 3 | Interface arrow right | Pure Brilliance | × 1
+Pure Brilliance | × 1 | Interface arrow right | Infused Moon Shard | × 2
+
+## Tips
+
+- The earliest one can build a Meat Effigy is on day 11. Shave as soon as possible for 1 hair, and shave the Long Beard for the other 3. This is not the most efficient way, but it is the quickest (outside of lowering Sanity to hunt Beardlings ).
+- As the Beard doesn't grow longer after 16 days and the player loses it on resurrection or by changing characters, it is most efficient to shave after every sixteenth day, unless Winter is coming.
+- In terms of gaining Sanity, shaving every 5 days will yield the best results.
+- Wilson's Beard will take exactly 15 days to grow to its full length (full length at the beginning of day 16). Since Winter starts on day 21 on default settings, the player can easily survive the cold with just a full Beard and a Thermal Stone . The Beard, unlike clothing , does not have durability and will provide insulation so long as he does not shave. Wilson can still shave the Beard after four days (for one Beard Hair) and still have a full Beard by winter. It is also possible to shave after reaching a long Beard length (8 days), as while Wilson will not start winter with a full Beard, the first few days are more mild and will allow for time to grow. It is advised to shave at the beginning of Summer Season due to the Beard slower the rate at which Wilson cooling.
+- Wilson with Transmute Gems III skill can activate the Ancient Archive early by defeating Dragonfly .
+- If any Meats or Morsels are near spoiling, Wilson can transmute it with his Transmute Icky I skill to refresh it back to another form and vice versa.
+- With Wilson’s Transmute Icky I skill, you can transmutate one Meat into two Morsels . These can then be used to get two Eggs from a caged bird, as opposed to the singular one from just the Meat .
+- Meat-related items that are stored in Wilson's Beard with the Beard Hair Storage skill prevents Bunnymen from detecting them.
+- Wilson's Transmute Icky III skill can help provide Bone Shards for Warly's Bone Bouillon dish or Wanda's Second Chance Watch . Said skill can be used to make Rain protection gear like the Rain Hat , Eyebrella or Rain Coat without needing to break any skeletons. Moreover, Wilson can transmute Hound's Tooth from its skill for the Howlitzer ammo slot.
+- With Transmutate Ores II, Wilson can transmutate Marble (which can be farmed effectively with marble trees) into Cut Stone , allowing for an alternative way to create cheap Cut Stone. This way you can use Rocks on other things.
+- Wilson's Lunar Innovator skill when paired with Wickerbottom can transmute all the Infused Moon Shards that had been harvested to get a large amount of Pure Brilliance .

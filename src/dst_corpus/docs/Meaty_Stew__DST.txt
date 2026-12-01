@@ -1,0 +1,38 @@
+Meaty Stew (Don't Starve Together)
+
+Meaty Stew
+Hunger: 150; Health: 12; Sanity Restored: 5
+Food type: Meat Food Type
+Spoil: 10 Days
+Can be burned: Can be Burned
+Stack: 40
+Food recipe: Meats x3.0 Filler x1
+Cooktime: 15 sec
+Priority: 0
+Spawn code: "bonestew"
+
+Meaty Stew is a Crock Pot food item cooked by adding 3.0 units of Meats . It takes 15 seconds to cook. It is one of the most filling food items in the game, restoring an astounding 150 Hunger .
+
+Adding Twigs , Mandrakes , Tallbird Eggs , any sweeteners , or more than one Monster Meat will result in Kabobs , Mandrake Soup , Bacon and Eggs , Honey Ham , or Monster Lasagna respectively. Because of the high Meats value requirement and prohibition of multiple Monster Meat, at least 1 piece of normal Meat is required to cook Meaty Stew.
+
+Meaty Stew fills a stomach significantly more than its components alone. As such, it boasts an incredible ingredient-to-output efficiency, rivaling Meatballs made with ice whilst not requiring any filler. It will completely fill the belly of all characters, except for Wolfgang , Webber , Warly , Wortox , Wanda , and WX-78 (with either Gastrogain Circuit installed). To avoid wasting hunger value, it's best to hold off on eating Meaty Stew until a character is either starving, or about to (for instance, after sleeping ).
+
+Meaty Stew ties with Cooked Mandrake , Fresh Fruit Crepes , and Tall Scotch Eggs as the most belly-filling food in the game. While it lacks the health boost of the latter two and the small sanity boost of crepes, it does not require any limited, unrenewable or exceptionally rare ingredients and can be depended on as a staple food source.
+
+## Recipe
+
+Meats | × 3.0 | Filler | Crock Pot | Meaty Stew | Filler cannot be Inedibles .
+
+## Examples
+
+Meat | Monster Meat | Morsel | × 2 | Crock Pot | Meaty Stew
+
+Meat | × 2 | Monster Meat | Carrot | Crock Pot | Meaty Stew
+
+Meat | Leafy Meat | Monster Meat | Egg | Crock Pot | Meaty Stew
+
+Normal Meats | × 3 | Ice | Crock Pot | Meaty Stew
+
+Raw Fish | Leafy Meat | Monster Meat | Kelp Fronds | Crock Pot | Meaty Stew
+
+Monster Meat | × 1 | Leafy Meat | × 1 | Frog Legs | × 1 | Frog Legs | × 1 | Crock Pot | Meaty Stew

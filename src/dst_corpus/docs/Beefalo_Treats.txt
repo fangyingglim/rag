@@ -1,0 +1,28 @@
+Beefalo Treats (Don't Starve Together)
+
+Beefalo Treats
+Hunger: 25; Health: 75; Sanity Restored: 0
+Food type: Roughage Roughage (non-survivor food)
+Spoil: 20 Days
+Can be burned: Can be Burned
+Stack: 40
+Food recipe: Inedible x1 Forget-Me-Lots x1 Birchnuts x1 Filler x1
+Cooktime: 40 sec
+Priority: -4
+Spawn code: "beefalotreat"
+
+Beefalo Treats is a food item exclusive to Don't Starve Together that can only be fed to Beefalos . It is prepared in a Crock Pot from Inedibles , Birchnut seed and Forget-Me-Lots .
+
+Beefalo receive 4 times the listed healing value of any food so they restore 300 health, making them the best beefalo healing item in the game. Dragonpie and Trail Mix keep for 15 days (5 days shorter than Beefalo Treats) and can be eaten by the player, but only restore 160 and 120 hp respectively to beefalo. Additional healing foods for Beefalo are listed in Beefalo .
+
+## Recipe
+
+Inedible | Forget-Me-Lots All | Birchnuts | Filler | Crock Pot | Beefalo Treats | Filler cannot be Meat , Fishes , Monster Food , Eggs , Dairy , and Magic Value .
+
+## Examples
+
+Twigs | Forget-Me-Lots | Birchnut | Ice | Crock Pot | Beefalo Treats
+
+Twigs | × 2 | Dried Forget-Me-Lots | Birchnut | Crock Pot | Beefalo Treats
+
+Bone Shards | Forget-Me-Lots | Birchnut | Berries | Crock Pot | Beefalo Treats

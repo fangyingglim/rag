@@ -1,0 +1,37 @@
+Pierogi (Don't Starve Together)
+
+Pierogi
+Hunger: 37.5; Health: 40; Sanity Restored: 5
+Food type: Meat Food Type
+Spoil: 20 Days
+Can be burned: Can be Burned
+Stack: 40
+Food recipe: Eggs x1 Meats x0.25 Vegetables x0.5 Filler x1
+Cooktime: 20 sec
+Priority: 5
+Spawn code: "perogies"
+
+Pierogi are a Meat Food Item cooked in the Crock Pot by adding at any Meat, 1 Egg , and 0.5 Vegetable. It takes 20 seconds to cook.
+
+Adding 2 Monster Foods will result in Monster Lasagna . Adding 1 Mandrake will result in Mandrake Soup . Adding 1 Twig will result in Kabobs . Using Pepper as the vegetable or filler will instead result in Stuffed Pepper Poppers .
+
+## Recipe
+
+Eggs | Meats | × 0.25 | Vegetables | × 0.5 | Filler | Crock Pot | Pierogi | Filler cannot be Inedibles .
+
+## Examples
+
+Monster Meat | Egg | Red Cap | × 2 | Crock Pot | Pierogi | Prototype A recipe for Pierogi that extenuates a lot of useful hunger value.
+
+Morsel | Egg | Carrot | Ice | Crock Pot | Pierogi
+
+Monster Meat | Egg | Kelp Fronds | × 2 | Crock Pot | Pierogi
+
+Monster Meat | Egg | Ripe Stone Fruit | Ripe Stone Fruit | Crock Pot | Pierogi
+
+Monster Meat | Egg | Cactus Flesh | Cactus Flower | Crock Pot | Pierogi
+
+## Tips
+
+- Pierogi replenish as much hunger as Honey Nuggets , but heal for a substantial amount of health (40 health, 10 more than Honey Poultice ). It requires Eggs from a Birdcage , which is relatively resource-intensive to craft (or a Tallbird Egg , although there are better uses for it), which means it can take a while before one is able to reliably make this recipe, but it can easily become a source of healing for a well-prepared survivor.
+- Pierogi have an exceptional spoilage time of 20 days, which makes them a good alternative for Honey Poultice while making long expeditions, or if one needs to increase the longevity of their meat stock. Bacon and Eggs have an identical spoilage time and can be made with almost the same recipe (substituting a Vegetable with an Egg), though it restores twice the hunger at the cost of half the health. As such, Bacon and Eggs are better for expeditions where one will expect to take some damage, but still require filling a half-empty belly.

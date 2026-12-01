@@ -1,0 +1,148 @@
+Freezing (Don't Starve Together)
+
+Harp Statue | This article is incomplete because of the evil sabotage by Maxwell ... . Please help to improve the article , or discuss the issue with the community on the talk page according to the talk page etiquette or on our Discord.
+
+Freezing is a game mechanic which makes surviving Winter more difficult. Freezing can also occur during the last night of Autumn or during heavy rainfall in Spring , in the Reign of Giants DLC. Whenever the player is away from a heat source for too long they will begin to freeze.
+
+Freezing occurs when body temperature drops below 0° . At 5° The edges of the screen will become encrusted with ice, as a warning to the player that they are about to freeze. If a source of heat cannot be found, a second layer of ice crust will form over the edges when body temperature drops below 0° , causing the player to take damage of 1.25 Health per second. Freezing stops when the body temperature goes above 0° .
+
+In the absence of a heat source or insulated clothing, the player's body temperature will decrease at a rate of 1° per second. This rate can be slowed by carrying a charged Thermal Stone , wearing insulated Clothing or growing a Beard . Near a sufficiently warm heat source, the player's body temperature will increase at a maximum rate of 1° per second when body temperature is above 0° . If body temperature is below 0° , it will warm at a maximum rate of 5° per second.
+
+## Survival
+
+### Fire
+
+The best way to have a reliable and steady source of fire is by having a Campfire , Fire Pit or a Dwarf Star .
+
+In emergencies, objects and even creatures can also be set on fire for an immediate source of warmth. A single flammable item can be dropped on the ground and lit on fire with a Torch to provide a small, but limited, amount of heat. With enough fuel, small fires like this can provide enough warmth to get to a better source of heat. This might be dangerous (or advantageous) however as nearby flammable objects can catch fire as well. To prevent such an emergency, a campfire or fire pit can be crafted without placing it.
+
+### Insulated Clothing
+
+One of the best options for traveling away from a fire during Winter is to wear clothing that provides insulation. These items reduce the rate at which body temperature decreases. Having several items equipped at the same time provides a cumulative bonus. Insulated clothing only delays Freezing, however, and sooner or later the player will be forced to return to a source of warmth. There are three tiers of clothing, each allowing the player to be away from a fire longer than the lower tiers.
+
+### Food
+
+When any DLC is active, certain food items will temporarily warm the player.
+
+Food that warms up for a duration of time increases the player's temperature by 1° per second for a duration of time, up to a maximum of 62°. Some foods increases the player's perceived temperature (according to world temperature) by a set amount for a period of time and can cause overheating.
+
+Most warm food cools off, with a faster rate in an Ice Box , and lose its ability to warm up players.
+
+Food: Stuffed Eggplant; Effect: Warm up for 5 seconds
+Food: Bunny Stew Don't Starve Together; Effect: Warm up for 5 seconds
+Food: Soothing Tea Don't Starve Together; Effect: Warm up for 5 seconds
+Food: Dragonpie; Effect: Warm up for 10 seconds
+Food: Honey Ham; Effect: Warm up for 10 seconds
+Food: Turkey Dinner; Effect: Warm up for 10 seconds
+Food: Spicy Chili; Effect: Warm up for 15 seconds
+Food: Meaty Stew Reign of Giants Shipwrecked; Effect: Warm up for 15 seconds
+Food: Kabobs Don't Starve Together; Effect: Warm up for 15 seconds
+Food: Stuffed Pepper Poppers Don't Starve Together; Effect: Warm up for 15 seconds
+Food: Figkabab Don't Starve Together; Effect: Warm up for 15 seconds
+Food: Figgy Frogwich Don't Starve Together; Effect: Warm up for 15 seconds
+Food: Chili Flakes Any dishes with Chili Flakes Don't Starve Together; Effect: Warm up for 15 seconds Cannot cool
+Food: Apple Cider Don't Starve Together; Effect: Warm up for 15 seconds Cannot cool
+Food: Hot Cocoa Don't Starve Together; Effect: Warm up for 15 seconds Cannot cool
+Food: Tea Hamlet icon; Effect: Player temperature +15° for two minutes Cannot cool
+Food: Fire Nettle Tea Don't Starve Together; Effect: Player temperature +40° for two minutes Cannot cool
+Food: Hot Dragon Chili Salad; Effect: Player temperature +40° for five minutes Cannot cool
+Food: Fire Nettle Fronds and Dried Fire Nettle Frond; Effect: Increase the player's perceived temperature by 60° for one minute May overheat
+Food: Heat Gland; Effect: Increase the player's perceived temperature by 60° for one minute May overheat
+
+### Other options
+
+- Thermal Stones can be used to store heat.
+- Wilson 's and Webber 's Beards provide additional insulation, depending on their length. In DST icon only, Woodie 's beard will also provide insulation.
+- Werebeaver has additional insulation.
+- Willow's Lighter produces a very small amount of heat, but can also be used to light surroundings on fire for emergency heat.
+- When WX-78 is experiencing System Overload, they are immune to Freezing. (Not applicable in DST icon )
+- Items can be set on fire in the inventory to warm oneself, but as your character is technically on fire, only Willow can benefit from this and one should avoid flammable objects to avoid setting them aflame. (Not applicable in DST icon )
+- In DST icon only, WX-78 can use their thermal circuit to completely negate the freezing damage of winter.
+
+## Game Mechanics
+
+Freezing mechanics are based on the temperature implementations in the game. A player character has a body temperature , which ranges from -20° to 40° ( 90° in DLCs and DST). Any time body temperature falls below 0° , the character will take 1.25 damage per second.
+
+### Rate of Temperature Change
+
+Ambient temperature is a key factor influencing a character's body temperature. Body temperature will attempt to match the ambient temperature at one of two rates: the ambient delta which is determined by all heat and cold sources, or the insulated rate which depends on insulation values of clothing worn by the character. The rate is in degrees per second, and the game will choose whichever value is larger.
+
+#### Ambient Delta
+
+The ambient delta is a rate that takes into account the total effect of all heat sources affecting the player, including the weather, campfires and Thermal Stones. It is also a function of the player's current temperature.
+
+The rate determined by the ambient delta is given by:
+
+where the warming cap is a value equal to 1 or 5, and the net temperature effect (net_temp_eff) is the effect of a heat/cold source on the player's body temperature. The ambient delta is either the warming cap or the sum of the net temperature effects (whichever value is smaller).
+
+The warming cap is the maximum rate of temperature increase, and depends on the player's body temperature. The rate will be +5° per second while the player's body temperature is below the freezing point of 0° , and +1° per second once the player's body temperature is warmer than the freezing point.
+
+The net temperature effect of a heat/cold source depends on the difference between the heat source temperature (values listed in the Heat Sources table below) and the player's body temperature:
+
+Heat Source: Small character fire; Temperature: 50°; Duration: 6 seconds
+Heat Source: Medium character fire; Temperature: 65°; Duration: 8 seconds
+Heat Source: Large character fire; Temperature: 80°; Duration: 10 seconds
+Heat Source: Small burnable object; Temperature: 70°; Duration: 3 - 30 seconds
+Heat Source: Medium burnable object; Temperature: 120°; Duration: 10 - 30 seconds
+Heat Source: Large burnable object; Temperature: 180°; Duration: 15 seconds
+Heat Source: Burning Trees; Temperature: 220°; Duration: 15 seconds; 45 seconds in Don't Starve Together
+Heat Source: Campfire Fire Pit Obsidian Fire Pit Shipwrecked Chiminea Shipwrecked; Temperature: 70° / 85° / 100° / 115°; Duration: variable (affected by rain , except for Chiminea )
+Heat Source: Scaled Furnace Don't Starve Together; Temperature: 115°; Duration: Infinite
+Heat Source: Dwarf Star; Temperature: 100°; Duration: 2 minutes 3.5 days in Don't Starve Together
+Heat Source: Fire Ball Don't Starve Together; Temperature: 100°; Duration: 1 day
+Heat Source: Thermal Stone Don't Starve icon Reign of Giants Shipwrecked Hamlet; Temperature: Up to 90°, same as its internal temperature; Duration: drops 1° every 5 seconds
+Heat Source: Thermal Stone (stage 4) Don't Starve Together; Temperature: 40°; Duration: 100 seconds
+Heat Source: Thermal Stone (stage 5) Don't Starve Together; Temperature: 60°; Duration: variable (depends on initial internal temperature)
+Heat Source: Fire Willow ( Willow only); Temperature: 20°; Duration: 4-8 seconds
+Heat Source: Light Source when spawning Don't Starve Together; Temperature: 10°; Duration: Until next day starts
+Heat Source: Magma Don't Starve Together; Temperature: 500°; Duration: Infinite
+Heat Source: Hot Spring Don't Starve Together; Temperature: 45°; Duration: Infinite
+Heat Source: Hot Spring (Bath Bombed) Don't Starve Together; Temperature: 90°; Duration: Until next full moon
+Heat Source: Scorching Sunfish Don't Starve Together; Temperature: 70°; Duration: 1 day (spoils)
+
+In the absence of any heat source, the ambient delta will be -1, which means the player's body temperature will drop by 1 degree per second without insulation until it reaches the ambient temperature.
+
+#### Distance
+
+Environmental heat sources (e.g. Fire Pit), the net temperature effect will decrease with distance and becomes 0 at 10 units away from the source. A Scaled Furnace , Polar Light , or fresh Dwarf Star radiate heat/cold enough to affect thermal stones up to 2 tiles away. Campfire and Endothermic Fire only radiate one tile.
+
+#### Insulated Rate
+
+When the ambient delta is smaller than the insulated rate, the player's body temperature will decrease by:
+
+where total_insulation is the sum of the insulation values by all worn equipment. Insulation only becomes a factor if the ambient delta is less than 0 (i.e. all ambient heat carried and in the environment is still colder than the player's body temperature). The warmest combination of equipment is a Puffy Vest, Beefalo Hat and fully grown beard (if playing as Wilson). This will add up to 615 points of insulation and gives a rate of -0.0465 degrees per second, which means the player's temperature will drop by 1 degree every 21.5 seconds.
+
+Item: Wes Don't Starve Together; Insulation: -30; Slot: Character
+Item: Willow Don't Starve Together; Insulation: -30 (or 30 with Bernie ); Slot: Character
+Item: Rabbit Earmuffs; Insulation: 60; Slot: Head
+Item: Dapper Vest; Insulation: 60; Slot: Chest
+Item: Breezy Vest; Insulation: 60; Slot: Chest
+Item: Cat Cap Reign of Giants; Insulation: 60; Slot: Head
+Item: Rain Coat Reign of Giants; Insulation: 60; Slot: Chest
+Item: Snakeskin Jacket Shipwrecked; Insulation: 60; Slot: Chest
+Item: Commander's Helm Don't Starve Together; Insulation: 60; Slot: Head
+Item: Winter Hat; Insulation: 120; Slot: Head
+Item: Tam o' Shanter; Insulation: 120; Slot: Head
+Item: Beefalo Hat; Insulation: 240; Slot: Head
+Item: Puffy Vest; Insulation: 240; Slot: Chest
+Item: Hibearnation Vest Reign of Giants; Insulation: 240; Slot: Chest
+Item: Blubber Suit Shipwrecked; Insulation: 240; Slot: Chest
+Item: Beard Magnificent Beard (affected by length, Wilson only); Insulation: 0 / 15 / 45 / 135; Slot: Face
+Item: Beard Silky Smooth Beard (affected by length, Webber only) Reign of Giants; Insulation: 0 / 11.25 / 33.75 / 67.5; Slot: Face
+Item: Woodie Don't Starve Together; Insulation: 45; Slot: Character
+Item: Werebeaver Weremoose Weregoose Woodie's Wereforms; Insulation: Immune (240 Don't Starve Together ); Slot: Character
+Item: Wilba Hamlet icon; Insulation: Immune; Slot: Character
+
+Note: For the purpose of calculating a Thermal Stone 's own temperature loss, a fixed insulation of 120 is used. This value is not added to the player's total insulation, nor does the player's insulation affect the Thermal Stone in any way. A Thermal Stone cools at the same rate on the ground as it does in the inventory.
+
+## Don't Starve Together
+
+In Don't Starve Together , winter insulation will only take effect when the ambient temperature is below 35 degrees. Above 35 degrees, winter insulation has no effect and the player's body temperature will decrease at a max rate of 1 degree per second (when below 70 degrees) despite wearing items such as a beefalo hat near an endothermic fire pit. Additionally, the thaw rate of 5° per second when the player's body temperature is below 0° will also not take effect. This means that they will warm at a max rate of 1° per second, and that this rate can be slowed by summer insulation.
+
+Thermal stones in Don't Starve Together behave differently than in Don't Starve . The stage of the thermal stone is based on its internal temperature relative to the ambient temperature rather than at fixed temperature values. Also, thermal stones emit a fixed temperature for each stage (40 degrees for stage 4, and 60 degrees for stage 5). This temperature is distinct from the stone's internal temperature, which still drops at the 120 insulation rate.
+
+Willow will take damage from freezing at double the regular rate (2.5 health per second).
+
+## Tips
+
+- Thermal Stones only work while their temperature is greater than the player's body temperature; once the Thermal Stone cools to below that level, it has no further effect on the player's body temperature.

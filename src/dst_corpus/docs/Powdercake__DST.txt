@@ -1,0 +1,38 @@
+Powdercake (Don't Starve Together)
+
+Powdercake
+Hunger: 0; Health: -3; Sanity Restored: 0
+Spoil: 18750 Days
+Can be burned: Can be Burned
+Stack: 40
+Food recipe: Corns x1 Honey x1 Twigs x1 Filler x1
+Cooktime: 10 sec
+Priority: 10
+Spawn code: "powcake"
+
+Powdercake is a Food item cooked in a Crock Pot by combining 1 Corn , 1 Honey , and 1 Twig . It takes 10 seconds to cook. It takes the longest time to rot out of all foods and was implemented as a joke.
+
+Adding any Fishes may result in Fishsticks or Fish Tacos , while adding a Mandrake may result in Mandrake Soup .
+
+Powdercake restores 0 Hunger , 0 Sanity , and -3 Health upon consumption. It takes 18750 days to spoil.
+
+## Recipe
+
+Corns | Honey | Twigs | Filler | Crock Pot | Powdercake
+
+## Examples
+
+Corn | Honey | Twigs | × 2 | Crock Pot | Powdercake
+
+Corns | Honey | Twigs | Berry | Crock Pot | Powdercake
+
+Corn | Honey | Twigs | Freshwater Fish | Crock Pot | Powdercake | 33% chance to result in Fishsticks 33% chance to result in Fish Tacos
+
+Corn | Honey | Twigs | Mandrake | Crock Pot | Powdercake | 50% chance to result in Mandrake Soup .
+
+Corn Cod | Honey | Honey | Twigs | Crock Pot | Powdercake
+
+## Tips
+
+- It serves well as an everlasting bait for the Incredible Inedible Farm , where mobs such as Pigs , Gobblers or Merms can be lured into Tooth Traps or a walled off area.
+- Powdercakes are ideal for conserving seasoning effects, thanks to their extremely long conservation time. The player can season them, choose a different character as Warly, and still be able to benefit from the effects of seasoned food. This method can be an alternative way to conserve seasoned food with Bundling Wraps .

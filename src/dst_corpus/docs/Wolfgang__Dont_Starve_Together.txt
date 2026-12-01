@@ -1,0 +1,193 @@
+Wolfgang (Don't Starve Together)
+
+Wolfgang
+Status: Health: 200; Hunger: 200; Sanity: 200
+Special Filter: 
+Damage Modifier: 0.75×, 1× or 2×
+Hunger Modifier: 0.75× or 1× drain
+Sanity Modifier: 1.1× to 2× from negative auras 1.1× or 1.25× at dusk, at night and in caves
+Special Item(s): Dumbbell Golden Dumbbell Gembell Marbell Thermbell Firebell Icebell Mighty Gym Coaching Whistle
+Starting Item(s): Dumbbell
+Favorite Food: Roast Potato
+Code: "wolfgang"
+
+## Unlocking
+
+Like most characters in Don't Starve Together , Wolfgang is available for free.
+
+## Unique Items
+
+Wolfgang starts a new world with a Dumbbell . Only he can craft the items below (all in his crafting filter), equip dumbbells and work out in the Mighty Gym . Items that list a skill need that skill first.
+
+Item: Dumbbell; Skill Required: None; Recipe: Rocks × 4 Twigs × 1; Utility: Restores +3 Mightiness per rep, or +1.5 when Mighty. Deals 17 base damage. Lasts 125 reps.
+Item: Rocks; Skill Required: × 4; Recipe: Twigs; Utility: × 1
+Item: Golden Dumbbell; Skill Required: None; Recipe: Gold Nugget × 4 Twigs × 1; Utility: Restores +5 Mightiness per rep when Wimpy, +3 when Normal and +1.5 when Mighty. Lasts 200 reps.
+Item: Gold Nugget; Skill Required: × 4; Recipe: Twigs; Utility: × 1
+Item: Marbell; Skill Required: None; Recipe: Marble × 4 Twigs × 1; Utility: Restores +5 Mightiness per rep, or +3 when Mighty. Deals 34 base damage. Slows Wolfgang by 10% unless he is Mighty.
+Item: Marble; Skill Required: × 4; Recipe: Twigs; Utility: × 1
+Item: Gembell; Skill Required: None; Recipe: Thulecite × 2 Purple Gem × 1 Twigs × 1; Utility: Restores +5 Mightiness per rep in every state. Deals 42.5 base damage. Lasts 500 reps.
+Thulecite | × 2 | Purple Gem | × 1 | Twigs | × 1
+Item: Mighty Gym; Skill Required: None; Recipe: Boards × 4 Cut Stone × 2 Rope × 3 Science Machine; Utility: Workout Structure used to increase Wolfgang's Mightiness. It comes with 2 Potato Sacks . Once it holds two heavy objects, Wolfgang works out in a timing minigame: each good lift restores +4 to +10 Mightiness , depending on the weight and the timing, while his Hunger drains 4 to 22 times faster. See Mighty Gym .
+Boards | × 4 | Cut Stone | × 2 | Rope | × 3 | Science Machine
+Item: Coaching Whistle; Skill Required: Coach Wolfgang; Recipe: Flint × 1 Rope × 1; Utility: Blown while Normal to start or stop coaching. While coaching, Wolfgang shouts after 7 seconds and then every 10–40 seconds: followers within 6.25 tiles (his own and those of nearby players) deal 2× damage for 10 seconds, and other players there below 75% Sanity gain +5 Sanity . Any change of Mightiness state stops coaching. The whistle has no durability.
+Item: Flint; Skill Required: × 1; Recipe: Rope; Utility: × 1
+Item: Firebell; Skill Required: Dumbbell Developer; Recipe: Thulecite × 2 Red Gem × 1 Twigs × 1; Utility: Restores +5 Mightiness per rep in every state. Deals 42.5 base damage. Lasts 334 reps. When thrown, it also flings three small fires that last 6-12 seconds around where it lands (similar to when a Red Hound dies), can spread and burn creatures right next to them. It doesn't set the targets it hits on fire.
+Thulecite | × 2 | Red Gem | × 1 | Twigs | × 1
+Item: Icebell; Skill Required: Dumbbell Developer; Recipe: Thulecite × 2 Blue Gem × 1 Twigs × 1; Utility: Restores +5 Mightiness per rep in every state. Deals 42.5 base damage. Lasts 334 reps. When thrown, it adds 2 coldness (equivalent to two Ice Staff shots) to every freezable target it hits, and to Wolfgang if he stands in the blast.
+Thulecite | × 2 | Blue Gem | × 1 | Twigs | × 1
+
+Item: Thermbell; Skill Required: Dumbbell Developer; Recipe: Rocks × 12 Pickaxe × 1 Flint × 4; Utility: Restores +3 Mightiness per rep, or +1.5 when Mighty. Deals 17 base damage. Lasts 188 reps. Also works like a Thermal Stone : it heats up or cools down with the weather and warms or cools Wolfgang, equipped or carried. It glows when hottest, and loses 1/8 of its maximum durability each time it returns to a moderate temperature after being at its hottest or coldest.
+Rocks | × 12 | Pickaxe | × 1 | Flint | × 4
+
+### Dumbbell stats
+
+- Working out: With a dumbbell equipped, use Lift . Each rep restores the Mightiness shown below for Wolfgang's current state and costs durability. The set ends when he stops, when his Mightiness is full or when the dumbbell breaks. Dumbbells can't raise Mightiness above 100.
+- Melee: A swing costs two reps' worth of durability and restores half a rep's Mightiness , on top of the normal gain for hitting.
+- Throwing: Only while Mighty. The dumbbell flies up to 2 tiles and hits every valid target within 0.5 tiles of where it lands, except allies and player ghosts (other players only with PvP on). A throw restores as much Mightiness as a swing and costs 10 reps' worth of durability, plus 2 more per target hit. The dumbbell can then be picked up again, unless it broke.
+- Damage: Wolfgang's damage multiplier applies (0.75×, 1× or 2×). Throws need him to be Mighty, so they always deal double the base damage. The Heavy Hitter skills multiply a throw's base damage first.
+
+#### Working out
+
+Dumbbell: Dumbbell; Durability: 100; Durability per rep: 0.8; Reps until it breaks: 125; Mightiness per rep Wimpy: +3; Mightiness per rep Normal: +3; Mightiness per rep Mighty: +1.5
+Dumbbell: Golden Dumbbell; Durability: 100; Durability per rep: 0.5; Reps until it breaks: 200; Mightiness per rep Wimpy: +5; Mightiness per rep Normal: +3; Mightiness per rep Mighty: +1.5
+Dumbbell: Marbell; Durability: 100; Durability per rep: 0.3; Reps until it breaks: 334; Mightiness per rep Wimpy: +5; Mightiness per rep Normal: +5; Mightiness per rep Mighty: +3
+Dumbbell: Gembell; Durability: 100; Durability per rep: 0.2; Reps until it breaks: 500; Mightiness per rep Wimpy: +5; Mightiness per rep Normal: +5; Mightiness per rep Mighty: +5
+Dumbbell: Firebell; Durability: 100; Durability per rep: 0.3; Reps until it breaks: 334; Mightiness per rep Wimpy: +5; Mightiness per rep Normal: +5; Mightiness per rep Mighty: +5
+Dumbbell: Icebell; Durability: 100; Durability per rep: 0.3; Reps until it breaks: 334; Mightiness per rep Wimpy: +5; Mightiness per rep Normal: +5; Mightiness per rep Mighty: +5
+Dumbbell: Thermbell; Durability: 150; Durability per rep: 0.8; Reps until it breaks: 188; Mightiness per rep Wimpy: +3; Mightiness per rep Normal: +3; Mightiness per rep Mighty: +1.5
+
+Because of rounding, the base Dumbbell normally gets a 126th rep.
+
+#### Combat
+
+Dumbbell: Dumbbell; Melee damage Wimpy: 12.75; Melee damage Normal: 17; Melee damage Mighty: 34; Thrown damage (Mighty) Base: 34; Thrown damage (Mighty) Heavy Hitter I: 51; Thrown damage (Mighty) Heavy Hitter II: 68; Swings until it breaks: 63; Throws until it breaks Hitting nothing: 13; Throws until it breaks Hitting one target: 11
+Dumbbell: Golden Dumbbell; Melee damage Wimpy: 20.4; Melee damage Normal: 27.2; Melee damage Mighty: 54.4; Thrown damage (Mighty) Base: 54.4; Thrown damage (Mighty) Heavy Hitter I: 81.6; Thrown damage (Mighty) Heavy Hitter II: 108.8; Swings until it breaks: 100; Throws until it breaks Hitting nothing: 20; Throws until it breaks Hitting one target: 17
+Dumbbell: Marbell; Melee damage Wimpy: 25.5; Melee damage Normal: 34; Melee damage Mighty: 68; Thrown damage (Mighty) Base: 68; Thrown damage (Mighty) Heavy Hitter I: 102; Thrown damage (Mighty) Heavy Hitter II: 136; Swings until it breaks: 167; Throws until it breaks Hitting nothing: 34; Throws until it breaks Hitting one target: 28
+Dumbbell: Gembell; Melee damage Wimpy: 31.875; Melee damage Normal: 42.5; Melee damage Mighty: 85; Thrown damage (Mighty) Base: 85; Thrown damage (Mighty) Heavy Hitter I: 127.5; Thrown damage (Mighty) Heavy Hitter II: 170; Swings until it breaks: 250; Throws until it breaks Hitting nothing: 50; Throws until it breaks Hitting one target: 42
+Dumbbell: Firebell; Melee damage Wimpy: 31.875; Melee damage Normal: 42.5; Melee damage Mighty: 85; Thrown damage (Mighty) Base: 85; Thrown damage (Mighty) Heavy Hitter I: 127.5; Thrown damage (Mighty) Heavy Hitter II: 170; Swings until it breaks: 167; Throws until it breaks Hitting nothing: 34; Throws until it breaks Hitting one target: 28
+Dumbbell: Icebell; Melee damage Wimpy: 31.875; Melee damage Normal: 42.5; Melee damage Mighty: 85; Thrown damage (Mighty) Base: 85; Thrown damage (Mighty) Heavy Hitter I: 127.5; Thrown damage (Mighty) Heavy Hitter II: 170; Swings until it breaks: 167; Throws until it breaks Hitting nothing: 34; Throws until it breaks Hitting one target: 28
+Dumbbell: Thermbell; Melee damage Wimpy: 12.75; Melee damage Normal: 17; Melee damage Mighty: 34; Thrown damage (Mighty) Base: 34; Thrown damage (Mighty) Heavy Hitter I: 51; Thrown damage (Mighty) Heavy Hitter II: 68; Swings until it breaks: 94; Throws until it breaks Hitting nothing: 19; Throws until it breaks Hitting one target: 16
+
+Damage includes Wolfgang's multiplier. Heavy Hitter II replaces Heavy Hitter I. The last two columns count throws that hit nothing and throws that each hit one target.
+
+## Mightiness
+
+Wolfgang has a unique Mightiness stat, which goes up to 100 and decreases over time. Depending on the exact value of his Mightiness, Wolfgang's body will change in size and strength, altering his physical prowess. His maximum Health , Hunger and Sanity stay at 200 in every state.
+
+- Normal: From 25 to below 75 Mightiness, Wolfgang has a slim and fit build, with average physical damage and tool efficiency. He starts at 50 Mightiness and returns to 50 when revived.
+- Wimpy: While below 25 Mightiness, Wolfgang is skinny and weak. His physical damage, hunger drain and work efficiency are reduced by 25%.
+- Mighty: At 75 or more, Wolfgang becomes so muscular and strong that his pecs burst through his clothes. He deals 2× physical damage, does 50% more work per swing (with a 1% chance to finish a chop, mine, hammer or dig instantly), rows harder, and ignores the slowdown from anything he wears or carries, like Heavy Items .
+
+Mightiness; Wimpy: Below 25; Normal: 25 to below 75; Mighty: 75 or more
+Physical damage; Wimpy: 0.75×; Normal: 1×; Mighty: 2×
+Work per swing (chopping, mining, hammering); Wimpy: 0.75×; Normal: 1×; Mighty: 1.5×
+Tool durability used per swing (chopping, mining, hammering); Wimpy: 0.75×; Normal: 1×; Mighty: 1.5×
+Chance to instantly finish a chop, mine, hammer or dig; Wimpy: none; Normal: none; Mighty: 1% (5%, 10% or 15% with Chore Workout )
+Hunger drain; Wimpy: 0.75×; Normal: 1×; Mighty: 1×
+Winter insulation; Wimpy: -30; Normal: 0; Mighty: +30
+Summer insulation; Wimpy: +30; Normal: 0; Mighty: -30
+Row force / max rowing speed; Wimpy: 1×; Normal: 1×; Mighty: 1.33× / +0.5
+Anchor raising speed; Wimpy: 1×; Normal: 1×; Mighty: 2×
+Sail boost strength; Wimpy: 10; Normal: 10; Mighty: 18
+Movement speed penalties of equipped items (a heavy object slows to 0.15×); Wimpy: apply; Normal: apply; Mighty: ignored
+Can throw dumbbells; Wimpy: no; Normal: no; Mighty: yes
+Size; Wimpy: 0.9×; Normal: 1×; Mighty: 1.2×
+
+Tools wear out by the same factor as the work per swing, so each tool does about the same total work. Total insulation can't go below 0, so the -30 values only cancel insulation from other sources, such as clothing or the summer bonus everyone gets on the surface at dusk (+60) and night (+120).
+
+Mightiness drains over time, at a base rate of 12 per minute that is multiplied depending on how full Wolfgang's Hunger is. Refer to the table for exact values:
+
+Hunger: ≥150; Mightiness Drain: -6/min
+Hunger: 100 to below 150; Mightiness Drain: -12/min
+Hunger: 50 to below 100; Mightiness Drain: -24/min
+Hunger: Above 0 to below 50; Mightiness Drain: -36/min
+Hunger: 0; Mightiness Drain: -96/min
+
+Every gain, even at full Mightiness, delays the drain by 4 seconds, so it stays off while Wolfgang works, fights or lifts a dumbbell, and for 4 seconds after. Moving with a dumbbell equipped also keeps it off, until up to 2 seconds after he stops. The drain is fully paused while he:
+
+- has a Heavy Item equipped or is in the Mighty Gym,
+- is raising an Anchor or furling a sail,
+- is invincible, for example while sleeping in a Tent or Siesta Lean-to (a Bedroll does not count), or
+- is a ghost.
+
+Mightiness is regained with every swing of physical work. The gain depends on the work, not the tool:
+
+Tool: Hammer; Work: Hammering; Mightiness Gain: +0.25
+Tool: Axe Oar; Work: Chopping, rowing; Mightiness Gain: +0.5
+Tool: Pickaxe Garden Hoe; Work: Mining, tilling; Mightiness Gain: +1
+Tool: Pitchfork; Work: Terraforming; Mightiness Gain: +1.5
+Tool: Mast Build Shovel; Work: Boosting a sail ( Heave!/Ho! ), digging; Mightiness Gain: +2
+
+Wolfgang also gains Mightiness from:
+
+- Fighting: +0.5 per melee hit that deals damage (bare-handed or with a held weapon), +0.25 against small creatures and +1 against giants and bosses. Thrown and fired weapons give nothing.
+- Clearing Lunar Hail buildup: +1 per swing, like mining.
+- Working out: see Dumbbell stats and Mighty Gym .
+
+Work and fighting can never raise Mightiness above 100; only the Mighty Gym can, and only with the Push the Limits skills.
+
+## Perk
+
+While Mighty, Wolfgang deals double physical damage, works faster and carries Heavy Items and other slowing equipment at full speed, see Mightiness .
+
+## Disadvantages
+
+- Negative sanity auras: Sanity lost to negative auras, like those of Shadow Creatures , Ghosts and Hounds , is multiplied by a factor recalculated every 2 seconds; other Sanity losses are unaffected. The factor starts at 1.1× and changes by: +1/13 for each monster within 4 tiles (any creature tagged as a monster, like Spiders and Hounds ), and +3/13 for each giant or boss within 4 tiles. -1/13 for each follower Wolfgang has (at any distance), and, while PvP is disabled, for each other living player within 4 tiles and each follower of those players. It never drops below 1.1× or rises above 2×.
+- Night-time Sanity drain: At dusk and night, and always in the Caves , most characters lose Sanity depending on the light. Wolfgang loses 1.25× as much, or 1.1× while he has a follower or, with PvP off, another living player within 4 tiles.
+
+Sanity drain: In light or dim light; Other characters: -5 Sanity /min; Wolfgang, with company: -5.5 Sanity /min; Wolfgang, alone: -6.25 Sanity /min
+Sanity drain: In darkness; Other characters: -50 Sanity /min; Wolfgang, with company: -55 Sanity /min; Wolfgang, alone: -62.5 Sanity /min
+
+- Mightiness decay: Without regular exercise, Wolfgang's Mightiness drains and he ends up Wimpy, see Mightiness .
+
+## Skill Tree
+
+### Chores
+
+Skill: Chore Workout I; Prerequisites: Available from start; Description: Chance to one-shot while working improved to 5%.; Notes: This Skill refers to the one-shot possibility when chopping, mining, hammering or digging while Mighty (base chance 1%). Positive Luck adds 0.15 × Luck to the chance.
+Skill: Chore Workout II; Prerequisites: Unlock "Chore Workout I"; Description: Chance to one-shot while working improved to 10%.; Notes: This Skill refers to the one-shot possibility when chopping, mining, hammering or digging while Mighty (base chance 1%). Positive Luck adds 0.15 × Luck to the chance.
+Skill: Chore Workout III; Prerequisites: Unlock "Chore Workout II"; Description: Chance to one-shot while working improved to 15%.; Notes: This Skill refers to the one-shot possibility when chopping, mining, hammering or digging while Mighty (base chance 1%). Positive Luck adds 0.15 × Luck to the chance.
+
+### Training
+
+Skill: Gym Mastery; Prerequisites: Available from start; Description: Perfect your gym workout. Mini game will complete automatically.; Notes: Gym Mini game will complete automatically. This does not complete the mini game any faster than normally possible.
+Skill: Coach Wolfgang; Prerequisites: Available from start; Description: Learn to craft a Coaching Whistle. While coaching, Normal Wolfgang will raise friends' sanity and boost followers' damage.; Notes: Flint × 1 Rope × 1 Interface arrow right Coaching Whistle Wolfgang can coach nearby followers (his own and those of nearby players) which radiates them with a sparkle effect, making them deal x2 damage for 10 seconds. Other players within the range also get +5 sanity if they have less than 75% of their maximum sanity.
+Flint | × 1 | Rope | × 1 | Interface arrow right | Coaching Whistle
+Skill: Leg Day; Prerequisites: Unlock "Coach Wolfgang"; Description: +10% speed boost when Normal.; Notes: +10% speed boost when Wolfgang is in normal form. It does not apply while he is Wimpy or Mighty.
+Skill: Dumbbell Developer; Prerequisites: Available from start; Description: Learn to craft several new dumbbells.; Notes: Rocks × 12 Pickaxe × 1 Flint × 4 Interface arrow right Thermbell Thulecite × 2 Red Gem × 1 Twigs × 1 Interface arrow right Firebell Thulecite × 2 Blue Gem × 1 Twigs × 1 Interface arrow right Icebell
+Rocks | × 12 | Pickaxe | × 1 | Flint | × 4 | Interface arrow right | Thermbell
+Thulecite | × 2 | Red Gem | × 1 | Twigs | × 1 | Interface arrow right | Firebell
+Thulecite | × 2 | Blue Gem | × 1 | Twigs | × 1 | Interface arrow right | Icebell
+Skill: Heavy Hitter I; Prerequisites: Unlock "Dumbbell Developer"; Description: Increase the damage of thrown dumbbells by 50%.; Notes: Multiplies the base damage of thrown dumbbells by 1.5× (I) or 2× (II) before Wolfgang's own damage multiplier is applied. Heavy Hitter II replaces Heavy Hitter I instead of adding to it. Melee swings are not affected.
+Skill: Heavy Hitter II; Prerequisites: Unlock "Heavy Hitter I"; Description: Increase the damage of thrown dumbbells by 100%.; Notes: Multiplies the base damage of thrown dumbbells by 1.5× (I) or 2× (II) before Wolfgang's own damage multiplier is applied. Heavy Hitter II replaces Heavy Hitter I instead of adding to it. Melee swings are not affected.
+Skill: Push the Limits I; Prerequisites: Available from start; Description: Use the gym to push your Mighty Meter past its limit. Mighty Meter can go up to 110.; Notes: Push Wolfgang's Mightiness meter past its limit when using the Mighty Gym: a workout automatically ends at 110, 120, 130, 140 or 150 instead of 100. Working or fighting while the meter is above 100 will delay its drain, but not increase it. The extra Mightiness drains at the normal rate.
+
+Skill: Push the Limits II; Prerequisites: Unlock "Push the Limits I"; Description: Use the gym to push your Mighty Meter past its limit. Mighty Meter can go up to 120.; Notes: Push Wolfgang's Mightiness meter past its limit when using the Mighty Gym: a workout automatically ends at 110, 120, 130, 140 or 150 instead of 100. Working or fighting while the meter is above 100 will delay its drain, but not increase it. The extra Mightiness drains at the normal rate.
+Skill: Push the Limits III; Prerequisites: Unlock "Push the Limits II"; Description: Use the gym to push your Mighty Meter past its limit. Mighty Meter can go up to 130.; Notes: Push Wolfgang's Mightiness meter past its limit when using the Mighty Gym: a workout automatically ends at 110, 120, 130, 140 or 150 instead of 100. Working or fighting while the meter is above 100 will delay its drain, but not increase it. The extra Mightiness drains at the normal rate.
+Skill: Push the Limits IV; Prerequisites: Unlock "Push the Limits III"; Description: Use the gym to push your Mighty Meter past its limit. Mighty Meter can go up to 140.; Notes: Push Wolfgang's Mightiness meter past its limit when using the Mighty Gym: a workout automatically ends at 110, 120, 130, 140 or 150 instead of 100. Working or fighting while the meter is above 100 will delay its drain, but not increase it. The extra Mightiness drains at the normal rate.
+Skill: Push the Limits V; Prerequisites: Unlock "Push the Limits IV"; Description: Use the gym to push your Mighty Meter past its limit. Mighty Meter can go up to 150.; Notes: Push Wolfgang's Mightiness meter past its limit when using the Mighty Gym: a workout automatically ends at 110, 120, 130, 140 or 150 instead of 100. Working or fighting while the meter is above 100 will delay its drain, but not increase it. The extra Mightiness drains at the normal rate.
+
+### Might
+
+Skill: Mighty Weapons I; Prerequisites: Available from start; Description: Bring out the full strength of planar melee weapons. Add +5 Planar Damage to planar melee weapons when Mighty.; Notes: Add bonus damage to Planar weapons : +5 per level, +25 in total, to the planar weapon in Wolfgang's hand while he is Mighty. Only melee Planar weapons are affected. Brightshade Staff and Gloomerang are excluded from this bonus.
+Skill: Mighty Weapons II; Prerequisites: Unlock "Mighty Weapons I"; Description: Bring out the full strength of planar melee weapons. Add +10 Planar Damage to planar melee weapons when Mighty.; Notes: Add bonus damage to Planar weapons : +5 per level, +25 in total, to the planar weapon in Wolfgang's hand while he is Mighty. Only melee Planar weapons are affected. Brightshade Staff and Gloomerang are excluded from this bonus.
+Skill: Mighty Weapons III; Prerequisites: Unlock "Mighty Weapons II"; Description: Bring out the full strength of planar melee weapons. Add +15 Planar Damage to planar melee weapons when Mighty.; Notes: Add bonus damage to Planar weapons : +5 per level, +25 in total, to the planar weapon in Wolfgang's hand while he is Mighty. Only melee Planar weapons are affected. Brightshade Staff and Gloomerang are excluded from this bonus.
+Skill: Mighty Weapons IV; Prerequisites: Unlock "Mighty Weapons III"; Description: Bring out the full strength of planar melee weapons. Add +20 Planar Damage to planar melee weapons when Mighty.; Notes: Add bonus damage to Planar weapons : +5 per level, +25 in total, to the planar weapon in Wolfgang's hand while he is Mighty. Only melee Planar weapons are affected. Brightshade Staff and Gloomerang are excluded from this bonus.
+Skill: Mighty Weapons V; Prerequisites: Unlock "Mighty Weapons IV"; Description: Bring out the full strength of planar melee weapons. Add +25 Planar Damage to planar melee weapons when Mighty.; Notes: Add bonus damage to Planar weapons : +5 per level, +25 in total, to the planar weapon in Wolfgang's hand while he is Mighty. Only melee Planar weapons are affected. Brightshade Staff and Gloomerang are excluded from this bonus.
+
+### Affinity
+
+Skill: Shadow Guard I; Prerequisites: Defeat Ancient Fuelweaver Have no Lunar Affinity skills; Description: The Queen will reward your loyalty with devastating strength. Add +10% of total damage fighting Lunar-aligned creatures when Mighty.; Notes: Add +10/20/30% of total damage fighting Lunar Aligned creatures. The game's description says "when Mighty", but the code does not check Mightiness for this bonus. The total damage includes physical and planar damage. The Shadow Affinity also includes +10% damage protection against Shadow Aligned creatures.
+Skill: Shadow Guard II; Prerequisites: Unlock "Shadow Guard I"; Description: The Queen will reward your loyalty with devastating strength. Add +20% of total damage fighting Lunar-aligned creatures when Mighty.; Notes: Add +10/20/30% of total damage fighting Lunar Aligned creatures. The game's description says "when Mighty", but the code does not check Mightiness for this bonus. The total damage includes physical and planar damage. The Shadow Affinity also includes +10% damage protection against Shadow Aligned creatures.
+Skill: Shadow Guard III; Prerequisites: Unlock "Shadow Guard II"; Description: The Queen will reward your loyalty with devastating strength. Add +30% of total damage fighting Lunar-aligned creatures when Mighty.; Notes: Add +10/20/30% of total damage fighting Lunar Aligned creatures. The game's description says "when Mighty", but the code does not check Mightiness for this bonus. The total damage includes physical and planar damage. The Shadow Affinity also includes +10% damage protection against Shadow Aligned creatures.
+Skill: Lunar Strategist I; Prerequisites: Defeat Celestial Champion Have no Shadow Affinity skills; Description: The Cryptic Founder will reward your curiosity by revealing the enemy's weaknesses. Add +10% of total damage fighting Shadow-aligned creatures when Mighty.; Notes: Add +10/20/30% of total damage fighting Shadow Aligned creatures. The game's description says "when Mighty", but the code does not check Mightiness for this bonus. The total damage includes physical and planar damage. The Lunar Affinity also includes +10% damage protection against Lunar Aligned creatures.
+Skill: Lunar Strategist II; Prerequisites: Unlock "Lunar Strategist I"; Description: The Cryptic Founder will reward your curiosity by revealing the enemy's weaknesses. Add +20% of total damage fighting Shadow-aligned creatures when Mighty.; Notes: Add +10/20/30% of total damage fighting Shadow Aligned creatures. The game's description says "when Mighty", but the code does not check Mightiness for this bonus. The total damage includes physical and planar damage. The Lunar Affinity also includes +10% damage protection against Lunar Aligned creatures.
+
+Skill: Lunar Strategist III; Prerequisites: Unlock "Lunar Strategist II"; Description: The Cryptic Founder will reward your curiosity by revealing the enemy's weaknesses. Add +30% of total damage fighting Shadow-aligned creatures when Mighty.; Notes: Add +10/20/30% of total damage fighting Shadow Aligned creatures. The game's description says "when Mighty", but the code does not check Mightiness for this bonus. The total damage includes physical and planar damage. The Lunar Affinity also includes +10% damage protection against Lunar Aligned creatures.
+
+## Tips
+
+- Since Wolfgang's sanity drain penalty affects him so little, it's fairly easy to overcome. Even in a Lights Out world, he loses only 4 extra Sanity per day with company and 10 alone, as long as he stays in the light, so picking a Flower (+5 Sanity ) once or twice a day evens it out. When fighting Monsters in Mighty form, Wolfgang will actually lose less Sanity than other Characters, due to the fights being shorter, resulting in less exposure to the insanity aura. The Lunar Strategist skills boost his damage even further against Shadow Creatures , making the Ruins less of a hassle for him. A Tam o' Shanter (+6.67 Sanity /min) outpaces his dusk and night drain as long as he isn't in the dark (-6.25 Sanity /min alone), lasts 25 days and insulates against the cold. Sleeping in a Tent (+1 Sanity per second) or eating Taffy , Cooked Green Caps , Meat Jerky or Pumpkin Cookies (+15 Sanity each) restores a lot of Sanity quickly. A Hibearnation Vest (+4.44 Sanity /min, 25% slower Hunger drain) is a good alternative when the head slot is needed for something else. What little Sanity is lost at night comes back quickly during the day.
+- Damage that doesn't come from Wolfgang's own attacks ignores his damage multipliers, so traps, Gunpowder , the tornadoes of the Weather Pain and the fire of the Fire Staff stay effective even when he is Wimpy.
+- His damage multipliers never apply to planar damage , so planar weapons gain less from Mighty Wolfgang but keep all their planar damage when he is Wimpy. The Mighty Weapons skills add flat planar damage on top.
+- Leg Day pairs well with the Piggyback : when Normal, its +10% nearly cancels the Piggyback's 10% slowdown (0.99×), and when Mighty he ignores the slowdown anyway.

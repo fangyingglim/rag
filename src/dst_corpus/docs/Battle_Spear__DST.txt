@@ -1,0 +1,31 @@
+Battle Spear (Don't Starve Together)
+
+Exclusive to: Reign of Giants Don't Starve Together Don't Starve Reign of Giants and Together.
+
+Battle Spear
+Description: "The gold makes it sharper."
+Damage: 42.5
+Equipable: Equip slot hud
+Durability: 200 uses
+Stack: Does not stack
+Ingredient1: Twigs ×2 Flint ×2 Gold Nugget ×2 ( Wigfrid only)
+Filters: 
+Tier: Always available
+Spawn code: "spear_wathgrithr"
+
+The Battle Spear is a melee Weapon exclusive to Wigfrid . It can only be crafted by Wigfrid, and she starts the game with it in her Inventory , along with the Battle Helm . The Battle Spear requires 2 Twigs , 2 Flint , and 2 Gold Nugget to craft and is available to craft at the beginning of the game. Therefore, it is a great alternative to the Spear in the early game.
+
+## Skill Tree
+
+### Bragi's Blessing I
+
+If Wigfrid has the Bragi's Blessing I skill, Inspiration gain rate will increase by 25% when attacking using Battle Spears.
+
+### Bragi's Blessing II
+
+If Wigfrid has the Bragi's Blessing II skill, Inspiration gain rate will increase by 50% when attacking using Battle Spears.
+
+## Tips
+
+- Wigfrid is allowed to give both the Battle Helm and Battle Spear to other players, making her an important asset to the team.
+- Spawning with a decent weapon allows easy hunting in early game.

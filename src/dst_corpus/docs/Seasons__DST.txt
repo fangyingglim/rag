@@ -1,0 +1,27 @@
+Seasons (Don't Starve Together)
+
+Seasons are different times of the year in which the environment changes, introducing new resources and hazards to the gameplay.
+
+In Don't Starve Together there have the four seasons of Spring , Summer , Autumn , and Winter .
+
+## Patterns
+
+Spring and Autumn are "mild" seasons, due to their hazards being less extreme. When starting a game, by default the season Autumn. Spring is considered slightly more dangerous than Autumn primarily due to its rainfall causing wetness , thus a risk of sanity loss and freezing .
+
+Summer and Winter are "harsh" seasons with significant hazards. Winter reduces resources available to the player and carries the risk of freezing. Summer, meanwhile, brings high temperatures that can lead to overheating and cause wildfires .
+
+Additionally, each season has a unique Giant, a boss mob that spawns at some point during their respective season:
+
+- Moose/Goose in Spring
+- Antlion in Summer
+- Bearger in Autumn
+- Deerclops in Winter
+
+## Durations
+
+Durations may be customized using settings, with these corresponding days.
+
+Spring; Very Short: 5; Short: 12; Default: 20; Long: 31; Very Long: 50
+Summer; Very Short: 5; Short: 10; Default: 15; Long: 22; Very Long: 40
+Autumn; Very Short: 5; Short: 12; Default: 20; Long: 30; Very Long: 50
+Winter; Very Short: 5; Short: 10; Default: 15; Long: 22; Very Long: 40

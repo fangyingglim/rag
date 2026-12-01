@@ -1,0 +1,94 @@
+Tallbird (Don't Starve Together)
+
+Tallbird
+Health: 800
+Naughtiness: 2
+Walking Speed: 7
+Running Speed: 7
+Diet: Meat Food Type Veggie Veggie Seeds Food Type Generic Generic Goodies Goodies
+Special Ability: Lays a Tallbird Egg in its nest.
+Drops: Meat ×2
+Damage: 50
+Attack Period: 2
+Attack Range: 3
+Ice staff: 3
+Sleep dart: 3
+Spawns From: Tallbird Nest
+Spawn code: "tallbird"
+
+Tallbirds are black, two-legged, flightless Birds with tiny wings normally found in Rockyland biomes. They guard their Tallbird Nest , attacking anything nearby. They are considered innocent creatures even though they are not passive or neutral, and killing one adds 2 points to the player's naughtiness level. Tallbirds take three blasts from the Ice Staff to be frozen. If killed, they drop 2 Meat and will respawn from their Nest after 5 days.
+
+Tallbirds can lay a white-speckled, blue Tallbird Egg in a nest. Tallbird Eggs do not spoil and can be used in a Crock Pot or hatched into a Smallbird. If a Tallbird Egg is stolen, the Tallbird will chase the player for 3-5 screens. At night (and sometimes during the day), the Tallbird will curl up in its nest. If a Tallbird is attacked while it is asleep, it will remain curled up for a few seconds, allowing the player to land a few free hits before it can attack. Tallbirds can create new nests on rocky tiles, or tiles that were dug up. Allowing for tallbirds to be relocated, or moved into farms.
+
+Tallbirds may be found clustered together in a Set Piece called Tallfort , where 20 or so Tallbird Nests are placed in a square around multiple Boulders .
+
+Tallbird Eggs that are unharvested from their nest will hatch at the beginning of Spring and one or more Smallbirds will spawn near the nest.
+
+## Smallbird
+
+Smallbird
+Health: 50
+Naughtiness: 6
+Walking Speed: 6
+Running Speed: 6
+Diet: Seeds Food Type Berry Food Type/DST#Berry
+Special Ability: Grows into a link= #Smallish Tallbird Does not spook passive Birds .
+Drops: Morsel
+Damage: 10
+Attack Period: 1
+Attack Range: 3
+Ice staff: 1
+Sleep dart: 3
+Spawns From: Hatching Tallbird Egg
+Spawn code: "smallbird"
+
+Smallbirds are passive mobs that have been hatched from a Tallbird Egg and can fly briefly, unlike teens and adults. A Smallbird will grow into a Teenbird (or Smallish Tallbird) after 10 full days . They are considered innocent creatures and killing one adds 6 points to the player's naughtiness level.
+
+Smallbirds require 20 hunger points per day and will demand food by chirping when hungry ( Hunger < 50%). When starving ( Hunger = 0), they will die after 4 game hours (2 minutes). They will eat any Seeds and Berries off the ground when they are hungry. Eating anything heals them to full health.
+
+Smallbirds will follow the player and attack the player's targets. If the player moves far enough away from the Smallbird while it is sleeping at night, it will wake up to move closer to the player before falling asleep again. Since they have very small Health, players must be careful when fighting strong mobs or groups of them. Other birds won't run away from Smallbirds and can be a good way to get Feathers and Morsels . Note that Smallbirds can trigger Tooth Traps and Bee Mines , likely killing them.
+
+When idle, a Smallbird will either bounce around or cock its head/body at an angle with a puzzled look.
+
+## Smallish Tallbird
+
+Smallish Tallbird
+Health: 600
+Naughtiness: 2
+Walking Speed: 6
+Running Speed: 6
+Diet: Meat Food Type Veggie Veggie Seeds Food Type Generic Generic Goodies Goodies
+Special Ability: Grows into a link= #Tallbird
+Drops: Meat
+Damage: 37.5 (peck: 2)
+Attack Period: 2 (peck: 4)
+Attack Range: 3
+Ice staff: 2
+Sleep dart: 3
+Spawn code: "teenbird"
+
+Commonly known as Teenbirds , Smallish Tallbirds are neutral Mobs that were once Smallbirds. After 18 full days , Smallish Tallbird will grow into a Tallbird, becoming aggressive when approached.
+
+Like Smallbirds, Smallish Tallbirds will follow the player from a distance, and they will also attack the player's targets or enemies that are nearby. They are considered innocent creatures and killing one adds 2 points to the player's naughtiness level.
+
+Smallish Tallbirds require 60 hunger points per day and will begin to chirp more and more until fed. When starving, they will peck the player (2 damage per hit), and will die after 8 segments (4 minutes) if not fed. Eating anything restores 1/3 of their maximum health. They will eat any meats , fruits or vegetables , including Glow Berries , Rotten Eggs , and Rot . Smallish Tallbirds will eat food left on the ground.
+
+If the player is wearing a Spiderhat , the Smallish Tallbird will attack until the hat is removed.
+
+After turning into adult Tallbirds they will target the player.
+
+## Fighting Strategy
+
+Tallbirds cannot be stun-locked, but can be kited. There is only a short interval between their attacks. The safe method is to dodge its attack, attack it once, then dodge again. It's possible to attack twice and run out of its pecking range after it scratches the ground. Note that Tallbirds can leap over small gaps between two landmasses.
+
+Unlike many other creatures, Tallbirds will not defend each other. Tallbirds will only chase the target that aggroed them. A very easy way to kill Tallbirds is to lure them to a Lureplant's Eyeplants . As they ignore anything other than their target, they die quickly. Placing Fleshy Bulbs close to a large Tallbird nesting area is an easy way to clear it out. However, this method makes it difficult to obtain their Meat drops, since Lureplants will digest them in a short amount of time.
+
+Tallbirds can be put to sleep with Sleep Dart or Pan Flute . They can also be set on fire using Fire Dart or a Fire Staff , causing it to panic. Usually, the fire will go out before doing enough damage to kill the bird. Note that they can spread fire to their nests, which will permanently stop it from respawning.
+
+Below is the number of hits it takes with each weapon to kill a Tallbird when playing with characters with a default damage modifier. The Weather Pain , Brightshade Staff , and Bee Mine are not included due to their random natures. This table does not take into account the damage bonus gained from characters with a lunar or shadow affinity . It also does not take into account the 40% damage bonus Wendy gets from attacking the same mob as Abigail , Wanda's damage bonus with Shadow weapons (except for the Alarming Clock , which does accurately reflect that bonus), or Wolfgang's damage multiplier when he isn't mighty .
+
+It takes 3 blasts with an Ice Staff to freeze Tallbird, and 3 Sleep Darts to put it to sleep.
+
+It takes 1 blast with an Ice Staff to freeze Smallbird, and 3 Sleep Darts to put it to sleep.
+
+It takes 2 blasts with an Ice Staff to freeze Teenbird, and 3 Sleep Darts to put it to sleep.

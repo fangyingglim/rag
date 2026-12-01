@@ -1,0 +1,58 @@
+Thermal Stone (Don't Starve Together)
+
+Thermal Stone
+Description: "Stores thermals for travel."
+Perk: Stores temperatures for travel
+Wears out: 8 Uses
+Repaired by sewing: Repaired By Sewing
+Stack: Does not stack
+Ingredient1: Rocks ×10 Pickaxe ×1 Flint ×3
+Filters: 
+Tier: Alchemy Engine
+Spawn code: "heatrock"
+
+The Thermal Stone is an item in Don't Starve Together . It requires an Alchemy Engine to prototype, and costs 10 Stone , 1 Pickaxe , and 3 Flint to craft. Its purpose is to delay body temperature change, preventing the player from Freezing in the Winter as well as Overheating in Summer .
+
+A Thermal Stone can be heated up by placing it next to a Fire Pit , Magma , Scaled Furnace , Dwarf Star or a burning object. It can absorb heat regardless of whether it is on the ground, in a Chest , or in the player's inventory. Different heat sources affect the maximum degree the stone can attain. Also, a Red Hot Thermal Stone can emit enough light to ward off Charlie .
+
+On the other hand, a Thermal Stone can be cooled by placing it next to an Endothermic Fire , in an Ice Box , in Snow Chester , or near a Polar Light .
+
+While carried in any Backpack , including the Insulated Pack , Thermal Stones can still affect the player's temperature.
+
+Every time the Thermal Stone goes from Freezing White or Glowing Red to Gray, the Thermal Stone loses 12.5% of its durability. It can, however, be repaired with a Sewing Kit or Trusty Tape , and one use of which will fully repair it.
+
+Neutral and cold Thermal Stones can be given to the Antlion to appease it, delaying its rage by 4 days. When offered frozen, warm or hot Thermal Stones, it will become enraged.
+
+## Mechanics
+
+A Thermal Stone acts as a heat source with an internal temperature between -20° and +90°. With the thermal stone in the inventory, the player's own body will attempt to reach a temperature given by the formula:
+
+where T_b is the target body temperature, T_a is the ambient temperature, and T_h is the temperature of the thermal stone. This formula means that both T_a and T_b are considered, only T_h is given 2.1 times the importance.
+
+If the stone is on the ground instead, the target body temperature is instead given by:
+
+which is simply the average (midpoint) between the ambient temperature and the thermal stone's temperature.
+
+The temperature of a heated thermal Stone drops at a rate determined by 120 insulation, which is 1 degree every 5 seconds. This insulation is only used for determining the stone's own temperature loss and does not affect the player.
+
+### Temperature Stages
+
+The stage of the thermal stone is determined relative to the ambient temperature and each stage emits a fixed temperature:
+
+Stage: Thermal Stone Stage 1; Internal Temperature: more than 30° below ambient temperature
+Stage: Thermal Stone Stage 2; Internal Temperature: between 30° and 10° below ambient temperature
+Stage: Thermal Stone; Internal Temperature: between 10° below and 10° above ambient temperature
+Stage: Thermal Stone Stage 4; Internal Temperature: between 10° and 30° above ambient temperature
+Stage: Thermal Stone Stage 5; Internal Temperature: more than 30° above ambient temperature
+
+## Usage
+
+Thermal Stone | × 1 | Papyrus | × 2 | Bookcase | Tempering Temperatures | Wickerbottom
+
+## Tips
+
+- The crafting recipe will accept pickaxes of any durability, so it is advised to use pickaxes that are at 3% durability to avoid wasting their use.
+- Having more than one Thermal Stone, one carried with the player and the other one kept charged (near a heat source for warmth or in an Ice Box for cooling) allows quick switching, instead of waiting for a single one to charge.
+- It is advised to keep cool Thermal Stones in an Ice Box and hot Thermal Stones near a Scaled Furnace so players don't need to worry about losing durability of the Thermal Stones.
+- Multiple Scaled Furnaces can heat up the Thermal Stone more than just one Scaled Furnace. 6 Scaled Furnaces can reach the maximum degree of the Stone, although only 4 are required to reach 80°.
+- The best way to maximize the heat from Thermal Stone is to place it near Magma or a burning object until it glows brightly. This will provide the maximum heat with the longest duration.

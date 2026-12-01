@@ -1,0 +1,118 @@
+Antlion (Don't Starve Together)
+
+Antlion
+Health: 6000
+Walking Speed: Does not walk
+Mob sanity: -40/min (only if in Boss State)
+Drops: Desert Stone x6-8, Meat x4, Rocks x2-4, Gravedigger Items , Blueprint (rare) ( The Lazy Deserter , Turf-Raiser Helm ), Sketch for Antlion Figure .
+Damage: 50 / 75 / 100 to player 100 / 150 / 200 to mobs
+Attack Period: 4
+Attack Range: 15
+Ice staff: 4
+Sleep dart: 4
+Renewable?: Yes
+Biome: Oasis Desert
+Spawn code: "antlion"
+
+The Antlion is a Mob exclusive to Don't Starve Together , introduced in A New Reign . It appears in the Oasis Desert biome during Summer Season. The players can either appease or kill it, otherwise, it creates Sinkholes on the surface or Cave-in Boulder when a player goes inside the caves.
+
+## Spawn
+
+Antlion spawns in the summer when it is not raining and the ground is dry. It spawns always at the same place, that players can find by pattern of Sandy Turf and Dirt
+
+### Respawn
+
+#### Was Defeated
+
+On defeat, Antlion will not respawn until next Summer .
+
+#### Was Not Defeated
+
+Antlion spawns again once its spawn conditions are fulfilled. Its disturbance timer is reset.
+
+### Despawn
+
+Antlion despawns under these circumstances:
+
+- If it rains while the Antlion is in its Trader State .
+- If the season is not summer and Antlion is in its' Trader State .
+
+## States
+
+### Trader
+
+In the Trader State . the Antlion is non-hostile and will trade with the player. If not offered tribute, it will disturb the player with an attack in roughly four days (33 minutes and 36 seconds). After this attack, its disturbance timer is set to 80% of the previous calm duration.
+
+#### Tribute
+
+The Antlion has a maximum tribute period of 6 days. Once the maximum tribute is given, the Antlion performs a belly-rubbing animation with calm growls, indicating it is satisfied.
+
+The following items can be traded to the Antlion to delay disturbances:
+
+Delay: 160 seconds; Items: Rocks Egg Second-hand Dentures Bent Spork Air Unfreshener Leaky Teacup Shoe Horn Collected Dust; Exchange: Desert Stone
+Delay: 320 seconds; Items: Melty Marbles Gord's Knot Tiny Rocketship Ball and Cup Frayed Yarn Wire Hanger White Bishop Black Bishop White Rook Black Rook White Knight Black Knight Gnome Gnomette Frazzled Wires Lying Robot Beaten Beater Fake Kazoo Toy Trojan Horse Unbalanced Top; Exchange: Desert Stone
+Delay: 1 day; Items: Cut Stone Back Scratcher Hardened Rubber Bung Dessicated Tentacle Lucky Cat Jar Potato Cup; Exchange: Desert Stone
+Delay: 2 days; Items: Thermbell; Exchange: Desert Stone
+Delay: 2 days; Items: Red Crown; Exchange: Blueprint for Humble Lamb Idol Blueprint for Gold Flooring Blueprint for Brick Flooring
+Delay: 3 days; Items: Beach Toy; Exchange: Blueprint for The Lazy Deserter Blueprint for Turf-Raiser Helm
+Delay: 4 days; Items: Thermal Stone/DST Thermal Stone/DST; Exchange: Desert Stone
+Delay: 6 days; Items: Guard Tower Core Spark Socket Cranky Articulator; Exchange: Desert Stone
+
+### Boss
+
+Giving the Antlion a frozen, warm, or hot Thermal Stone enrages it into its boss state. It freezes or smolders depending on the temperature of the stone. In this state, the Antlion can be attacked.
+
+When transitioning into the state, it will make a Sand Castle , rebuilding it a few seconds after it disappears. If the Antlion is not attacked for awhile and all players leave its arena, it will revert back to its trader state.
+
+## Actions
+
+### Disturbances
+
+When Antlion's disturbance timer runs out, there will be three warning sounds. Up to two random players will be targeted by an attack, changing depending on if the player is in the surface or caves .
+
+On the surface, 4 sinkholes are spawned nearby. In the caves, 19-20 bolders are spawned nearby.
+
+### Boss actions
+
+#### Sand Castle
+
+Upon first entering its boss state, Antlion spawns Sand Castles around itself. It will spawn more sand castles after a few seconds if all of them are gone.
+
+Sand castles can't spawn under sand spikes, and destroy any structures in their way. They have 250hp and naturally disappear after 15-16 seconds from being summoned.
+
+If burned, a Sand Castle becomes a Glass Castle .
+
+#### Sand Spikes
+
+Antlion spawns spikes near its targets. The count and sizes of Sand Spikes is based on current health of Antlion. As its health decreases, it spawns more and larger Sand Spikes. At full health, it spawns 3 big spikes and 2-4 small spikes.
+
+Each spike after it spawns deals 50 / 75/ 100 damage to players, 100 / 150/ 200 damage to mobs, and lingers for 6-7 / 7-8 / 8-10 seconds (dependent on size). Any structures are destroyed upon spawn.
+
+If burned, a Sand Spike becomes a Glass Spike .
+
+#### Healing
+
+If Antlion is not damaged after summoning two successive Sand Spikes and doesn't have full health, it begins to use Healing instead of Sand Spikes. It will stop healing if it is damaged or heals to full health. Each action heals Antilion by 200 hp twice per one heal animation.
+
+## After Defeat
+
+When killed, it will drop 4 Meats , 6–8 Desert Stones , 2–4 Rocks , 2 of Trinkets (including Melty Marbles , Gord's Knot , Hardened Rubber Bung , Mismatched Buttons and Beach Toy ), Blueprints for the The Lazy Deserter and Turf-Raiser Helm , and a Sketch for Antlion Figure .
+
+### Winter Feast
+
+Only during the Event : Winter's Feast Winter's Feast During the Winter's Feast event it also drop Antlion Magnificent Adornment .
+
+## Sounds
+
+Antlion sounds: Antlion attack pre.; Antlion cast pre.
+Antlion sounds: Antlion death 1.; Antlion death 2.
+Antlion sounds: Antlion eat.; Antlion spawn.
+Antlion sounds: Antlion hit.; Antlion purr.
+Antlion sounds: Antlion sleep in.; Antlion sleep out.
+Antlion sounds: Antlion spit.; Antlion taunt.
+Antlion sounds: Antlion tiger snarl.; Antlion unimpressed.
+Antlion sounds: Spawn Sand Castle.; Spawn Sand Spike.
+
+## Sounds
+
+The Antlion's battle theme.

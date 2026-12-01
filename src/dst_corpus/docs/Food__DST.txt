@@ -1,0 +1,104 @@
+Food (Don't Starve Together)
+
+Food can be obtained by foraging, trapping , farming or hunting mobs. Food refills Hunger and may restore some Health along with Sanity , depending on the quality of the food eaten. Eating some foods, such as Monster Meat or Durians , can damage the player's health instead of restoring it. Some foods, such as raw Meat or Morsels , will damage a player's sanity if eaten. Mushrooms have varying effects on Health and Sanity depending on their color. Some special food items, such as Glow Berry , have additional effects when eaten.
+
+Almost all raw food can be Cooked on a Campfire to increase the amount of Health/Hunger/Sanity restored or reduced, and sometimes remove Health/Sanity penalties from eating it. Some raw food items, most notably Meats , can be dried on a Drying Rack to produce long lasting food items with increased Health/Hunger/Sanity values. Additionally, a Crock Pot can be used for making foods that have additional benefits.
+
+Food items also have other uses than eating them directly. Meat can be used as bait for carnivores, for the recruitment of Pigs , and as an offering to the Pig King for Gold Nuggets . A renewable way to gain Eggs is by giving meats to birds housed in Bird Cages . Bunnymen can be befriended using Carrots and will become hostile if meat is in the player's inventory. Vegetables and Fruits can be used as bait for herbivores and given to Pigs to obtain Manure . Seeds can be used to bait Bird Traps .
+
+Being of the most important items in the game, (and part of the game's namesake, to not starve) food is typically very valuable in any world; however, given the layouts of different maps and what spawns in them, food availability can vary from being abundant, to dangerously short. Food is affected by the seasons , which likely encourages the player to take advantages of seasonal diets and also take advantages of the food's shelf life.
+
+With the introduction of Overheating mechanic, some foods are classified as hot or cold, providing an alternative way to combat Freezing and Overheating , respectively.
+
+When players eat Foods that count as Meats, they will have a chewing animation and are not able to perform other actions for a relatively long duration. When eating Foods that are not Meats, they will just put it into their mouth very fast.
+
+## Categories
+
+There are two ways to categorize Food:
+
+## Perish Times
+
+Most food and some non-edible items have a perish time, eventually turning into Rot , turning into another food or item, or disappearing completely.
+
+Stage: Fresh; Freshness: 50-100%; Effect: Restores the full amount of Hunger , Health and Sanity for a given food.
+Stage: Stale; Freshness: 21-49%; Effect: Restores 2/3 of Hunger , 1/3 of Health for a given food and doesn't restore any Sanity .
+Stage: Spoiled; Freshness: 1-20%; Effect: Restores 1/2 of Hunger for a given food, doesn't restore any Health and decreases Sanity by 10.
+
+Spoiling time can be affected by various aspect:
+
+Container: Tin Fishin' Bin; Spoilage Rate (higher = spoils faster): -0.33; Notes: Only Ocean Fishes can be put inside and will regain freshness.
+Container: Bundled Supplies Gift; Spoilage Rate (higher = spoils faster): 0; Notes: Several items cannot be put inside, such as itself and Chester 's Eye Bone .
+Container: Polar Bearger Bin; Spoilage Rate (higher = spoils faster): 0.05; Notes: Only Crock Pot Dishes can be put inside.
+Container: Birdcage; Spoilage Rate (higher = spoils faster): 0.25; Notes: Only Birds can be put inside.
+Container: Mushlight; Spoilage Rate (higher = spoils faster): 0.25; Notes: Only Light Bulbs , Glow Berries and Festive Lights can be put inside, and each slot accepts a single item only.
+Container: Glowcap; Spoilage Rate (higher = spoils faster): 0.25; Notes: Only Light Bulbs, Glow Berries, Festive Lights and Mushroom Spores can be put inside, and each slot accepts a single item only.
+Container: Salt Box; Spoilage Rate (higher = spoils faster): 0.25; Notes: Doesn't accept Crock Pot dishes, plantable items such as Seeds , and items that do not have a cooked form, such as Honey or Ice .
+Spoilage Rate (higher = spoils faster): 0.25; Notes: Only applies to living fish in inventory.
+Container: Ice Box Insulated Pack Snow Chester/DST; Spoilage Rate (higher = spoils faster): 0.5 / 0; Notes: 0 only applies to Ice .
+Container: Seed Pack-It; Spoilage Rate (higher = spoils faster): 0.5; Notes: Only Seeds, Birchnuts, Pine Cones, Twiggy Tree Cones and Marble Beans can be put inside.
+Container: Chef Pouch; Spoilage Rate (higher = spoils faster): 0.75
+Container: In player's inventory, Chests , etc; Spoilage Rate (higher = spoils faster): 1; Notes: 0.25 Moon Moth , 0.0125 ( Blue Spore / Red Spore / Green Spore )
+Container: Shadow Chester Magician's Chest , on the ground; Spoilage Rate (higher = spoils faster): 1.5
+Container: Player with Blue Funcap / Red Funcap / Green Funcap / Lunar Funcap equipped; Spoilage Rate (higher = spoils faster): 1.5; Notes: Include items in inventory and equipment slots.
+Container: Sporecloud; Spoilage Rate (higher = spoils faster): losing 7% of freshness every 1 second
+
+In addition to above modifiers, the same items can be affected by some other modifiers if any of the condition below is true:
+
+Condition: World temperature below 0; Spoilage Rate (higher = spoils faster): 0.75 / 0; Notes: Mostly in Winter and Ice Crystaleyezer . 0 only applies to Ice .
+Condition: World temperature above 70; Spoilage Rate (higher = spoils faster): 1.25; Notes: Mostly in Summer .
+Condition: Wet state Wetness Meter; Spoilage Rate (higher = spoils faster): 1.3; Notes: Most food floating on Ocean is wet until picked up and dried off.
+Condition: Melting near Heat Source Fire Pit; Spoilage Rate (higher = spoils faster): 30; Notes: Only applies to Ice .
+
+For example, according to tables above during winter, when temperature is below 0°, Soggy perishable items in the Ice Box or Snow Chester will spoil at 0.5 × 0.75 × 1.3 = 0.4875 rate.
+
+- Any kind of cooked meat lasts longer than any raw meat, but any kind of raw vegetable lasts longer than any cooked vegetable. The exceptions are Popcorn, which lasts longer than raw Corn; Mushrooms , which last the same amount of time whether cooked or raw.
+- Cooking food on fire or in a Crock Pot halves the current spoilage of the food (e.g. if a food were at 80% freshness when raw (thus 20% spoiled), it would convert to 90% freshness after being cooked (10% spoiled)).
+- Monster meat is the only meat in the game that lasts longer overall the earlier it is cooked (i.e. monster meat will last 15 days total if cooked at 100% freshness, but will last 14.25 days total (3 days raw + 11.25 days cooked) if cooked at 50% freshness)
+- The negative effects characters get from eating stale and spoiled food do not apply to WX-78 .
+- Food cooked in the Crock Pot and meat dried on the Drying Rack will spoil when left on Crock pot or Drying Rack.
+- Spoiled Eggs become Rotten Eggs instead of Rot.
+
+## Food Temperature
+
+A food with a defined temperature effect will increase/decrease the player's perceived temperature by 40°, for varying lengths of time. This effect is not directly related to, or affected by the food's freshness.
+
+Cold foods preserve their full effect until they rot.
+
+Hot foods, however, will cool off over time (shortening the duration of the increased temperature effect, rather than decreasing in temperature) after being made (all hot foods are Crock Pot dishes). Hot foods will cool off four times as fast if put inside a functioning Ice Box . This cool-off increase will also happen inside Snow Chester . The Insulated Pack , Chef Pouch and the Bundling Wrap will preserve the temperature effect indefinitely.
+
+Splitting a stack of hot food will reset the temperature duration of the new stack, and combining stacks will set the duration to the same as the stack that is being added to.
+
+An exception to the cooling-down effect of hot foods are several non-perishable food items available during Winter's Feast These foods will keep a long-lasting hot effect indefinitely, making them a great item to keep around static resurrection structures, especially during Winter:
+
+- Hot Cocoa
+- Apple Cider
+
+## Favorite Food
+
+In Don't Starve Together icon Don't Starve Together , characters gain an extra 15 Hunger when eating food they consider their favorite. The extra value is affected by freshness.
+
+Character: Wilson; Favorite Food: Bacon and Eggs
+Character: Willow; Favorite Food: Spicy Chili
+Character: Wolfgang; Favorite Food: Roasted Potato
+Character: Wendy; Favorite Food: Banana Pop
+Character: WX-78; Favorite Food: Butter Muffin
+Character: Wickerbottom; Favorite Food: Surf 'n' Turf
+Character: Woodie; Favorite Food: Honey Nuggets
+Character: Wes; Favorite Food: Fresh Fruit Crepes
+Character: Maxwell; Favorite Food: Lobster Dinner
+Character: Wigfrid; Favorite Food: Turkey Dinner
+Character: Webber; Favorite Food: Ice Cream
+Character: Winona; Favorite Food: Vegetable Stinger
+Character: Warly; Favorite Food: None
+Character: Wortox; Favorite Food: Pomegranate Sliced Pomegranate Pomegranates
+Character: Wormwood; Favorite Food: Cooked Cave Banana Cooked Banana
+Character: Wurt; Favorite Food: Durian Extra Smelly Durian Durians
+Character: Walter; Favorite Food: Trail Mix
+Character: Wanda; Favorite Food: Taffy
+Character: Wonkey; Favorite Food: Cave Banana
+
+## Tips
+
+- Meatballs should be prioritized for most characters excluding those unable to consume meat during the early game as a decent way of dealing with hunger before moving down the list with more elaborated food, such as Honey Ham .
+- In order to maximize the endurance of a food item, the player can cook it in a suitable time. Taking into account the difference of spoil rate of the cooked version and the raw version of a certain food can be useful to the player to know whether it's best to cook it or not.
+- When cooking sanity restoring food, one should be wary of their freshness, as when they turn stale, they no longer restore sanity. Since most sanity restoring food items require specific ingredients, it's recommended to consume them as soon as possible in order to benefit from the sanity gain without wasting expensive ingredients for small amounts of hunger and little to no health gains.

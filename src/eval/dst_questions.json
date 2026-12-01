@@ -1,0 +1,1011 @@
+{
+  "source": "Exported from the 'DST RAG Eval Questions' Sheet (revision 23), plus evidence phrases checked against the 522-chunk corpus",
+  "questions": [
+    {
+      "id": "S1",
+      "question": "What lowers sanity in DST?",
+      "type": "how-to",
+      "group": "Sanity",
+      "expected_files": [
+        "Sanity.txt"
+      ],
+      "gold_status": "hand-graded",
+      "evidence": []
+    },
+    {
+      "id": "S2",
+      "question": "How much sanity do you lose per minute at night or in the dark?",
+      "type": "exact",
+      "group": "Sanity",
+      "expected_files": [
+        "Sanity.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "Dusk , Night and Caves; Sanity (/min): -5"
+        ]
+      ]
+    },
+    {
+      "id": "S3",
+      "question": "At what sanity level do shadow creatures start attacking?",
+      "type": "exact",
+      "group": "Sanity",
+      "expected_files": [
+        "Sanity.txt",
+        "Shadow_Creature.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "attack the player when their sanity is below 15%"
+        ]
+      ]
+    },
+    {
+      "id": "S4",
+      "question": "What do shadow creatures drop, and what can you craft with it?",
+      "type": "multi-page",
+      "group": "Sanity",
+      "expected_files": [
+        "Shadow_Creature.txt",
+        "Nightmare_Fuel__DST.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "Shadow Creatures drop Nightmare Fuel when killed"
+        ],
+        [
+          "Nightmare Fuel is used to craft various Magic items"
+        ]
+      ]
+    },
+    {
+      "id": "S5",
+      "question": "Which Crock Pot dishes restore the most sanity?",
+      "type": "exact",
+      "group": "Sanity",
+      "expected_files": [
+        "Dishes.txt"
+      ],
+      "gold_status": "verified",
+     "evidence": [
+        ["Dish: Ice Cream;"],
+        ["Dish: Jelly Salad;"],
+        ["Dish: Lobster Dinner;"],
+        ["Dish: Banana Pop; DLC: Don't Starve Together icon"],
+        ["Dish: Banana Shake;"],
+        ["Dish: Salsa Fresca;"],
+        ["Dish: Vegetable Stinger;"]
+      ]
+    },
+    {
+      "id": "S6",
+      "question": "Can Wigfrid eat Taffy, Jerky and Cooked Meat, and how much sanity does each restore?",
+      "type": "multi-page",
+      "group": "Sanity",
+      "expected_files": [
+        "Wigfrid__Dont_Starve_Together.txt",
+        "Taffy__DST.txt",
+        "Meat__DST.txt",
+        "Dishes.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "can only eat Meat and Goodies",
+          "classified as \"goodies\""
+        ],
+        [
+          "Health: -3 0 ( Wanda ); Sanity Restored: 15",
+          "Dish: Taffy;"
+        ],
+        [
+          "Hunger: 25; Health: 20; Sanity Restored: 15"
+        ],
+        [
+          "Hunger: 25; Health: 3; Sanity Restored: 0"
+        ]
+      ]
+    },
+    {
+      "id": "S7",
+      "question": "How does Wigfrid gain sanity from fighting?",
+      "type": "exact",
+      "group": "Sanity",
+      "expected_files": [
+        "Wigfrid__Dont_Starve_Together.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "Health & sanity gain = Mob's damage"
+        ]
+      ]
+    },
+    {
+      "id": "F1",
+      "question": "What are reliable early-game food sources?",
+      "type": "how-to",
+      "group": "Food",
+      "expected_files": [
+        "Food__DST.txt",
+        "Guides__Getting_Started_Guide.txt"
+      ],
+      "gold_status": "hand-graded",
+      "evidence": []
+    },
+    {
+      "id": "F2",
+      "question": "How long until food goes stale or spoils, and what slows it down?",
+      "type": "exact",
+      "group": "Food",
+      "expected_files": [
+        "Food__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Stage: Stale; Freshness: 21-49%"
+        ],
+        [
+          "Container: Ice Box"
+        ]
+      ]
+    },
+    {
+      "id": "F3",
+      "question": "In an Ice Box, which lasts longest: Meatballs, Pierogi or Meaty Stew?",
+      "type": "multi-page",
+      "group": "Food",
+      "expected_files": [
+        "Ice_Box__DST.txt",
+        "Dishes.txt",
+        "Meatballs__DST.txt",
+        "Pierogi__DST.txt",
+        "Meaty_Stew__DST.txt",
+        "Food__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        ["Perishables will only receive 50% of spoilage rate", "Container: Ice Box"],
+        ["Dish: Pierogi;", "Hunger: 37.5; Health: 40; Sanity Restored: 5"],
+        ["Dish: Meatballs;", "Hunger: 62.5; Health: 3; Sanity Restored: 5"],
+        ["Dish: Meaty Stew;", "Hunger: 150; Health: 12; Sanity Restored: 5"]
+      ]
+    },
+    {
+      "id": "F4",
+      "question": "What does sleeping in a Tent restore and cost per second, and how much hunger do you need to use it?",
+      "type": "exact",
+      "group": "Food",
+      "expected_files": [
+        "Tent__DST.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "costs 1 Hunger per second"
+        ],
+        [
+          "At least 26 Hunger is required"
+        ]
+      ]
+    },
+    {
+      "id": "W1",
+      "question": "How do you stay warm in Winter? Which items give the most insulation?",
+      "type": "exact",
+      "group": "Seasons",
+      "expected_files": [
+        "Freezing.txt",
+        "Puffy_Vest__DST.txt",
+        "Beefalo_Hat__DST.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "warmest combination of equipment is a Puffy Vest"
+        ],
+        [
+          "insulation factor of 240",
+          "240 Winter Insulation"
+        ]
+      ]
+    },
+    {
+      "id": "W2",
+      "question": "How many days does each season last by default?",
+      "type": "exact",
+      "group": "Seasons",
+      "expected_files": [
+        "Seasons__DST.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "Spring; Very Short: 5; Short: 12; Default: 20"
+        ],
+        [
+          "Winter; Very Short: 5; Short: 10; Default: 15"
+        ]
+      ]
+    },
+    {
+      "id": "W3",
+      "question": "Which boss shows up in each season?",
+      "type": "multi-page",
+      "group": "Seasons",
+      "expected_files": [
+        "Seasons__DST.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "- Moose/Goose in Spring"
+        ]
+      ]
+    },
+    {
+      "id": "W4",
+      "question": "Do thermal stones stack, and how do they compare to a winter vest or beefalo hat?",
+      "type": "multi-page",
+      "group": "Seasons",
+      "expected_files": [
+        "Thermal_Stone__DST.txt",
+        "Puffy_Vest__DST.txt",
+        "Beefalo_Hat__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Stack: Does not stack\nIngredient1: Rocks ×10"
+        ],
+        [
+          "insulation factor of 240",
+          "240 Winter Insulation"
+        ]
+      ]
+    },
+    {
+      "id": "BF1",
+      "question": "How does beefalo domestication go up, and what makes it go down?",
+      "type": "exact",
+      "group": "Beefalo",
+      "expected_files": [
+        "Beefalo__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "becoming tame after about 20-25 days"
+        ],
+        [
+          "loses 30% Domestication"
+        ]
+      ]
+    },
+    {
+      "id": "BF2",
+      "question": "What do you need to make Beefalo Treats, and where do you get each ingredient?",
+      "type": "multi-page",
+      "group": "Beefalo",
+      "expected_files": [
+        "Beefalo_Treats.txt",
+        "Forget-Me-Lots.txt",
+        "Birchnut__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Food recipe: Inedible x1 Forget-Me-Lots x1 Birchnuts x1",
+          "Inedibles , Birchnut seed and Forget-Me-Lots"
+        ],
+        [
+          "harvested from a Forget-Me-Lots Plant",
+          "Dropped by: Forget-Me-Lots Plant"
+        ],
+        [
+          "Dropped by: Birchnut Tree"
+        ]
+      ]
+    },
+    {
+      "id": "BF3",
+      "question": "How long can you ride a fully domesticated beefalo?",
+      "type": "exact",
+      "group": "Beefalo",
+      "expected_files": [
+        "Beefalo__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "13 minutes 20 seconds once tamed"
+        ]
+      ]
+    },
+    {
+      "id": "C1",
+      "question": "What are Wigfrid's perks and downsides?",
+      "type": "exact",
+      "group": "Characters",
+      "expected_files": [
+        "Wigfrid__Dont_Starve_Together.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Damage Modifier: 1.25× (caused) and 0.75× (taken)",
+          "Wigfrid does 25% more damage"
+        ],
+        [
+          "can only eat Meat and Goodies"
+        ]
+      ]
+    },
+    {
+      "id": "C2",
+      "question": "Which characters are recommended for beginners, and why?",
+      "type": "how-to",
+      "group": "Characters",
+      "expected_files": [
+        "Characters__DST.txt",
+        "Guides__Getting_Started_Guide.txt"
+      ],
+      "gold_status": "hand-graded",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "question": "Among Wilson, Willow, Wolfgang, Wendy, Wickerbottom and Wigfrid, who has the highest base health, hunger and sanity?",
+      "type": "multi-page",
+      "group": "Characters",
+      "expected_files": [
+        "Wilson__Dont_Starve_Together.txt",
+        "Willow__Dont_Starve_Together.txt",
+        "Wolfgang__Dont_Starve_Together.txt",
+        "Wendy__Dont_Starve_Together.txt",
+        "Wickerbottom__Dont_Starve_Together.txt",
+        "Wigfrid__Dont_Starve_Together.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Wilson\nStatus: Health:"
+        ],
+        [
+          "Willow\nStatus: Health:"
+        ],
+        [
+          "Wolfgang\nStatus: Health:"
+        ],
+        [
+          "Wendy\nStatus: Health:"
+        ],
+        [
+          "Wickerbottom\nStatus: Health:"
+        ],
+        [
+          "Wigfrid\nStatus: Health:"
+        ]
+      ]
+    },
+    {
+      "id": "C4",
+      "question": "How does Wigfrid's sanity mechanic differ from Wendy's or Wilson's?",
+      "type": "multi-page",
+      "group": "Characters",
+      "expected_files": [
+        "Wigfrid__Dont_Starve_Together.txt",
+        "Wendy__Dont_Starve_Together.txt",
+        "Wilson__Dont_Starve_Together.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "Sanity Modifier: 0.75× drain"
+        ],
+        [
+          "restore +10 Sanity"
+        ],
+        [
+          "Health & sanity gain = Mob's damage"
+        ]
+      ]
+    },
+    {
+      "id": "C5",
+      "question": "How does Wortox's soul mechanic work?",
+      "type": "decline",
+      "group": "Characters",
+      "expected_files": [],
+      "gold_status": "decline",
+      "evidence": []
+    },
+    {
+      "id": "B1",
+      "question": "What are the Celestial Champion's phases, and what changes in each?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Celestial_Champion.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Health: 10000"
+        ],
+        [
+          "Health: 13000"
+        ],
+        [
+          "Health: 14000"
+        ]
+      ]
+    },
+    {
+      "id": "B2",
+      "question": "What do you need to do to summon the Celestial Champion?",
+      "type": "multi-page",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Celestial_Champion.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "finishes assembling the Lunar Siphonator"
+        ]
+      ]
+    },
+    {
+      "id": "B3",
+      "question": "How much health does the Bee Queen have, and what does she drop?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Bee_Queen.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Health: 22500"
+        ],
+        [
+          "Royal Jelly ×6-7"
+        ]
+      ]
+    },
+    {
+      "id": "B4",
+      "question": "What happens if you don't feed or kill the Antlion in Summer?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Antlion.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "creates Sinkholes on the surface"
+        ]
+      ]
+    },
+    {
+      "id": "B5",
+      "question": "What can you give the Antlion, and what do you get back?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Antlion.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Delay: 160 seconds; Items: Rocks"
+        ],
+        [
+          "frozen, warm, or hot Thermal Stone enrages it"
+        ]
+      ]
+    },
+    {
+      "id": "B6",
+      "question": "What does a Spider Queen drop, and how does a spider den grow?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Spider_Queen__DST.txt",
+        "Spider_Den__DST.txt"
+      ],
+      "gold_status": "verified",
+      "evidence": [
+        [
+          "Drops: Monster Meat ×4 Silk ×4 Spider Eggs"
+        ],
+        [
+          "A Spider Den has 3 growth stages"
+        ]
+      ]
+    },
+    {
+      "id": "B7",
+      "question": "How do you fight a spider swarm without getting surrounded?",
+      "type": "open-ended",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Spider__DST.txt"
+      ],
+      "gold_status": "hand-graded",
+      "evidence": []
+    },
+    {
+      "id": "B8",
+      "question": "How much damage does a Tentacle do, and what does it drop?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Tentacle__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Tentacle Spots 20%\nDamage: 34"
+        ]
+      ]
+    },
+    {
+      "id": "B9",
+      "question": "Is the Tallbird hostile? What does it guard, and what does it drop?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Tallbird__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "They guard their Tallbird Nest"
+        ],
+        [
+          "Drops: Meat ×2\nDamage: 50"
+        ]
+      ]
+    },
+    {
+      "id": "B10",
+      "question": "How much health does Deerclops have in DST?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Deerclops__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Deerclops\nHealth: 4000"
+        ]
+      ]
+    },
+    {
+      "id": "B11",
+      "question": "Compare the Bee Queen's and Bearger's health and drops.",
+      "type": "multi-page",
+      "group": "Bosses & mobs",
+      "expected_files": [
+        "Bee_Queen.txt",
+        "Bearger__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Health: 22500"
+        ],
+        [
+          "Bearger\nHealth: 6000"
+        ]
+      ]
+    },
+    {
+      "id": "G1",
+      "question": "What is the Battle Spear's damage and durability?",
+      "type": "exact",
+      "group": "Gear",
+      "expected_files": [
+        "Battle_Spear__DST.txt",
+        "Wigfrid__Dont_Starve_Together.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Damage: 42.5",
+          "42.5 damage and has 200 uses"
+        ],
+        [
+          "Durability: 200 uses",
+          "42.5 damage and has 200 uses"
+        ]
+      ]
+    },
+    {
+      "id": "G2",
+      "question": "How much damage does the Battle Helm absorb, and how long does it last?",
+      "type": "exact",
+      "group": "Gear",
+      "expected_files": [
+        "Battle_Helm__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Protection: 80%"
+        ],
+        [
+          "Durability: 525 hp"
+        ]
+      ]
+    },
+    {
+      "id": "G3",
+      "question": "Does the Ham Bat have durability or spoil over time? How does its damage change as it gets older?",
+      "type": "exact",
+      "group": "Gear",
+      "expected_files": [
+        "Ham_Bat__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "spoils after 10 days and has unlimited uses"
+        ],
+        [
+          "lowest damage of 29.75"
+        ]
+      ]
+    },
+    {
+      "id": "G4",
+      "question": "Compare damage for the Battle Spear, Ham Bat and Spear.",
+      "type": "multi-page",
+      "group": "Gear",
+      "expected_files": [
+        "Battle_Spear__DST.txt",
+        "Ham_Bat__DST.txt",
+        "Spear__DST.txt",
+        "Wigfrid__Dont_Starve_Together.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Damage: 42.5",
+          "42.5 damage and has 200 uses"
+        ],
+        [
+          "highest damage is 59.5"
+        ],
+        [
+          "\"Use the pointy end.\"\nDamage: 34"
+        ]
+      ]
+    },
+    {
+      "id": "G5",
+      "question": "What are all the ways to get gold nuggets?",
+      "type": "multi-page",
+      "group": "Gear",
+      "expected_files": [
+        "Gold_Nugget__DST.txt",
+        "Pig_King__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "mining Boulders (with gold veins"
+        ],
+        [
+          "Pig King will also exchange Gold Nuggets"
+        ]
+      ]
+    },
+    {
+      "id": "G6",
+      "question": "What do pigs drop, and how do you get pig houses for a pig farm?",
+      "type": "multi-page",
+      "group": "Gear",
+      "expected_files": [
+        "Pig__DST.txt",
+        "Pig_House__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Meat (75%) or Pig Skin (25%)"
+        ],
+        [
+          "A Pig House requires 4 Boards"
+        ]
+      ]
+    },
+    {
+      "id": "G7",
+      "question": "What can a Sewing Kit repair, and how much does it restore?",
+      "type": "exact",
+      "group": "Gear",
+      "expected_files": [
+        "Sewing_Kit__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "restore 5 Days of Durability per use"
+        ]
+      ]
+    },
+    {
+      "id": "K1",
+      "question": "How do raw meat and cooked meat compare in hunger, health and sanity?",
+      "type": "exact",
+      "group": "Cooking",
+      "expected_files": [
+        "Meat__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Hunger: 25; Health: 1; Sanity Restored: -10"
+        ],
+        [
+          "Hunger: 25; Health: 3; Sanity Restored: 0"
+        ]
+      ]
+    },
+    {
+      "id": "K2",
+      "question": "What are the ingredient rules for Meatballs and Meaty Stew?",
+      "type": "exact",
+      "group": "Cooking",
+      "expected_files": [
+        "Dishes.txt",
+        "Meatballs__DST.txt",
+        "Meaty_Stew__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Dish: Meatballs;",
+          "Food recipe: Meats x0.25 Filler x3"
+        ],
+        [
+          "Dish: Meaty Stew;",
+          "Food recipe: Meats x3.0 Filler x1"
+        ]
+      ]
+    },
+    {
+      "id": "K3",
+      "question": "Can Wigfrid eat Pierogi? What about Taffy?",
+      "type": "multi-page",
+      "group": "Cooking",
+      "expected_files": [
+        "Wigfrid__Dont_Starve_Together.txt",
+        "Pierogi__DST.txt",
+        "Taffy__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "can only eat Meat and Goodies",
+          "classified as \"goodies\""
+        ],
+        [
+          "Pierogi are a Meat Food Item"
+        ],
+        [
+          "Food type: Goodies"
+        ]
+      ]
+    },
+    {
+      "id": "K4",
+      "question": "Of Meatballs, Meaty Stew, Pierogi and Taffy, which restores the most sanity, and which the most health?",
+      "type": "multi-page",
+      "group": "Cooking",
+      "expected_files": [
+        "Meatballs__DST.txt",
+        "Meaty_Stew__DST.txt",
+        "Pierogi__DST.txt",
+        "Taffy__DST.txt",
+        "Dishes.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Dish: Meatballs;",
+          "Hunger: 62.5; Health: 3; Sanity Restored: 5"
+        ],
+        [
+          "Dish: Meaty Stew;",
+          "Hunger: 150; Health: 12; Sanity Restored: 5"
+        ],
+        [
+          "Dish: Pierogi;",
+          "Hunger: 37.5; Health: 40; Sanity Restored: 5"
+        ],
+        [
+          "Dish: Taffy;",
+          "Health: -3 0 ( Wanda ); Sanity Restored: 15"
+        ]
+      ]
+    },
+    {
+      "id": "K5",
+      "question": "Compare health, sanity and hunger for Pierogi, Meatballs and Meaty Stew.",
+      "type": "multi-page",
+      "group": "Cooking",
+      "expected_files": [
+        "Pierogi__DST.txt",
+        "Meatballs__DST.txt",
+        "Meaty_Stew__DST.txt",
+        "Dishes.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Dish: Pierogi;",
+          "Hunger: 37.5; Health: 40; Sanity Restored: 5"
+        ],
+        [
+          "Dish: Meatballs;",
+          "Hunger: 62.5; Health: 3; Sanity Restored: 5"
+        ],
+        [
+          "Dish: Meaty Stew;",
+          "Hunger: 150; Health: 12; Sanity Restored: 5"
+        ]
+      ]
+    },
+    {
+      "id": "K6",
+      "question": "When ingredients match more than one recipe, how does the Crock Pot decide which dish you get?",
+      "type": "exact",
+      "group": "Cooking",
+      "expected_files": [
+        "Dishes.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "highest rated recipe will always be chosen"
+        ]
+      ]
+    },
+    {
+      "id": "K7",
+      "question": "What's Powdercake useful for? Does it spoil?",
+      "type": "exact",
+      "group": "Cooking",
+      "expected_files": [
+        "Powdercake__DST.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "18750 days to spoil"
+        ],
+        [
+          "everlasting bait"
+        ]
+      ]
+    },
+    {
+      "id": "O1",
+      "question": "Where should we set up our base?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "expected_files": [
+        "Guides__Getting_Started_Guide.txt"
+      ],
+      "gold_status": "hand-graded",
+      "evidence": []
+    },
+    {
+      "id": "O2",
+      "question": "How do we survive our first 100 days?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "expected_files": [
+        "Guides__Getting_Started_Guide.txt"
+      ],
+      "gold_status": "hand-graded",
+      "evidence": []
+    },
+    {
+      "id": "O3",
+      "question": "What should we do in each season to prepare for the next one?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "expected_files": [
+        "Seasons__DST.txt",
+        "Guides__Getting_Started_Guide.txt"
+      ],
+      "gold_status": "hand-graded",
+      "evidence": []
+    },
+    {
+      "id": "O4",
+      "question": "What's a good combat setup for fighting Deerclops?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "expected_files": [
+        "Deerclops__DST.txt",
+        "Guides__Combatting_Bosses.txt"
+      ],
+      "gold_status": "hand-graded",
+      "evidence": []
+    },
+    {
+      "id": "D1",
+      "question": "How do you summon Toadstool, and what does it drop?",
+      "type": "decline",
+      "group": "Declines",
+      "expected_files": [],
+      "gold_status": "decline",
+      "evidence": []
+    },
+    {
+      "id": "D2",
+      "question": "Where does the Malbatross spawn, and how do you fight it?",
+      "type": "decline",
+      "group": "Declines",
+      "expected_files": [],
+      "gold_status": "decline",
+      "evidence": []
+    },
+    {
+      "id": "D3",
+      "question": "How do you start the Crab King fight?",
+      "type": "decline",
+      "group": "Declines",
+      "expected_files": [],
+      "gold_status": "decline",
+      "evidence": []
+    },
+    {
+      "id": "X1",
+      "question": "Can you cook Bisque in Don't Starve Together?",
+      "type": "DS vs DST",
+      "group": "DS vs DST",
+      "expected_files": [
+        "Dishes.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Dish: Bisque; DLC: Shipwrecked icon"
+        ]
+      ]
+    },
+    {
+      "id": "X2",
+      "question": "Is there a Wobster Dinner in Don't Starve Together?",
+      "type": "DS vs DST",
+      "group": "DS vs DST",
+      "expected_files": [
+        "Dishes.txt"
+      ],
+      "gold_status": "corpus-checked",
+      "evidence": [
+        [
+          "Dish: Wobster Dinner;"
+        ],
+        [
+          "Dish: Lobster Dinner;"
+        ]
+      ]
+    }
+  ],
+  "evidence_note": "evidence = list of facts the question needs; each fact = list of acceptable phrases. A fact counts as found if ANY retrieved chunk contains ANY of its phrases (exact match). Empty for hand-graded and decline questions."
+}

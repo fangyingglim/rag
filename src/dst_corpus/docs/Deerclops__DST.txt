@@ -1,0 +1,116 @@
+Deerclops (Don't Starve Together)
+
+Deerclops
+Health: 4000
+Walking Speed: 3
+Mob sanity: -400/min (in combat) (-200/min Wortox ) (-300/min Wendy ) (-360/min Walani ) (-440/min Wolfgang Willow ) -100/min (outside of combat) (-50/min Wortox ) (-75/min Wendy ) (-90/min Walani ) (-110/min Wolfgang Willow )
+Special Ability: AoE attack. Destroys structures and trees Freezes enemies
+Drops: Meat ×8, Deerclops Eyeball Sketch for Deerclops Figure
+Damage: 75 to player (56.25 Wigfrid ) 150 to mobs
+Attack Period: 4
+Attack Range: 8
+Ice staff: 4
+Sleep dart: 4
+Spawn code: "deerclops"
+
+The Deerclops is a boss monster that is only active during Winter by default. It has a lot of health , does a lot of damage and can destroy Structures and trees .
+
+## Spawn
+
+Deerclops spawns 40 tiles away from its targeted player.
+
+### Natural Spawn
+
+The Deerclops spawns during Winter near a targeted player. Its approach is signaled by a series of deep moaning sounds, which the character will eventually comment on. Deerclops will not follow the player wherever they go; the player can move away and leave the Deerclops behind.
+
+The first Deerclops will generally spawn on Day 30.8.
+
+If no player is on the surface world or mainland, its spawn is delayed until someone is, after which it will spawn in 60 seconds.
+
+Deerclops prioritizes spawning on players with at least 5 structures within 20 Tiles .
+
+The number of Deerclops spawned per winter can be increased with world configuration.
+
+### Hostile Flare
+
+When used on surface land in Winter, Hostile Flares have a 60% chance to spawn a Deerclops.
+
+This is an effective way of killing multiple in one Winter if the player does not want to wait to get its loot a second time, or if they want to fight a second Crystal Deerclops in one year.
+
+### Respawn
+
+#### Was Defeated
+
+Deerclops respawns from death after 16.8 Winter days. Since the default winter length is 15 days, this is more than a season and will always be 71.8 days after the kill (or 126.8 if killed on the last 1.8 days of winter). If killed after winter, like in spring, it respawns after 2.8 winter days by default. Deerclops spawns at Day 30.8, 102.6, and 174.4 plus however long it took to kill it, by default.
+
+Deerclops respawns with full healt.
+
+#### Was Not Defeated
+
+Deerclops respawns if it was not killed, with the same health it had when it despawned, 2.8 winter days after despawning.
+
+## Despawn
+
+- Deerclops will despawn at the beginning of Spring if it is offscreen. If the player does not wish to kill it, they can leave it far away and it will despawn on its own.
+
+- It despawns if is on Neutral State and is offscreen.
+
+## States
+
+### Common State
+
+Deerclops uses its Melee Attack against targets while in its hostile state. It prioritizes up to five selected structures, and if not attacked or approached by the player will ignore them.
+
+During Winter's Feast , the Deerclops has a different appearance and a special Laser Attack. It also emits a fair amount of red light that can ward off Charlie if the player stands nearby.
+
+### Neutral State
+
+Once Deerclops destroys its targeted 5 structures and is no longer in combat against the player or other mobs, it becomes neutral with a happy face.
+
+Deerclops will try to run off screen after a few seconds of standing.
+
+If a player or mob gets too close to it, it may become hostile again. If it destroys a single structure after these circumstances, it becomes neutral again.
+
+## Actions
+
+### Melee Attack
+
+Deerclops uses this attack when its target is a structure or player/mob. When this attack targets a structure, it can destroy that structure. When its target is a player or mob, it deals damage that can't destroy structures. Deerclops' attack fans out in a 30° cone with a roughly 6-tile radius. Each attack of Deerclops adds 2 coldness and reduces the player temperature by 5 (but not below the environment temperature).
+
+A player generally freezes after receiving 2 consecutive attacks from Deerclops.
+
+### Laser Attack
+
+Only during the Event : Winter's Feast Winter's Feast
+
+Deerclops can use the laser attack every few attacks it takes.
+
+This attack deals AoE damage and can destroy structures and non targeted mobs.
+
+Can be used by Deerclops only during Winter's Feast .
+
+## Behavior
+
+- Its monstrous appearance drains Sanity quickly when the character gets too close.
+- Deerclops takes four blasts from the Ice Staff to be frozen, and four Sleep Darts to put to sleep.
+- After destroying at least 5 structures, and all structures within 40 tiles it gets Neutral state
+
+### Targeting
+
+- Deerclops targets players within 16 tiles, followed by structures within 40.
+- It usually does not immediately target the player upon arrival, having an "aggro distance" toward any mob it gets close to.
+- The Deerclops first tries to target the closest structure to the player at time of being spawned If no structure is close enough to the player, then the player is targeted instead The Deerclops will not target Walls unless the object or mob that the Deerclops is aiming to destroy is behind a wall.
+- The Deerclops aims to destroy all structures before leaving. Note that the only structures counted are the ones targeted by the Deerclops directly - collateral damage is not counted, meaning many more structures may be destroyed before the Deerclops is finished. Naturally, if the Deerclops is aggroed by the player or other mobs, it will hang around to take care of them first, before continuing to destroy structures or leave.
+- The Deerclops is aggressive towards anything it encounters and can kill most creatures easily.
+
+## After Defeat
+
+When killed, it will drop 8 pieces of Meat , Deerclops Eyeball and Sketch for Deerclops Figure .
+
+### Lunar Rift
+
+This content is available only after activating the Lunar Rift Lunar Rift Once the player activates a Lunar Rift , Deerclops leaves a Carcass after death. It can be possessed by Incursive Gestalt , if this happens, a Crystal Deerclops will appear. The player can burn the Carcass to avoid this.
+
+### Winter Feast
+
+Only during the Event : Winter's Feast Winter's Feast During the Winter's Feast event Deerclops will drop Red Festive Light and Deerclops Magnificent Adornment

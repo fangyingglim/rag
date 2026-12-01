@@ -1,0 +1,28 @@
+Beefalo Hat (Don't Starve Together)
+
+Beefalo Hat
+Description: "Be one with the herd! Smell included."
+Perk: Delays Freezing . Lowers Beefalo aggression during mating season.
+Equipable: Equip slot head hud
+Wears out: 10 days
+Repaired by sewing: Repaired By Sewing
+Stack: Does not stack
+Water resistance: 20%
+Freezing resistance: 240
+Ingredient1: Beefalo Wool ×8 Beefalo Horn ×1
+Filters: 
+Tier: Science Machine
+Spawn code: "beefalohat"
+
+The Beefalo Hat is a Hat Item found in the Clothing Filter and Winter Items Filter . It requires 8 Beefalo Wool and a Beefalo Horn to craft, and a Science Machine to prototype. The Sewing Kit repairs 50% of its durability.
+
+It increase the time a character can be without a heat source during the Winter before Freezing . It has 240 Winter Insulation .
+
+Wearing a Beefalo Hat will also cause Beefalo to regard the player with neutral behavior during mating season. If the parent of a Baby Beefalo is killed, and the player is wearing a Beefalo Hat, the baby may start to follow the player provided the player does not already have a follower.
+
+The Beefalo Hat provides 20% Wetness Resistance during Rain .
+
+## Tips
+
+- When the player is roaming around Beefalos or shaving them at night during mating season, it's advised to wear this hat to keep from being attacked.
+- Players should take off the Hat when next to a fire (or replace it with a sanity-boosting hat) as the item's durability will go down if kept on, and the fire alone is enough to keep the character warm.

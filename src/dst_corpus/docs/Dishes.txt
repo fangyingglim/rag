@@ -1,0 +1,124 @@
+Dishes (Don't Starve Together)
+
+The following is a list of Crock Pot recipes.
+
+The ingredients with a numeric value (like 1.0) represent how many of ingredient from that Food Value is needed (such as Vegetables x 0.5). The icons without values are specific ingredients (such as Honey ). Required ingredients are the minimum food items to make a dish, and the player can fill the rest of the Crock Pot slots with ingredients that are not restricted.
+
+A calculator to show what dishes can be made from given ingredients can be found here . For players on PC/Steam, several mods can help to predict the recipe result, and one of them is Craft Pot .
+
+## Priority
+
+Priority ratings decides the result of a particular cooking session based on the ingredients used; the highest rated recipe will always be chosen. If there are several valid recipes with the same priority, a random one of those specific recipes will be chosen. Some recipes have priority of 0 or below, which means they will never be chosen over recipes of positive priority. One such recipe is Wet Goop, which is in fact always a valid result, but it's never chosen over anything else because it has -2 priority.
+
+As a simple example, cooking with 4 Meat pieces, both the Meatballs recipe (priority -1) and the Meaty Stew recipe (priority 0) are valid, but the completed dish will always be Meaty Stew, because of greater priority.
+
+If there are more than one recipe with highest priority, the game will pick at random. Here is a final example; a dish that uses Fish Frog Legs Corn Twigs as ingredients fulfills four different recipes: Fishsticks (10), Fish Tacos (10), Kabobs (5), and Froggle Bunwich (1); two dishes tie, so the result will be Fishsticks 50% of the time, and the other 50% Fish Tacos .
+
+## All Dishes
+
+Visual Reminder: Vegetables; Visual Reminder: Meats; Visual Reminder: Fruit Fruits; Visual Reminder: Fishes; Visual Reminder: Eggs
+Visual Reminder: Sweetener Sweeteners; Visual Reminder: Monster Meats Monster Foods; Visual Reminder: Dairy product Dairy ( Reign of Giants ); Visual Reminder: Bug Bugs ( Hamlet ); Visual Reminder: Inedible
+
+Reign of Giants Shipwrecked Hamlet Don't Starve Together
+
+Icon: Amberosia; Dish: Amberosia; DLC: Don't Starve Together icon; Hunger: N/A; Sanity: N/A; Health: N/A; Max perish time (days): Never; Cook time (sec): 40s; Priority: 100; Recipe Ingredients: Collected Dust
+Icon: Asparagus Soup; Dish: Asparagus Soup; DLC: Hamlet icon; Hunger: 18.75; Sanity: 5; Health: 20; Max perish time (days): 15d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Asparagus + Vegetables ×0.5
+Icon: Asparagus Soup; Dish: Asparagus Soup; DLC: Don't Starve Together icon; Hunger: 18.75; Sanity: 5; Health: 20; Max perish time (days): 15d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Asparaguses + Vegetables × 1.5; Recipe Notes: No Meats Inedible
+Icon: Bacon and Eggs; Dish: Bacon and Eggs; Hunger: 75; Sanity: 5; Health: 20; Max perish time (days): 20d; Cook time (sec): 40s; Priority: 10; Recipe Ingredients: Meats >1.0 + Eggs >1.0; Recipe Notes: No Vegetables
+Icon: Banana Pop; Dish: Banana Pop; DLC: Shipwrecked icon; Hunger: 12.5; Sanity: 33; Health: 20; Max perish time (days): 3d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Banana SW + Ice + Inedible ×1.0; Recipe Notes: No Meats Fishes
+Icon: Banana Pop; Dish: Banana Pop; DLC: Don't Starve Together icon; Hunger: 12.5; Sanity: 33; Health: 20; Max perish time (days): 3d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Bananas + Ices + Twigs ×1.0; Recipe Notes: No Meats Fishes
+Icon: Banana Shake; Dish: Banana Shake; DLC: Don't Starve Together icon; Hunger: 25; Sanity: 33; Health: 8; Max perish time (days): 15d; Cook time (sec): 10s; Priority: 1; Recipe Ingredients: Bananas ×2; Recipe Notes: No Meats Fishes Monster Foods
+Icon: Barnacle Linguine; Dish: Barnacle Linguine; DLC: Don't Starve Together icon; Hunger: 75; Sanity: 20; Health: 30; Max perish time (days): 6d; Cook time (sec): 40s; Priority: 30; Recipe Ingredients: Barnacle ×2 + Vegetables ×2.0
+Icon: Barnacle Nigiri; Dish: Barnacle Nigiri; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 15; Health: 40; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 30; Recipe Ingredients: Barnacle + Kelp Frond + Eggs
+Icon: Barnacle Pita; Dish: Barnacle Pita; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 5; Health: 20; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 25; Recipe Ingredients: Barnacle + Vegetables ×0.5
+Icon: Beefalo Treats; Dish: Beefalo Treats; DLC: Don't Starve Together icon; Hunger: 25; Sanity: 0; Health: 75; Max perish time (days): 20d; Cook time (sec): 40s; Priority: -4; Recipe Ingredients: Birchnut + Inedible + Forget-Me-Lots; Recipe Notes: No Meats Monster Foods Fishes Eggs Dairy Nightmare Fuel
+Icon: Beefy Greens; Dish: Beefy Greens; DLC: Don't Starve Together icon; Hunger: 75; Sanity: 5; Health: 40; Max perish time (days): 6d; Cook time (sec): 40s; Priority: 25; Recipe Ingredients: Leafy Meats + Vegetables ×3.0
+
+Icon: Bisque; Dish: Bisque; DLC: Shipwrecked icon; Hunger: 18.75; Sanity: 5; Health: 60; Max perish time (days): 10d; Cook time (sec): 20s; Priority: 30; Recipe Ingredients: Limpets ×3 + Ice
+Icon: Breakfast Skillet; Dish: Breakfast Skillet; DLC: Don't Starve Together; Hunger: 37.5; Sanity: 5; Health: 20; Max perish time (days): 20d; Cook time (sec): 20s; Priority: 1; Recipe Ingredients: Eggs ×1.0 Veggie ×1.0; Recipe Notes: no Meats Dairy product
+Icon: Bunny Stew; Dish: Bunny Stew; DLC: Don't Starve Together; Hunger: 37.5; Sanity: 5; Health: 20; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 1; Recipe Ingredients: Meats >0 + Ices ×2; Recipe Notes: No Inedible Max Meats ×0.75
+Icon: Butter Muffin; Dish: Butter Muffin; Hunger: 37.5; Sanity: 5; Health: 20; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 1; Recipe Ingredients: Butterfly Wings + Vegetables ×0.5; Recipe Notes: No Meats Can replace Butterfly Wings with Moon Moth Wings
+Icon: California Roll; Dish: California Roll; DLC: Shipwrecked icon; Hunger: 37.5; Sanity: 10; Health: 20; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Seaweed ×2 + Fishes ×1.0
+Icon: California Roll; Dish: California Roll; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 10; Health: 20; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Kelp Frond ×2 + Fishes ×1.0
+Icon: Caviar; Dish: Caviar; DLC: Shipwrecked icon; Hunger: 12.5; Sanity: 33; Health: 3; Max perish time (days): 10d; Cook time (sec): 40s; Priority: 20; Recipe Ingredients: Roe + Vegetables ×1.0; Recipe Notes: Roe or Cooked Roe Cooked Roe
+Icon: Ceviche; Dish: Ceviche; DLC: Shipwrecked icon; Hunger: 25; Sanity: 5; Health: 20; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Ices + Fishes ×2.0
+Icon: Ceviche; Dish: Ceviche; DLC: Don't Starve Together icon; Hunger: 25; Sanity: 5; Health: 20; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Ices + Fishes ×2.0; Recipe Notes: No Eggs Inedible
+Icon: Coffee; Dish: Coffee; DLC: Shipwrecked icon; Hunger: 9.375; Sanity: -5; Health: 3; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 30; Recipe Ingredients: Roasted Coffee Beans x3.0; Recipe Notes: Only Dairy product Sweetener Roasted Coffee Beans
+Icon: Creamy Potato Purée; Dish: Creamy Potato Purée; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 33; Health: 20; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 20; Recipe Ingredients: Potatoes + Potatoes + Garlics; Recipe Notes: No Meats Inedible
+Icon: Dragonpie; Dish: Dragonpie; Hunger: 75; Sanity: 5; Health: 40; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 1; Recipe Ingredients: Dragon Fruit; Recipe Notes: No Meats
+
+Icon: Fancy Spiralled Tubers; Dish: Fancy Spiralled Tubers; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 15; Health: 3; Max perish time (days): 10d; Cook time (sec): 15s; Priority: 10; Recipe Ingredients: Potatoes + Twigs ×1.0; Recipe Notes: No Meats Max Inedible ×2.0. Max Monster Foods x1.0.
+Icon: Feijoada; Dish: Feijoada; DLC: Hamlet icon; Hunger: 75; Sanity: 15; Health: 20; Max perish time (days): 8d; Cook time (sec): 70s; Priority: 30; Recipe Ingredients: Bean Bugs ×3 + Meats ×0.5
+Icon: Figatoni; Dish: Figatoni; DLC: DST icon; Hunger: 56.25; Sanity: 15; Health: 30; Max perish time (days): 6d; Cook time (sec): 40s; Priority: 30; Recipe Ingredients: Fig + Vegetables ×2.0; Recipe Notes: No Meats
+Icon: Figgy Frogwich; Dish: Figgy Frogwich; DLC: DST icon; Hunger: 25; Sanity: 5; Health: 20; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 1; Recipe Ingredients: Fig + Frog Leg
+Icon: Figkabab; Dish: Figkabab; DLC: DST icon; Hunger: 37.5; Sanity: 10; Health: 20; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 30; Recipe Ingredients: Fig + Meats ×1.0 + Twig
+Icon: Fig-Stuffed Trunk; Dish: Fig-Stuffed Trunk; DLC: DST icon; Hunger: 150; Sanity: 15; Health: 60; Max perish time (days): 10d; Cook time (sec): 40s; Priority: 40; Recipe Ingredients: Fig + Koalefant Trunk
+Icon: Fish Tacos; Dish: Fish Tacos; Hunger: 37.5; Sanity: 5; Health: 20; Max perish time (days): 6d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Corn + Fishes ×0.25
+Icon: Fishsticks; Dish: Fishsticks; Hunger: 37.5; Sanity: 5; Health: 40; Max perish time (days): 10d; Cook time (sec): 40s; Priority: 10; Recipe Ingredients: Fishes >0 + Twigs ×1.0; Recipe Notes: Fillers cannot be Inedible
+Icon: Fist Full of Jam; Dish: Fist Full of Jam; Hunger: 37.5; Sanity: 5; Health: 3; Max perish time (days): 15d; Cook time (sec): 10s; Priority: 0; Recipe Ingredients: Fruits ×0.5; Recipe Notes: No Meats Vegetables Inedible
+Icon: Flower Salad; Dish: Flower Salad; DLC: Reign of Giants icon Don't Starve Together icon; Hunger: 12.5; Sanity: 5; Health: 40; Max perish time (days): 6d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Cactus Flower + Vegetables ×1.5; Recipe Notes: No Fruit Meats Eggs Sweetener Inedible
+Icon: Froggle Bunwich; Dish: Froggle Bunwich; Hunger: 37.5; Sanity: 5; Health: 20; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 1; Recipe Ingredients: Frog Legs + Vegetables ×0.5
+Icon: Frozen Banana Daiquiri; Dish: Frozen Banana Daiquiri; DLC: Don't Starve Together; Hunger: 18.75; Sanity: 15; Health: 30; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 2; Recipe Ingredients: Bananas ×1 + Ices ×1.0; Recipe Notes: No Meats Fishes
+Icon: Fruit Medley; Dish: Fruit Medley; Hunger: 25; Sanity: 5; Health: 20; Max perish time (days): 6d; Cook time (sec): 10s; Priority: 0; Recipe Ingredients: Fruits ×3.0; Recipe Notes: No Meats Vegetables
+
+Icon: Guacamole; Dish: Guacamole; DLC: Reign of Giants icon Don't Starve Together icon; Hunger: 37.5; Sanity: 0; Health: 20; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Moleworm + Cactus Flesh or Ripe Stone Fruit; Recipe Notes: No Fruits
+Icon: Gummy Cake; Dish: Gummy Cake; DLC: Hamlet icon; Hunger: 150; Sanity: -5; Health: -3; Max perish time (days): 20d; Cook time (sec): 40s; Priority: 1; Recipe Ingredients: Gummy Slug + Sweetener ×1.0; Recipe Notes: No Meats
+Icon: Hard Shell Tacos; Dish: Hard Shell Tacos; DLC: Hamlet icon; Hunger: 37.5; Sanity: 5; Health: 20; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 1; Recipe Ingredients: Weevole Carapace + Weevole Carapace + Vegetables ×0.5
+Icon: Honey Ham; Dish: Honey Ham; Hunger: 75; Sanity: 5; Health: 30; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 2; Recipe Ingredients: Honey + Meats >1.5; Recipe Notes: No Inedible
+Icon: Honey Nuggets; Dish: Honey Nuggets; Hunger: 37.5; Sanity: 5; Health: 20; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 2; Recipe Ingredients: Honey + Meats >0; Recipe Notes: No Inedible Max Meats ×1.5
+Icon: Ice Cream; Dish: Ice Cream; DLC: Reign of Giants icon Don't Starve Together icon; Hunger: 25; Sanity: 50; Health: 0; Max perish time (days): 3d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Ices + Dairy product ×1.0 + Sweetener ×1.0; Recipe Notes: No Meats Eggs Vegetables Inedible
+Icon: Iced Tea; Dish: Iced Tea; DLC: Hamlet icon; Hunger: 12.5; Sanity: 33; Health: 3; Max perish time (days): 6d; Cook time (sec): 10s; Priority: 30; Recipe Ingredients: Piko + Piko + Ice + Sweetener ×1.0
+Icon: Jellybeans; Dish: Jellybeans; DLC: Don't Starve Together icon; Hunger: 0; Sanity: 5; Health: 2 + 120 in 2 min; Max perish time (days): Never; Cook time (sec): 50s; Priority: 12; Recipe Ingredients: Royal Jelly; Recipe Notes: No Inedible Monster Foods
+Icon: Jelly-O Pop; Dish: Jelly-O Pop; DLC: Shipwrecked icon; Hunger: 12.5; Sanity: 0; Health: 20; Max perish time (days): 3d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Jellyfish + Ice + Inedible ×1.0
+Icon: Jelly Salad; Dish: Jelly Salad; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 50; Health: 0; Max perish time (days): 6d; Cook time (sec): 40s; Priority: 50; Recipe Ingredients: Leafy Meats ×2 + Sweetener ×2.0
+Icon: Kabobs; Dish: Kabobs; Hunger: 37.5; Sanity: 5; Health: 3; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 5; Recipe Ingredients: Meats >0 + Twigs ×1.0; Recipe Notes: No Inedible Max Monster Foods ×1.0
+Icon: Mandrake Soup; Dish: Mandrake Soup; Hunger: 150; Sanity: 5; Health: 100; Max perish time (days): 6d; Cook time (sec): 60s; Priority: 10; Recipe Ingredients: Mandrake
+Icon: Meatballs; Dish: Meatballs; Hunger: 62.5; Sanity: 5; Health: 3; Max perish time (days): 10d; Cook time (sec): 15s; Priority: -1; Recipe Ingredients: Meats >0; Recipe Notes: No Inedible
+
+Icon: Meated Nettles; Dish: Meated Nettles; DLC: Hamlet icon; Hunger: 37.5; Sanity: 5; Health: 20; Max perish time (days): 8d; Cook time (sec): 20s; Priority: 1; Recipe Ingredients: Nettle ×2 + Meats ×1.0; Recipe Notes: No Inedible
+Icon: Meaty Stew; Dish: Meaty Stew; Hunger: 150; Sanity: 5; Health: 12; Max perish time (days): 10d; Cook time (sec): 15s; Priority: 0; Recipe Ingredients: Meats ×3.0; Recipe Notes: No Inedible
+Icon: Melonsicle; Dish: Melonsicle; DLC: Reign of Giants icon Don't Starve Together icon; Hunger: 12.5; Sanity: 20; Health: 3; Max perish time (days): 3d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Watermelon + Ices + Twigs; Recipe Notes: No Meats Eggs Vegetables
+Icon: Milkmade Hat; Dish: Milkmade Hat; DLC: Don't Starve Together; Hunger: 187.5 in 4 min; Sanity: -5.3 in 4 min; Health: 0; Max perish time (days): Never; Cook time (sec): 40s; Priority: 55; Recipe Ingredients: Naked Nostrils + Kelp Fronds + Dairy
+Icon: Monster Lasagna; Dish: Monster Lasagna; Hunger: 37.5; Sanity: -20; Health: -20; Max perish time (days): 6d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Monster Foods ×2.0; Recipe Notes: No Inedible
+Icon: Mushy Cake; Dish: Mushy Cake; DLC: Don't Starve Together; Hunger: 25; Sanity: 10; Health: 0; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 30; Recipe Ingredients: Moon Shroom + Red Cap + Blue Cap + Green Cap
+Icon: Mussel Bouillabaisse; Dish: Mussel Bouillabaise; DLC: Shipwrecked icon; Hunger: 37.5; Sanity: 15; Health: 20; Max perish time (days): 10d; Cook time (sec): 40s; Priority: 30; Recipe Ingredients: Mussel × 2 + Veggie ×2; Recipe Notes: No Cooked Mussel
+Icon: Leafy Meatloaf; Dish: Leafy Meatloaf; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 5; Health: 8; Max perish time (days): 20d; Cook time (sec): 40s; Priority: 25; Recipe Ingredients: Leafy Meats ×2
+Icon: Nettle Rolls; Dish: Nettle Rolls; DLC: Hamlet icon; Hunger: 25; Sanity: 5; Health: 20; Max perish time (days): 6d; Cook time (sec): 10s; Priority: 0; Recipe Ingredients: Nettle + Nettle + Nettle
+Icon: Pierogi; Dish: Pierogi; Hunger: 37.5; Sanity: 5; Health: 40; Max perish time (days): 20d; Cook time (sec): 20s; Priority: 5; Recipe Ingredients: Eggs ×1.0 + Meats >0 + Vegetables >0; Recipe Notes: No Inedible
+Icon: Plain Omelette; Dish: Plain Omelette; DLC: Don't Starve Together; Hunger: 50; Sanity: 5; Health: 3; Max perish time (days): 10d; Cook time (sec): 20s; Priority: 0; Recipe Ingredients: Eggs ×3.0
+Icon: Powdercake; Dish: Powdercake; Hunger: 0; Sanity: 0; Health: -3; Max perish time (days): 18750d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: ( Corn or Popperfish Corn Cod Don't Starve Together icon ) + Honey + Twigs ×1.0
+Icon: Pumpkin Cookie; Dish: Pumpkin Cookie; Hunger: 37.5; Sanity: 15; Health: 0; Max perish time (days): 10d; Cook time (sec): 40s; Priority: 10; Recipe Ingredients: Pumpkins + Sweetener ×2.0
+
+Icon: Ratatouille; Dish: Ratatouille; Hunger: 25; Sanity: 5; Health: 3; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 0; Recipe Ingredients: Vegetables ×0.5; Recipe Notes: No Meats Inedible
+Icon: Salsa Fresca; Dish: Salsa Fresca; DLC: Don't Starve Together icon; Hunger: 25; Sanity: 33; Health: 3; Max perish time (days): 15d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Toma Root + Onions; Recipe Notes: No Meats Inedible Eggs
+Icon: Seafood Gumbo; Dish: Seafood Gumbo; DLC: Shipwrecked icon; Hunger: 37.5; Sanity: 20; Health: 40; Max perish time (days): 10d; Cook time (sec): 20s; Priority: 10; Recipe Ingredients: Fishes >2.0
+Icon: Seafood Gumbo/DST; Dish: Seafood Gumbo; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 20; Health: 40; Max perish time (days): 10d; Cook time (sec): 20s; Priority: 10; Recipe Ingredients: Fishes >2.0
+Icon: Shark Fin Soup; Dish: Shark Fin Soup; DLC: Shipwrecked icon; Hunger: 12.5; Sanity: -10; Health: 40; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Shark Fin
+Icon: Snake Bone Soup; Dish: Snake Bone Soup; DLC: Hamlet icon; Hunger: 25; Sanity: 10; Health: 40; Max perish time (days): 10d; Cook time (sec): 20s; Priority: 20; Recipe Ingredients: Snake Bone + Snake Bone + Meats ×2.0
+Icon: Soothing Tea; Dish: Soothing Tea; DLC: DST icon; Hunger: 0; Sanity: 15 + 30 in 1 min; Health: 3; Max perish time (days): 3d; Cook time (sec): 20s; Priority: 1; Recipe Ingredients: Forget-Me-Lots + Sweetener + Ices; Recipe Notes: No Meats Monster Foods Fishes Vegetables Inedible Dairy Eggs
+Icon: Spicy Chili; Dish: Spicy Chili; DLC: Reign of Giants icon Don't Starve Together icon; Hunger: 37.5; Sanity: 0; Health: 20; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Vegetables ×1.5 + Meats ×1.5
+Icon: Spicy Vegetable Stinger; Dish: Spicy Vegetable Stinger; DLC: Hamlet icon; Hunger: 25; Sanity: 33; Health: 3; Max perish time (days): 15d; Cook time (sec): 10s; Priority: 15; Recipe Ingredients: ( Asparagus or Radish )+ Ice + Vegetables ×1.5; Recipe Notes: Don't Starve Together icon See equivalent recipe
+Icon: Steamed Ham Sandwich; Dish: Steamed Ham Sandwich; DLC: Hamlet icon; Hunger: 37.5; Sanity: 15; Health: 40; Max perish time (days): 6d; Cook time (sec): 40s; Priority: 5; Recipe Ingredients: Foliage + Meat + Vegetables ×1.0; Recipe Notes: No Monster Foods Meat or Cooked Meat
+Icon: Steamed Twigs; Dish: Steamed Twigs; DLC: Don't Starve Together icon; Hunger: 100; Sanity: 0; Health: 15; Max perish time (days): 20d; Cook time (sec): 10s; Priority: -5; Recipe Ingredients: Inedible; Recipe Notes: No Meats Monster Foods Fishes Eggs Dairy Nightmare Fuel
+Icon: Stuffed Eggplant; Dish: Stuffed Eggplant; Hunger: 37.5; Sanity: 5; Health: 3; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 1; Recipe Ingredients: Eggplant + Vegetables ×0.5
+
+Icon: Stuffed Fish Heads; Dish: Stuffed Fish Heads; DLC: Don't Starve Together icon; Hunger: 75; Sanity: 0; Health: 20; Max perish time (days): 3d; Cook time (sec): 40s; Priority: 26; Recipe Ingredients: Barnacle + Fishes ×1.0
+Icon: Stuffed Night Cap; Dish: Stuffed Night Cap; DLC: Don't Starve Together icon; Hunger: 25; Sanity: -15; Health: -20; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 30; Recipe Ingredients: Moon Shroom x2 + Monster Meat x1.0
+Icon: Stuffed Pepper Poppers; Dish: Stuffed Pepper Poppers; DLC: Don't Starve Together icon; Hunger: 25; Sanity: -5; Health: 30; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 20; Recipe Ingredients: Peppers + Meats ≤1.5; Recipe Notes: No Inedible
+Icon: Surf 'n' Turf; Dish: Surf 'n' Turf; DLC: Shipwrecked icon Don't Starve Together icon; Hunger: 37.5; Sanity: 33; Health: 60; Max perish time (days): 10d; Cook time (sec): 20s; Priority: 30; Recipe Ingredients: Meats ×2.5 + Fishes ×1.5; Recipe Notes: No Ices
+Icon: Taffy; Dish: Taffy; Hunger: 25; Sanity: 15; Health: -3; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 10; Recipe Ingredients: Sweetener ×3.0; Recipe Notes: No Meats
+Icon: Tall Scotch Eggs; Dish: Tall Scotch Eggs; DLC: Don't Starve Together; Hunger: 150; Sanity: 5; Health: 60; Max perish time (days): 15d; Cook time (sec): 40s; Priority: 10; Recipe Ingredients: Tallbird Egg ×1.0 Veggie ×1.0
+Icon: Tea; Dish: Tea; DLC: Hamlet icon; Hunger: 12.5; Sanity: 33; Health: 3; Max perish time (days): 1d ( Iced Tea ); Cook time (sec): 10s; Priority: 25; Recipe Ingredients: Piko + Piko + Sweetener ×1.0; Recipe Notes: No Meats Vegetables Ice Inedible
+Icon: Trail Mix; Dish: Trail Mix; DLC: Reign of Giants icon Don't Starve Together icon; Hunger: 12.5; Sanity: 5; Health: 30; Max perish time (days): 15d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Birchnuts + ( Berry / All Juicy Berries Don't Starve Together icon ) + Fruits ×0.5; Recipe Notes: No Meats Eggs Vegetables Dairy product
+Icon: Tropical Bouillabaisse; Dish: Tropical Bouillabaisse; DLC: Shipwrecked icon; Hunger: 37.5; Sanity: 15; Health: 20; Max perish time (days): 10d; Cook time (sec): 40s; Priority: 35; Recipe Ingredients: Purple Grouper + Pierrot Fish + Neon Quattro + Vegetables ×1.0
+Icon: Turkey Dinner; Dish: Turkey Dinner; Hunger: 75; Sanity: 5; Health: 20; Max perish time (days): 6d; Cook time (sec): 60s; Priority: 10; Recipe Ingredients: Drumstick ×2 + Meats >0 + ( Vegetables or Fruits )×0.5
+Icon: Unagi; Dish: Unagi; Hunger: 18.75; Sanity: 5; Health: 20; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 20; Recipe Ingredients: Eel + ( Lichen or Kelp Frond Don't Starve Together )
+Icon: Veggie Burger; Dish: Veggie Burger; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 33; Health: 30; Max perish time (days): 6d; Cook time (sec): 40s; Priority: 25; Recipe Ingredients: Leafy Meats + Onions + Vegetables ×1.0
+
+Icon: Vegetable Stinger; Dish: Vegetable Stinger; DLC: Don't Starve Together icon; Hunger: 25; Sanity: 33; Health: 3; Max perish time (days): 15d; Cook time (sec): 10s; Priority: 15; Recipe Ingredients: ( Asparagus or Toma Root ) + Ice + Vegetables ×1.5; Recipe Notes: No Meats Eggs Inedible
+Icon: Waffles; Dish: Waffles; Hunger: 37.5; Sanity: 5; Health: 60; Max perish time (days): 6d; Cook time (sec): 10s; Priority: 10; Recipe Ingredients: Butter + ( Berries / All Juicy Berries ) + Eggs ×1.0
+Icon: Wet Goop; Dish: Wet Goop; Hunger: 0; Sanity: 0; Health: 0; Max perish time (days): 6d; Cook time (sec): 5s; Priority: -10; Recipe Notes: Results when nothing else works
+Icon: Wobster Bisque; Dish: Wobster Bisque; DLC: Shipwrecked icon; Hunger: 25; Sanity: 10; Health: 60; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 30; Recipe Ingredients: Wobster + Ice
+Icon: Lobster Bisque; Dish: Lobster Bisque; DLC: Don't Starve Together icon; Hunger: 25; Sanity: 10; Health: 60; Max perish time (days): 10d; Cook time (sec): 10s; Priority: 30; Recipe Ingredients: Wobster (DST) + Ices
+Icon: Wobster Dinner; Dish: Wobster Dinner; DLC: Shipwrecked icon; Hunger: 37.5; Sanity: 50; Health: 60; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 25; Recipe Ingredients: Wobster + Butter; Recipe Notes: No Meats Ice
+Icon: Lobster Dinner; Dish: Lobster Dinner; DLC: Don't Starve Together icon; Hunger: 37.5; Sanity: 50; Health: 60; Max perish time (days): 15d; Cook time (sec): 20s; Priority: 25; Recipe Ingredients: Wobster (DST) + Butter; Recipe Notes: No Ices

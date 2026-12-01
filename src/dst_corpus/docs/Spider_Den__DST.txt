@@ -1,0 +1,61 @@
+Spider Den (Don't Starve Together)
+
+Spider Den
+Health: Level 1: 250 Level 2: 500 Level 3: 1000
+Heal: +1.5/second ( only)
+Hungerbonus: -1.5/second ( only)
+Object sanity: +1/second ( only)
+Renewable?: Yes
+Can be burned: Can be Burned
+Haunt: - 50% chance to send out a Spider Tier 3 Den only: - 10% chance to turn into a Spider Queen
+Spawns: Level 1: Spider Level 2: Spider Spider Warrior Level 3: Spider Spider Warrior Spider Queen
+Resources: Level 1: Silk x2 Level 2: Silk x4 Level 3: Silk x6 Spider Eggs x1
+Spawn code: "spiderden" "spiderden_2" "spiderden_3"
+
+A Spider Den is a nest in which Spiders and Spider Warriors spawn and live. Spiders emerge in search of food at Dusk and return to their Dens at dawn. The number of Spiders that live in a Den varies depending on its size ( see table below ). When a Den reaches its final stage, it evolves into a Spider Queen . Spider Dens are surrounded by a creep-like substance called Sticky Webbing, which slows down anything caught in it, aside from Spiders. Sticky Webbing will grow on any surface except a small area around a Rabbit Hole .
+
+When attacked, Spiders and Spider Warriors currently inside will emerge and attack. If anything steps on the Sticky Webbing that surrounds the Den, a few Spiders might come out and investigate. If they do not encounter anything before reaching the end of the web, the Spiders will return to the Den.
+
+It takes 90 seconds for a Den to respawn a single spider. When a Den reaches the next stage, all Spiders are renewed.
+
+Spider spawns are changed to increase difficulty. During Spring , Tier 2 Dens will house 1 extra spider, Tier 3 Dens will house 2 extra spiders, and both Tier 2 and Tier 3 Dens will release 1 extra spider when attacked.
+
+Webber is able to upgrade Spider Dens by using Silk on them. It takes 5 Silk to upgrade a Tier 1 and Tier 2 Spider Den. Webber cannot upgrade a Tier 3 Den. One must wait for the Den to evolve into a Spider Queen naturally.
+
+Webber can decorate dens with a Den Decoration Set . Decorated dens don't grow, have smaller sticky webbing and the spiders they spawn are neutral to everyone. Hitting a spider within a certain radius of a decorated den will remove the decorations.
+
+Webber can also shave dens down for one silk per tier. He can also sleep inside tier 3 dens like a Tent with infinite uses, restoring 1 sanity/second, 1.5 hp/second, and costing 1.5 hunger/second.
+
+Webber gains a speed bonus on Sticky Webbing.
+
+## Growth Cycle
+
+A Spider Den has 3 growth stages: 5–10 days in Tier 1, 5–10 days in Tier 2, and 12.5–25 days in Tier 3. Tier 3 Dens will evolve into a Spider Queen after they hit the next stage and the player has been nearby for 60 to 120 seconds. When a Spider Queen spawns, she leaves behind a Tier 1 Den nearby if there are less than 3 other Dens or Spider Queens in 60 radius (15 Terrain Tiles). This new Tier 1 Den will grow into a Tier 2 Den in sixty seconds real time. After wandering to a new location, the Queen will settle down, transforming back into a Tier 1 Den.
+
+The amount, as well as the type, of Spiders spawned from a Den varies depending on the Den's Tier. Spider Warriors only spawn at Tier 2 and above. The amount of Silk dropped by destroying a Den also increases with its Tier. Tier 3 Dens will also drop Spider Eggs when destroyed, allowing new dens to be planted by the player anywhere in the world.
+
+Ghost Characters can haunt a tier 3 Spider Den for a 10% chance to spawn a Spider Queen.
+
+Den Size: Tier 1; Next Stage: 5–10 days; Spiders: 3; Released (Webbing): 1; Released When hit: 2; Health: 250 hp; Loot: 2 Silk
+Den Size: Tier 2; Next Stage: 5–10 days; Spiders: 6 (1 will spawn as a warrior); Released (Webbing): 2; Released When hit: 4; Health: 500 hp; Loot: 4 Silk
+Den Size: Tier 3; Next Stage: 12.5–25 days; Spiders: 9 (3 will spawn as warriors); Released (Webbing): 3; Released When hit: 6; Health: 1000 hp; Loot: 6 Silk , 1 Spider Eggs
+
+## Hunting
+
+A simple method to destroy any Spider Den without taking damage is to utilize Traps . After placing a few traps in a line, stand on the Webbing to attract a few Spiders. Lead them into the Traps and empty them once they are caught. Repeat until the Den is empty. The Den can now be safely destroyed. Beware that a Den can still grow to a higher tier while it's being attacked, instantly restoring all Spiders, including Spider Warriors.
+
+If getting resources is not important, a Den can be set on fire directly with a Fire Dart , Fire Staff , or indirectly by creating nearby fires. The Den will burn to Ashes , but all Spiders inside the Den will come out as soon as the fire is started. These Spiders and any others that were not inside at the time will become homeless and wander about until they are dealt with. For a cleaner job, place some Slurtle Slime or Gunpowder near the Den and light it. The resulting explosion will leave behind a few Monster Meats and some Ashes.
+
+While too many Spider Dens on a map may become problematic even for Webber players in vanilla Don’t Starve and Reign of Giants , they can more useful to let spread via Spider Queens such as in the Shipwrecked DLC, as a player can place Spider Dens on islands that the player chooses, or when playing as Webber in Hamlet , where normal Spiders don’t exist by default and therefore can prove useful to spread around the Plateau.
+
+## Sticky Webbing
+
+Directional Sign For the item that could be obtained by digging up Sticky Webbing, see Removed Features .
+
+Sticky Webbing is a Turf that cannot be dug up . It's a creep-like substance which "flows" out of Spider Dens, Spilagmites and Cocooned Trees and slows 40% of the walking speed of all creatures (except Buzzards, Spiders and Webber). If the Spider Den or Spilagmite is destroyed, the webbing will quickly disappear.
+
+Sticky Webbing can also be found in Sacred and Labyrinth biomes in the Ruins . The webbing found there has no associated Spider Den or Spilagmites, as it houses Dangling Depth Dwellers , which reside on the ceiling above. Although the nest cannot be attacked like the Spider Den or Spilagmite, it can be destroyed by burning an item in the middle of the webbing ( Don't Starve icon only.) This will remove the sticky webbing soon after.
+
+Webber is not slowed down by stepping on Sticky Webbing, nor does he trigger Spiders to emerge.
+
+A Buzzard that has landed and is moving around does not trigger Sticky Webbing, it is not slowed down while on it either.

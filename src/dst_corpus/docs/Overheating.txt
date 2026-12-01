@@ -1,0 +1,118 @@
+Overheating (Don't Starve Together)
+
+Harp Statue | This article is incomplete because it lacks info specific to DST, as well as Hamlet additions. . Please help to improve the article , or discuss the issue with the community on the talk page according to the talk page etiquette or on our Discord.
+
+Overheating is a game mechanic introduced in the Reign of Giants DLC, as well as appearing in the Shipwrecked and Hamlet DLCs, as well as Don't Starve Together . It functions as the counterpart to Freezing . Overheating happens during Summer or Dry Season . Overheating can also occur while the player is standing close to a sufficient heat source for a long period of time. When the player begins to take in too much heat (at 65° C), the edge of the screen will begin to turn orange and become a hazy ring while a warning sound plays. At 70° C an orange haze will appear around the player's screen, and a sizzling sound will play. The character will make an exclamation to warn of the high temperature (eg. "Hot as heck!") and the screen will gain a reddish ring within the orange haze. The player will then begin to take damage. The only way to stop this is by cooling off, such as being near a sufficiently cold source.
+
+## Survival
+
+Overheating can be overcome in two ways: by reducing the player's temperature, and by preventing player's temperature from rising rapidly. Surviving Summer or Dry Season will depend on a combination of these.
+
+### Cooling Down
+
+There are several ways to cool oneself down:
+
+- An Endothermic Fire , Endothermic Fire Pit or Polar Light is a stationary light source that works like a fire , but they cool the player instead.
+- A Chilled Amulet , Ice Cube , or Fashion Melon will lower temperature when worn. Note that these have different cooling values. The Ice Cube and Fashion Melon will also cause Wetness while worn, so caution is advised especially as WX-78 .
+- Using a Luxury Fan or Lucky Fan Don't Starve Together will lower the player's temperature instantly. The Luxury Fan has 15 uses while the Lucky Fan has 3 uses. However, when used, they put out fires, so the player should be wary around light sources.
+- Equipping the Whirly Fan Don't Starve Together will also lower the player's temperature, but only while the player is running.
+- Eating one of the following foods temporarily cools the player towards a temperature 40° lower than world temperature, usually at 1°C per second in warm conditions, or up to 5°C per second while overheating. The effect only applies while body temperature is above 12°. Duration depends on the food. Stale or spoiled food still cools if it has not fully become Spoiled Food. Watermelon Watermelon : 5 seconds Fruit Medley Fruit Medley : 5 seconds Ice Ice : 7.5 seconds Melonsicle Melonsicle : 10 seconds Ceviche Ceviche Shipwrecked Don't Starve Together : 10 seconds Banana Pop Banana Pop Shipwrecked Don't Starve Together : 10 seconds Jelly-O Pop Jelly-O Pop Shipwrecked : 10 seconds Neon Quattro Neon Quattro Shipwrecked Tropical Bouillabaisse Tropical Bouillabaisse Shipwrecked Iced Tea Iced Tea Hamlet Ice Cream Ice Cream : 15 seconds Frozen Banana Daiquiri Frozen Banana Daiquiri Don't Starve Together : 15 seconds Heavenly Eggnog Heavenly Eggnog Don't Starve Together : 15 seconds Corny Slush Corny Slush Don't Starve Together : 15 seconds Succulent Tea Succulent Tea Don't Starve Together : 2 minutes Asparagazpacho Asparagazpacho Don't Starve Together : 5 minutes
+- Wetness will decrease gained temperature up to 30°C at the cost of Sanity and negative effects on items.
+- The player can sleep during the day in a Siesta Lean-to to cool down and skip to dusk, thus preventing further overheating.
+- A Thermal Stone can be brought near an Endothermic Fire or Endothermic Fire Pit to cool it or placed in a stationary Ice Box or a mobile Snow Chester to freeze it. It will cool the player down as long as it's in stage 1 or stage 2.
+- The cheapest way to cool down is to run around a Tree holding a Whirly Fan .
+
+Cool Source: Endothermic Fire Endothermic Fire Pit; Temperature: -10° / -20° / -30° / -40°; Duration: variable (affected by Rain )
+Cool Source: Moon Caller's Staff Polar Light Don't Starve Together; Temperature: -100°; Duration: 2 days; Note: +25 Sanity /minute
+Cool Source: Thermal Stone (stage 1); Temperature: -10°; Duration: 8 uses Don't Starve Together; Note: when Thermal Stone is 30° lower than environment
+Cool Source: Thermal Stone (stage 2); Temperature: 10°; Duration: 8 uses Don't Starve Together; Note: when Thermal Stone is 10° lower than environment
+Cool Source: Chilled Amulet; Temperature: -20°; Duration: 6 minutes; Note: +2 Sanity /minute
+Cool Source: Ice Cube; Temperature: 40°; Duration: 8 days; Note: -10% speed, increase 1 Wetness /second (up to 50).
+Cool Source: Fashion Melon; Temperature: 55°; Duration: 3 days; Note: -2 Sanity /minute, increase 0.5 Wetness /second (up to 33).
+Cool Source: Whirly Fan Don't Starve Together; Temperature: 55°; Duration: 90 seconds; Note: only works while the player is running
+Cool Source: Ice Bream Don't Starve Together; Temperature: -5°; Duration: 1 day (spoil); Note: works both on the ground and in the inventory.
+Cool Source: Luxury Fan; Temperature: -50° per use (down to 2.5°); Duration: 15 uses; Note: put out fires
+Cool Source: Lucky Fan Don't Starve Together; Temperature: -50° per use (down to 2.5°); Duration: 3 uses; Note: spawn tornado
+
+### Delaying Overheating
+
+There are several ways to delay overheating (look further below to Game Mechanics for a list):
+
+- Retreating to the Caves will slow down the rate at which heat is gained (240 Insulation).
+- Dusk and Night will slow down the rate at which heat is gained (60/120 Insulation respectively).
+- One can stay under a Tree to delay overheating. Near the beginning and end of Summer, this will be enough to prevent overheating damage. However, during the middle of Summer, Trees alone won't provide enough protection to prevent overheating. In the Shipwrecked DLC, there is no risk in doing so in Dry Season, as the temperature is not as severe compared to Summer. In the Hamlet DLC, the effect of being indoor is the same as that of staying under a tree.
+- In Don't Starve Together , being under the canopy of Great Tree Trunk and Above-Average Tree Trunk will prevent overheating.
+- Wearing gear with high Overheating resistance, such as Eyebrella .
+
+## Game Mechanics
+
+Overheating mechanics are based on the temperature implementations in the game. A player character has a body temperature , which ranges from -20° to 90° . Any time body temperature rises above 70° , the character will take 1.25 damage per second.
+
+### Rate of Temperature Change
+
+Ambient temperature is a key factor influencing a character's body temperature. Body temperature will attempt to match the ambient temperature at one of two rates: the ambient delta which is determined by all heat and cold sources, or the insulated rate which depends on insulation values of clothing worn by the character. The rate is in degrees per second, and the game will choose whichever value is larger.
+
+#### Ambient Delta
+
+The ambient delta is a rate that takes into account the total effect of all heat sources affecting the player, including the weather, campfires and Thermal Stones. It is also a function of the player's current temperature.
+
+The rate determined by the ambient delta is given by:
+
+where the warming cap is a value equal to 1 or 5, and the net temperature effect (net_temp_eff) is the effect of a heat/cold source on the player's body temperature. The ambient delta is either the warming cap or the sum of the net temperature effects (whichever value is smaller).
+
+The warming cap is the maximum rate of temperature increase, and depends on the player's body temperature. The rate will be +5° per second while the player's body temperature is below the freezing point of 0° , and +1° per second once the player's body temperature is warmer than the freezing point.
+
+The net temperature effect of a heat/cold source depends on the difference between the heat source temperature (values listed in the Heat Sources table below) and the player's body temperature:
+
+The following items, when equipped, provide varying levels of resistance to overheating. Some of these items, like the Eyebrella or Floral Shirt, can prevent overheating for the entire day on their own, if the player is fully cooled each night.
+
+#### Insulated Rate
+
+When the ambient delta is smaller than the insulated rate, the player's body temperature will increase by:
+
+Item: Wes Don't Starve Together; Insulation: -30; Slot: Character
+Item: Woodie Don't Starve Together; Insulation: -45; Slot: Character
+Item: Willow Don't Starve Together; Insulation: 30; Slot: Character
+Item: Blooming Wormwood Don't Starve Together; Insulation: 60 (180 Shade Plant ); Slot: Character
+Item: Werebeaver Weremoose Weregoose Woodie's Wereforms; Insulation: Immune (240 Don't Starve Together ); Slot: Character
+Item: Wilba Hamlet; Insulation: Immune; Slot: Character
+Item: Beard Magnificent Beard (affected by length, Wilson only); Insulation: 0 / -15 / -45 / -135; Slot: Face
+Item: Beard Silky Smooth Beard (affected by length, Webber only); Insulation: 0 / -11.25 / -33.75 / -67.5; Slot: Face
+Item: Gardeneer Hat Don't Starve Together; Insulation: 60; Slot: Head
+Item: Premier Gardeneer Hat Don't Starve Together; Insulation: 60; Slot: Head
+Item: Straw Hat; Insulation: 60; Slot: Head
+Item: Whirly Fan Don't Starve Together; Insulation: 60; Slot: Hand
+Item: Blue Funcap Don't Starve Together; Insulation: 60; Slot: Head
+Item: Green Funcap Don't Starve Together; Insulation: 60; Slot: Head
+Item: Red Funcap Don't Starve Together; Insulation: 60; Slot: Head
+Item: Lunar Funcap Don't Starve Together; Insulation: 60; Slot: Head
+Item: Pinetree Pioneer Hat Don't Starve Together; Insulation: 60 (120 Pioneer's Panache ); Slot: Head
+Item: Fashion Melon; Insulation: 120; Slot: Head
+Item: Pretty Parasol; Insulation: 120; Slot: Hand
+Item: Summer Frest; Insulation: 120; Slot: Chest
+
+Item: Umbrella; Insulation: 120; Slot: Hand
+Item: Tropical Parasol Shipwrecked; Insulation: 120; Slot: Hand
+Item: Desert Goggles Don't Starve Together; Insulation: 120; Slot: Head
+Item: Chirpy Scarf Don't Starve Together; Insulation: 120; Slot: Chest
+Item: Eyebrella; Insulation: 240; Slot: Head
+Item: Floral Shirt; Insulation: 240; Slot: Chest
+Item: Ice Cube; Insulation: 240; Slot: Head
+Item: Dumbrella Shipwrecked; Insulation: 240; Slot: Head
+Item: Chirpy Cloak Don't Starve Together; Insulation: 240; Slot: Chest
+Item: Chirpy Capelet Don't Starve Together; Insulation: 240; Slot: Chest
+Item: Umbralla Don't Starve Together; Insulation: 240; Slot: Chest
+
+Note: For the purpose of calculating a Thermal Stone 's own temperature gain, a fixed insulation of 120 is used. This value is not added to the player's total insulation, nor does the player's insulation affect the Thermal Stone in any way. A Thermal Stone warms at the same rate on the ground as it does in the inventory.
+
+In the Hamlet DLC / Don't Starve Together , the canopy in Deep Rainforest and Gas Rainforest biomes / Waterlogged biome will provide shelter, granting 180 overheating insulation.
+
+## Don't Starve Together
+
+In Don't Starve Together , insulation mechanics differ from Don't Starve and its DLCs, affecting how Overheating and Freezing works.
+
+From mid-Autumn to early Spring, the game prioritizes Winter insulation values and ignores Summer insulation values. This means that wearing an item meant to overcome Overheating (such as an Eyebrella) will have no effect on the player's temperature, while an item meant to overcome Freezing (such as a Beefalo Hat) will keep the player's temperature from lowering as intended.
+
+Meanwhile, from mid-Spring to early Autumn, the game prioritizes Summer insulation values and ignores Winter insulation values. This means that wearing an item meant to overcome Overheating (such as an Eyebrella) will keep the player's temperature from raising as intended, while an item meant to overcome Freezing (such as a Beefalo Hat) will have no effect on the player's temperature.
+
+Willow will take damage from overheating at half the rate (0.625 health per second).

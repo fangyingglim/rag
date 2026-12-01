@@ -1,0 +1,126 @@
+Wigfrid (Don't Starve Together)
+
+Wigfrid
+Status: Health: 200; Hunger: 120; Sanity: 120
+Damage Modifier: 1.25× (caused) and 0.75× (taken)
+Special Item(s): Battle Helm Battle Spear Weaponized Warble Heartrending Ballad Clear Minded Cadenza Bel Canto of Courage Fireproof Falsetto Rude Interlude Startling Soliloquy
+Starting Item(s): Battle Helm Battle Spear Meat ×4
+Favorite Food: Turkey Dinner
+Code: "wathgrithr"
+
+## Perks
+
+Wigfrid starts the game with the Battle Spear and Battle Helm, two craftable items that are exclusive to her. The Helm protects for 80% of incoming damage and has nearly double the durability of a Football Helmet , while the Battle Spear deals 42.5 damage and has 200 uses. Both these items prove incredibly useful in the early days of the game, due to their cheap cost and high stats.
+
+Wigfrid does 25% more damage (melee and ranged combat). She also has 25% Damage Reduction , which acts on physical damage, environmental damage like freezing, burning or overheating, and Planar damage.
+
+Wigfrid is able to eat food items classified as "goodies", such as Taffy , Jellybeans , and Volt Goat Chaud-Froid , not counting special event food.
+
+She gains Health and Sanity from attacking mobs based on the damage before the 25% bonus (instead of killing).
+
+Health & sanity gain = Mob's damage × 0.25 × (Weapon damage ÷ Mob's Health) .
+
+For example, if she attacks a Spider with the Battle Spear, she gains 2.125 Health and Sanity per hit (20 × 0.25 × (42.5 ÷ 100) = 2.125).
+
+## Inspiration
+
+Wigfrid has a unique Inspiration meter, which allows her to perform her Battle Songs . Wigfrid's Inspiration level rises when fighting foes, giving up to 2.4 Inspiration points for every 100 damage inflicted. Fighting bosses grants triple that amount, up to 7.2 Inspiration for every 100 points of damage. The amount of gained Inspiration lowers depending on the current amount of Inspiration, scaling down the higher the current Inspiration percentage is.
+
+Inspiration gain = damage × 0.024 × (1 - current percentage of inspiration) (×3 if Boss)
+
+It is important to note that the damage variable in the above equation is the actual damage inflicted. This means that all damage modifiers such as her own 25% damage bonus, Volt Goat Chaud-Froid, spicy foods or even damage reduction from enemies will affect the amount of inspiration she gains.
+
+Wigfrid also gains Inspiration when receiving damage from mobs
+
+Inspiration gain = health loss × 0.024 × (1 - percentage of inspiration)
+
+After 7.5 seconds without gaining Inspiration, Wigfrid loses 2 Inspiration every second.
+
+## Battle Calls
+
+Wigfrid can craft Battle Calls and sing up to 3 Battle Calls at a time (unlocked at 16.6, 50 and 83.3 Inspiration respectively) to apply various buffs to her and all surrounding players. Each Battle Call remains active until the Inspiration falls below the corresponding unlock threshold.
+
+There are five Battle Calls:
+
+- The Weaponized Warble makes weapons drain durability 25% slower (0.75× the normal rate).
+- The Heartrending Ballad provides +1 Health per hit for all other players nearby, while Wigfrid players gain additional +0.5 Health per hit.
+- The Clear Minded Cadenza provides +1 Sanity for nearby players for each hit they land on enemies.
+- The Bel Canto of Courage reduces sanity drain by half for nearby players.
+- The Fireproof Falsetto provides immunity against fire damage.
+
+There are also two instant Battle Calls (Battle Stingers) that apply a one-time effect at the cost of 16.6 Inspiration:
+
+- The Rude Interlude focuses nearby enemies' attention on Wigfrid.
+- The Startling Soliloquy startles nearby enemies, sending them into a state of panic for 4 seconds.
+
+Neither of these effects impact bosses .
+
+Wigfrid's favorite food is Turkey Dinner , meaning she gains 15 bonus Hunger when eating it.
+
+## Disadvantages
+
+- Wigfrid can only eat Meat and Goodies foods, which severely limits her from eating easily found food.
+- Her low hunger stat means she needs to hunt and carry more food.
+
+## Skill Tree
+
+### Headliner
+
+Skill: Fighting Words; Prerequisites: Perform Battle Stingers 10 times to unlock.; Description: Battle Stingers will no longer consume Inspiration, and instead have a cooldown.; Notes: While inspiration is not consumed, it is still required to be able to use the song. The cooldown is 10 seconds, or 360 seconds depending on the song.
+Skill: Battle Call Canister (Skill) Battle Call Canister; Prerequisites: Have 6 different Battle Calls in your inventory to unlock.; Description: Learn to craft the Battle Call Canister, a storage solution for Battle Songs and Battle Stingers.; Notes: Boards x 2 Gold Nugget x 3 Azure Feather x 2 Beeswax x 2 Interface arrow right Battle Call Canister
+Boards | x 2 | Gold Nugget | x 3 | Azure Feather | x 2 | Beeswax | x 2 | Interface arrow right | Battle Call Canister
+Skill: Encore; Prerequisites: Play a Beefalo Horn to unlock.; Description: Learn to craft the Warrior's Reprise: Bring your allies back to life for an encore performance.; Notes: Papyrus × 1 Feather Pencil × 1 Down Feather × 3 Interface arrow right Warrior's Reprise
+Papyrus | × 1 | Feather Pencil | × 1 | Down Feather | × 3 | Interface arrow right | Warrior's Reprise
+
+### Mystic Resilience
+
+Skill: Mystic Resilience; Prerequisites: Available from start; Description: Receive a divine blessing that will provide you with +5 Planar Defense.; Notes: Provide Wigfrid with +5 Planar Defense .
+
+### Arsenal
+
+Skill: Bragi's Blessing I; Prerequisites: Available from start; Description: Inspiration gain rate will increase a little when attacking using Battle Spears.; Notes: Grants a 25-50% increase in Inspiration gained when using Battle Spear.
+Skill: Bragi's Blessing II; Prerequisites: Unlock "Bragi's Blessing I"; Description: Inspiration gain rate will increase a fair amount when attacking using Battle Spears.; Notes: Grants a 25-50% increase in Inspiration gained when using Battle Spear.
+Skill: Elding Spear (Skill) Elding Spear; Prerequisites: Unlock "Bragi's Blessing II"; Description: Learn to craft the Elding Spear: an electric weapon that does more damage to wet targets.; Notes: Twigs × 2 Volt Goat Horn × 2 Beefalo Wool × 1 Interface arrow right Elding Spear
+Twigs | × 2 | Volt Goat Horn | × 2 | Beefalo Wool | × 1 | Interface arrow right | Elding Spear
+Skill: Elding Spear Enhancement I; Prerequisites: Unlock "Elding Spear Skill"; Description: The Elding Spear can now perform a special attack. This attack repairs Charged Elding Spears if it hits a target.; Notes: Right-click on the Elding Spear to perform a special dash attack.
+Skill: Elding Spear Enhancement II; Prerequisites: Unlock "Elding Spear Skill"; Description: Upgrade the Elding Spear using Restrained Static to deal +20 Planar Damage .; Notes: Makes an existing Elding Spear into a Charged Elding Spear. The Restrained Static is used like socketing a gem into a Moonlens rather than being used in crafting, therefore the Spear remains at the same durability as it was before being upgraded. *With the Elding Spear Enhancement I, the Charged Elding Spear can now be repairable by using the charge attack on enemies. Elding Spear Restrained Static Hand Charged Elding Spear
+Skill: Elding Spear; Prerequisites: Restrained Static; Description: Hand; Notes: Charged Elding Spear
+Skill: Hard Helm I; Prerequisites: Available from start; Description: Battle Helms will be a little more durable when worn by Wigfrid.; Notes: Increase Battle Helms durability by 10-20%.
+Skill: Hard Helm II; Prerequisites: Unlock "Hard Helm I"; Description: Battle Helms will be a fair amount more durable when worn by Wigfrid.; Notes: Increase Battle Helms durability by 10-20%.
+Skill: Commander's Helm (Skill) Commander's Helm; Prerequisites: Unlock "Hard Helm II"; Description: Learn to craft the Commander's Helm: a helm that protects against knockback attacks.; Notes: Gold Nugget × 2 Beefalo Wool × 2 Marble × 1 Interface arrow right Commander's Helm
+Gold Nugget | × 2 | Beefalo Wool | × 2 | Marble | × 1 | Interface arrow right | Commander's Helm
+Skill: Commander's Helm Enhancement I; Prerequisites: Unlock "Commander's Helm Skill"; Description: The Commander's Helm now has protection against planar damage.; Notes: The Commander's Helm gains 8 Planar Defense .
+
+Skill: Commander's Helm Enhancement II; Prerequisites: Unlock "Commander's Helm Skill"; Description: Wigfrid's natural healing ability will repair her Commander's Helm when she continues to fight at maximum health.; Notes: When Wigfrid is at her maximum health, her life-steal ability will begin to repair the Commander's Helm.
+Skill: Battle Rönd (Skill) Battle Rönd; Prerequisites: Unlock "Elding Spear Skill" or "Commander's Helm Skill"; Description: Learn to craft the Battle Rönd. This shield can be used to attack, block attacks, and provide extra protection while equipped.; Notes: Gold Nugget × 4 Beefalo Wool × 3 Interface arrow right Battle Rönd
+Gold Nugget | × 4 | Beefalo Wool | × 3 | Interface arrow right | Battle Rönd
+Skill: Battle Rönd Enhancement I; Prerequisites: Unlock "Battle Rönd Skill"; Description: The duration of the Battle Rönd's ability to block attacks will be increased.; Notes: The duration is increased from 1 second to 2.5 seconds.
+Skill: Battle Rönd Enhancement II; Prerequisites: Unlock "Battle Rönd Skill"; Description: After blocking an attack with the Battle Rönd, your next attack within 5 seconds will deal +15-30 damage based on the damage blocked.; Notes: After blocking an attack, the extra damage will be calculated based on how much the source damage blocked / 2 (the clamp bonus damage is between 15 and 30)
+
+### Rider
+
+Skill: Noble Mount I; Prerequisites: Available from start; Description: Beefalos will be domesticated 15% faster.
+Skill: Noble Mount II; Prerequisites: Unlock "Noble Mount I"; Description: Beefalos will allow you to ride them for 30% longer.
+Skill: Noble Mount III; Prerequisites: Unlock "Noble Mount II"; Description: Riding a beefalo will make your inspiration slowly rise until it reaches the halfway mark.
+Skill: Battle Saddle (Skill) Battle Saddle; Prerequisites: Unlock "Noble Mount III"; Description: Learn to craft a new Beefalo Saddle that protects your Beefalo.; Notes: Gold Nugget × 5 Rocks × 5 Azure Feather × 6 Interface arrow right Battle Saddle
+Gold Nugget | × 5 | Rocks | × 5 | Azure Feather | × 6 | Interface arrow right | Battle Saddle
+
+### Affinity
+
+Skill: Shadow Chanteuse; Prerequisites: Learn 12 Skills Defeat Ancient Fuelweaver Have no Lunar Affinity; Description: The Queen will reward your loyalty with the ability to craft the Dark Lament. Allies take less damage from Shadow Aligned enemies and deal bonus damage to Lunar Aligned enemies.; Notes: Wigfrid gains an innate +10% damage resistance to Shadow Aligned creatures and +10% damage bonus against Lunar Aligned creatures. The song causes Wigfrid and her allies to take -10% less damage from Shadow Aligned creatures and deal +5% more damage to Lunar Aligned creatures. Papyrus × 1 Feather Pencil × 1 Pure Horror × 3 Interface arrow right Dark Lament
+Papyrus | × 1 | Feather Pencil | × 1 | Pure Horror | × 3 | Interface arrow right | Dark Lament
+Skill: Lunar Melodist; Prerequisites: Learn 12 Skills Defeat Celestial Champion Have no Shadow Affinity; Description: The Cryptic Founder will reward your curiosity with the ability to craft the Enlightened Lullaby. Allies take less damage from Lunar Aligned enemies and deal bonus damage to Shadow Aligned enemies.; Notes: Wigfrid gains an innate +10% damage resistance to Lunar Aligned creatures and +10% damage bonus against Shadow Aligned creatures. The song causes Wigfrid and her allies to take -10% less damage from Lunar Aligned creatures and deal +5% more damage to Shadow Aligned creatures. Papyrus × 1 Feather Pencil × 1 Pure Brilliance × 3 Interface arrow right Enlightened Lullaby
+Papyrus | × 1 | Feather Pencil | × 1 | Pure Brilliance | × 3 | Interface arrow right | Enlightened Lullaby
+
+## Tips
+
+- Carrying Meat while exploring Caves can be dangerous because it will automatically trigger Bunnymen to attack, though this can be avoided by storing Meat items in Hutch.
+- As a temporary measure, eating Cooked Monster Meat can be used as a means of survival, especially since she can regain lost Health and Sanity from killing mobs.
+- Farms and some other structures can still be beneficial to Wigfrid. Crops from Farms can make good filler and are sometimes essential in some Meat-based recipes. Carrots can be used to befriend Bunnymen . Berry Bushes can be used to hunt Gobblers . Berries can be used as filler or turned into Manure / Rot for easy fire fuel. A Bird Cage can be used to turn rotting meats into Eggs . Honey from Bee Boxes can be used to make Honey Ham and Honey Nuggets or Honey Poultice . Seeds can be used to bait Bird Traps.
+- A base/camp near a Sinkhole allows Wigfrid to kill the Batilisks that spawn at Dusk for some easy Health and Sanity. A base/camp near Spider Dens can be used in a similar way. This will also provide a lot of monster meat, which can be cooked and fed to an imprisoned bird in a Bird Cage to obtain eggs.
+- Wigfrid can attack Slurtles while they are in their shells using a Hambat or Walking Cane to safely regenerate her health and sanity.
+- Wigfrid's Battle Helm and Battle Spear are stronger (and cheaper to make) than the Spear and Football Helmet , but her items will be outclassed by Ham Bats , Shelmets , and anything better.
+- Pigs can be a good resource for Meats early in the game, and it's possible to kill the Pigs with little to no trouble. This can be further improved by feeding the Pigs four Monster Meats, which will transform them into Werepigs (resulting in more Meat and Pig Skin ).
+- The Pig Villages , Spider Dens and Ponds are some of the best food sources for Wigfrid.
+- Players should try to find the Pig King to trade for huge amounts of Gold Nuggets for Wigfrid’s gear.
+- The Enlightened Crown synergizes really well with Wigfrid in combat because of her sanity-steal and Clear Minded Cadenza song effect, which can both quickly restore her sanity enough to surpass its cost of one Sanity per hit, resulting in a damage boost per Minor Gestalts hit.

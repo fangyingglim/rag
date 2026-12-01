@@ -1,0 +1,58 @@
+Birchnut (Don't Starve Together)
+
+Exclusive to: Reign of Giants Hamlet Don't Starve Together Don't Starve Reign of Giants, Hamlet and Together.
+
+Birchnut
+Hunger: 9.375; Health: 1; Sanity Restored: 0
+Food type: Raw Raw
+Food value: Seed Birchnuts
+Perk: Can be planted.
+Place: Birchnut Tree on Turf that can be planted.
+Spoil: 20 days
+Can be burned: Can be Burned
+Stack: 40
+Dropped by: Birchnut Tree , Winter's Feast Tree ( Axe ), Poison Birchnut Tree , Birchnutter (40%)
+Spawn code: "acorn"
+
+Birchnuts are Food items dropped from Birchnut Trees or Birchnutters . Like Pine Cones , Birchnuts can be planted to create a new Birchnut Tree. It takes from 2.5 to 5 minutes for them to grow from saplings into small trees. Birchnuts can alternatively be used as a food item by being cooked on a campfire and turned into a roasted Birchnut.
+
+Birchnuts can't be planted on Checkerboard Floorings , Wooden Floorings , Cobblestones , Carpeted Floorings , Rocky Turfs , Sandy Turfs , and Cave Rock Turfs , unless it has been planted before these Turfs were placed.
+
+Chopping down anything but a Large Birchnut Tree will not provide any Birchnuts. Chopping a Large Birchnut Tree during Autumn will provide an additional Birchnut, but chopping one during Winter will give none at all.
+
+Planting Birchnuts can calm and put to sleep nearby aggressive Poison Birchnut Trees , in the same way planting Pine Cones can calm Treeguards . The chance of this happening is a maximum of 33% when planted near the tree, with a lower chance when planted further away.
+
+Raw Birchnuts can be eaten by Pigs , Bunnyman and Gobblers . They can also be used in the Crock Pot as filler, and are a key ingredient in Trail Mix .
+
+During the Winter's Feast event, Birchnuts can be planted in the Festive Tree Planter to create a Winter's Feast Tree . Like regular Birchnut Trees , they take four stages to grow, however, once they are fully grown, they will stop their life cycle.
+
+The player cannot eat raw Birchnuts; they are considered non-food, but can still be eaten by Pigs, Bunnymen, and Gobblers.
+
+## Roasted Birchnut
+
+Roasted Birchnut
+Hunger: 9.375; Health: 1; Sanity Restored: 0
+Food type: Seeds Plant Seeds Roughage Roughage
+Food value: Seed Birchnuts
+Spoil: 6 days
+Can be burned: Can be Burned
+Stack: 40
+Spawn code: "acorn_cooked"
+
+Instead of being used as fuel like Pine Cones , when put in a fire, Birchnuts will become edible Roasted Birchnuts . Roasted Birchnuts serve all the same purposes as Birchnuts in a Crock Pot. It is recommended that Birchnuts are kept raw and only cooked when ready to eat, as they will spoil much faster once cooked. Unlike other Foods , Roasted Birchnuts can't be given to Pigs .
+
+## Usage
+
+Birchnut | Interface arrow right | Roasted Birchnut
+
+Birchnut | Twigs | Terra Firma Tamper | Deciduous Turf | × 4
+
+Birchnuts | Berry | Fruit | Filler | Crock Pot | Trail Mix | Filler cannot be Meats , Eggs , Vegetables and Dairy .
+
+Birchnuts | Forget-Me-Lots All | Inedible | Filler | Crock Pot | Beefalo Treats | Filler cannot be Meats , Fishes , Monster Food , Eggs , Dairy , and Magic Value .
+
+## Tips
+
+- Birchnuts can be used in Crock Pot Dishes as fillers, due to no meals outright excluding seeds. This is only suggested in Autumn, as in any other season Birchnut trees yield 1 Birchnut at maximum, making it difficult to keep a steady supply of Birchnuts.
+
+## Reference

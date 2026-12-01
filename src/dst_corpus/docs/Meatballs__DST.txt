@@ -1,0 +1,36 @@
+Meatballs (Don't Starve Together)
+
+Meatballs
+Hunger: 62.5; Health: 3; Sanity Restored: 5
+Food type: Meat Food Type
+Spoil: 10 Days
+Can be burned: Can be Burned
+Stack: 40
+Food recipe: Meats x0.25 Filler x3
+Cooktime: 15 sec
+Priority: -1
+Spawn code: "meatballs"
+
+Meatballs is a Meat Food item cooked in the Crock Pot by combining any Meats and fillers excluding Inedibles . However, adding 3.0 units of Meats will result in Meaty Stew instead. It takes 15 seconds to cook.
+
+Adding 2 or more Monster Foods will result in Monster Lasagna , unless Twigs are also added, which will then result in Wet Goop . Adding Honey will result in Honey Nuggets or Honey Ham . Adding a Mandrake will result in Mandrake Soup . Adding Eggplant and another Vegetable will result in Stuffed Eggplant . Using less than 1.0 units of Meats and using at least two Ice as fillers will result in Bunny Stew . Using Frog Legs as the main ingredient with vegetables as filler will result in Froggle Bunwich .
+
+Meatballs are a decent starter recipe for Hunger , especially when only working with monster meat. There are better alternatives, such as Meaty Stew , Honey Ham , Bacon and Eggs , that provide more Health and Hunger gain, or longer spoilage time. Attention should be paid to the ingredients used as depending on the recipe, meatballs may provide little to no hunger over their components (e.g. 1 Meat and 3 Carrots will provide no additional hunger).
+
+## Recipe
+
+Meats | × 0.25 | Filler | × 3 | Crock Pot | Meatballs | Filler cannot be Inedibles .
+
+## Examples
+
+Monster Meats | Red Cap | × 3 | Crock Pot | Meatballs | Prototype A recipe for Meatballs that extracts a lot of useful hunger value out of harmful ingredients
+
+Morsels | Berry | × 3 | Crock Pot | Meatballs
+
+Morsels | Morsels | Morsels | Morsels | Crock Pot | Meatballs
+
+Meats | Kelp Fronds | × 3 | Crock Pot | Meatballs
+
+Leafy Meats | Berry | Carrots | Ice | Crock Pot | Meatballs
+
+Meats | Ice | Ice | Ice | Crock Pot | Meatballs | Creates Bunny Stew if Meats value is less than 1.0

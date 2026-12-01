@@ -1,0 +1,10 @@
+anthropic
+voyageai
+numpy
+python-dotenv
+pgvector
+psycopg[binary]
+tabulate
+beautifulsoup4
+streamlit
+pandas

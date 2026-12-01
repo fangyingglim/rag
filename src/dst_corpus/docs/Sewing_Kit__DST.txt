@@ -1,0 +1,56 @@
+Sewing Kit (Don't Starve Together)
+
+Sewing Kit
+Description: "Fix up degraded clothing items."
+Perk: Repairs degraded clothing
+Durability: 5 uses
+Stack: Does not stack
+Ingredient1: Log ×1 Silk ×8 Hound's Tooth ×2
+Filters: 
+Tier: Alchemy Engine
+Spawn code: "sewing_kit"
+
+The Sewing Kit is an Item that allows the player to restore 5 Days of Durability per use on certain items, up to their maximum, lengthening the duration that they can be used. It requires an Alchemy Engine to prototype, and costs 8 Silk , 2 Hound's Tooth , and 1 Log to craft. The Sewing Kit has 5 uses.
+
+The Sewing Kit is used by selecting it in the inventory, then right-clicking on the item to be repaired. Items can be repaired while they are equipped, in the inventory, resting on the ground, or in a container. It should be noted that items do not lose durability while they are in an inventory or container, only when equipped.
+
+## Eligible Items
+
+The Sewing Kit may be used to repair the following items:
+
+Rabbit Earmuffs; Name: Rabbit Earmuffs; Durability Restored: 100%
+Beefalo Hat; Name: Beefalo Hat; Durability Restored: 50%
+Feather Hat; Name: Feather Hat; Durability Restored: 62.5%
+Fashion Goggles; Name: Fashion Goggles; Durability Restored: 50%
+Desert Goggles; Name: Desert Goggles; Durability Restored: 50%
+Winter Hat; Name: Winter Hat; Durability Restored: 50%
+Tam o' Shanter; Name: Tam o' Shanter; Durability Restored: 20%
+Top Hat; Name: Top Hat; Durability Restored: 62.5%
+Dapper Vest; Name: Dapper Vest; Durability Restored: 50%
+Breezy Vest; Name: Breezy Vest; Durability Restored: 33.3%
+Puffy Vest; Name: Puffy Vest; Durability Restored: 33.3%
+Belt of Hunger; Name: Belt of Hunger; Durability Restored: 63%
+Hibearnation Vest; Name: Hibearnation Vest; Durability Restored: 71%
+Umbrella; Name: Umbrella; Durability Restored: 83%
+Eyebrella; Name: Eyebrella; Durability Restored: 55.5%
+Rain Hat; Name: Rain Hat; Durability Restored: 50%
+Rain Coat; Name: Rain Coat; Durability Restored: 50%
+Cat Cap; Name: Cat Cap; Durability Restored: 50%
+Summer Frest; Name: Summer Frest; Durability Restored: 62.5%
+Straw Hat; Name: Straw Hat; Durability Restored: 100%
+
+Thermal Stone; Name: Thermal Stone; Durability Restored: 100%
+Bernie; Name: Bernie Willow; Durability Restored: 100%
+Pinetree Pioneer Hat; Name: Pinetree Pioneer Hat Walter; Durability Restored: 50%
+Astroggles; Name: Astroggles; Durability Restored: 100%
+Chirpy Scarf; Name: Chirpy Scarf; Durability Restored: 100%
+Chirpy Cloak; Name: Chirpy Cloak; Durability Restored: 100%
+Chirpy Capelet; Name: Chirpy Capelet; Durability Restored: 100%
+Pirate's Bandana; Name: Pirate's Bandana; Durability Restored: 83%
+Captain's Tricorn; Name: Captain's Tricorn; Durability Restored: 83%
+Polly Roger's Hat; Name: Polly Roger's Hat; Durability Restored: 83%
+Salty Dog's Hat; Name: Salty Dog's Hat; Durability Restored: 83%
+
+## Usage
+
+Sewing Kit | Papyrus | Feather Pencil | Interface arrow right | Weaponized Warble | Wigfrid

@@ -1,0 +1,33 @@
+Ice Box (Don't Starve Together)
+
+Ice Box
+Description: "Slows food spoilage."
+Perk: Perishables will only receive 50% of spoilage rate.
+Tool: Can be Hammered Hammer
+Ingredient1: Cut Stone ×1 Gears ×1 Gold Nugget ×2
+Filters: 
+Tier: Alchemy Engine
+Spawn code: "icebox"
+
+The Ice Box is a craftable Structure used to store and preserve Food . Items inside will spoil two times slower. It requires 2 Gold Nuggets , a Gear , and a Cut Stone to craft and an Alchemy Engine to prototype.
+
+Like a Chest , the Ice Box can hold up to 9 items or stacks of food type items. It cannot, however, contain the never spoiling types of food such as Mandrakes or Tallbird Eggs .
+
+When demolished by a Hammer or other means, it returns one Gear, Gold Nugget, and Cut Stone, along with any items stored in it.
+
+## Usage
+
+The following items can be placed in an Ice Box:
+
+- Most Food items
+- Ham Bat
+- Thermal Stone
+- Ice Cube
+- Fashion Melon
+
+As food spoils faster in Summer, it is recommended to keep food inside Ice Boxes during that time.
+
+## Tips
+
+- If playing as Warly , crafting Chef Pouches can reduce or eliminate the need for an Ice Box. This is particularly useful when engaging in nomadic play styles, as not all gold is returned when hammering an Ice Box. However, Chef Pouches do not prevent Ice and Hail from melting, unlike Ice Boxes. Additionally, the Chef Pouch only slows the decay of food to 75% of its base duration, instead of 50%.
+- With access to Bundling Wrap , food can be safely stored inside of Chests to save Ice Box room.

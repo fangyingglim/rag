@@ -1,0 +1,150 @@
+Sanity (Don't Starve Together)
+
+Harp Statue | This article is incomplete because it needs Return of Them info . Please help to improve the article , or discuss the issue with the community on the talk page according to the talk page etiquette or on our Discord.
+
+Sanity is the Character 's "mental health" in Don't Starve . The Sanity Sanity icon, represented as a picture of a brain, is located near the character's Health Health and Hunger Hunger. Characters can gain and lose sanity in various ways. A small animated arrow appears over the Sanity icon, indicating an increase or decrease in Sanity. The size of the arrow signifies the rate of gain or loss.
+
+As sanity decreases, the player's vision becomes shaky, over-saturated, and bright, whispers are heard, and Shadow Creatures start to appear. These creatures become "physical" and aggressive and will attack the player when their sanity is below 15%. When sanity is low, the player's character covers their ears and closes their eyes while rocking back and forth, as if experiencing a bad headache.
+
+Being alone in the wilderness will take its toll. Generally speaking, being in close proximity to Monsters , Darkness , Rain , eating bad or raw Food , or using various magic items decreases sanity; while wearing certain clothing , eating Jerky and Crock Pot food, being near friendly Pigs , and sleeping increases sanity. See the Sanity Tables below for a complete list.
+
+## Insanity Effects
+
+Sanity ≤ 80%
+
+- Mr. Skitts will appear.
+
+Sanity ≤ 75%
+
+- Night Hands appear at night.
+- The screen starts shaking.
+- Color desaturation begins.
+
+Sanity ≤ 60%
+
+- Eyes appear in the darkness.
+- The screen starts getting distorted.
+- Lighting is desaturated in the Surface World and Caves . Lighting brightens in the Ruins .
+- Willow begins lighting fires. ( Don't Starve )
+
+Sanity ≤ 50%
+
+- Crawling Horrors are visible.
+- Shadow Watchers appears.
+- Insanity ambiance becomes audible.
+- When inactive survivors begin shaking with their head in their hands.
+
+Sanity ≤ 45%
+
+- Whispering can be heard.
+
+Sanity ≤ 40%
+
+- Rabbits transform into Beardlings.
+- Bunnymen transform into Beardlords.
+
+Sanity ≤ 15% for effects to appear and ≥ 17.5% to disappear
+
+- The screen is surrounded by red tendrils.
+- Present Crawling Horrors and Terrorbeaks will attack.
+- Up to one Crawling Horror spawns at a time.
+- The "night to day" transition jingle becomes warped.
+
+Sanity ≤ 10%
+
+- Terrorbeaks spawn.
+- Up to two Crawling Horrors or Terrorbeaks spawn at a time.
+- The screen becomes even more distorted.
+
+## Instant Sanity Table
+
+Action: • Eating Magic Water ( Hamlet icon ); Sanity: +150
+Action: • Resurrecting a Ghost Player ( Don't Starve Together ); Sanity: +80
+Action: • Sleeping in a Tent Siesta Lean-to • Eating Ice Cream Brainy Matter Lobster Dinner Jelly Salad • Eating Gears as WX-78; Sanity: +50
+Action: • Sleeping on a Straw Roll Fur Roll • Killing a Terrorbeak • Eating Banana Pop Surf 'n' Turf Caviar Iced Tea Spicy Vegetable Stinger Tea Salsa Fresca Creamy Potato Purée Moqueca; Sanity: +33
+Action: • Repairing a Relic • Eating Melonsicle Seafood Gumbo; Sanity: +20
+Action: • Killing a Crawling Horror • Eating Taffy Pumpkin Cookies Jerky Cooked Green Cap Cooked Cactus Flesh Fresh Fruit Crepes Mussel Bouillabaise Sweet Potato Souffle Tropical Bouillabaisse Feijoada Steamed Ham Sandwich Cooked Lotus Root Royal Jelly Fancy Spiralled Tubers Puffed Potato Soufflé Moon Moth Wings • Prototyping a new item using Science Machine Alchemy Engine Prestihatitator Shadow Manipulator Piratihatitator Hogus Porkusator • Learning a recipe from Blueprint • Summoning Abigail as Wendy ( Don't Starve Together ); Sanity: +15
+Action: • Eating Small Jerky Cooked Blue Cap Dried Kelp Fronds Lobster Bisque California Roll Snake Bone Soup Asparagazpacho Glow Berry Mousse Hot Dragon Chili Salad Volt Goat Chaud-Froid • Eating Monster Tartare ( Shipwrecked ) • Shaving a Beard • Eating Banana Cooked Banana as Wilbur • Planting Seeds Grass Tuft Sapling Bamboo Patch Viney Bush Nettle Vine Coffee Plant Spiky Bush Pine Cone Birchnut Coconut Jungle Tree Seed Jungle Burr Seed Pod as Wormwood • Getting hit by Gestalt Enlightening Snare; Sanity: +10
+Action: • Eating Watermelon; Sanity: +7.5
+Action: • Eating most Crock Pot Dishes except for those shown elsewhere in this table and Wet Goop • Eating Watermelon Cactus Flower Lotus Flower Tuber Tribute Roast Electric Milk • Picking Flower Seashell Flower when playing as any character other than Wormwood; Sanity: +5
+Action: • Riding a wave on a Surfboard • Throwing Rawling • Eating Fish Heads on a Stick; Sanity: +1
+Action: • Using a Ice Staff Fire Staff; Sanity: -1
+Action: • Attacking wearing Enlightened Crown while Sanity is above 85%; Sanity: -1
+Action: • Sneezing; Sanity: -3
+Action: • Eating Dark Petals Durian Extra Smelly Durian Monster Jerky Lichen Cactus Flesh Coffee Beans Coffee Cooked Bean Bugs Cooked Gummy Slug Gummy Cake Onion Garlic Stuffed Pepper Poppers Potato Kelp Fronds • Picking Evil Flowers • Using Pile o' Balloons • Using Slot Machine • Picking Flower as Wormwood • Digging up Tree stumps or Grass Tuft Sapling Bamboo Patch Viney Bush Nettle Vine Coffee Plant as Wormwood • Eating Soul as Wortox with no inclination . • Adding fuel to Vortex Cloak; Sanity: -5
+
+Action: • Eating Spoiled Food • Eating Meat Morsel Drumstick Frog Legs Cooked Monster Meat Cooked Red Cap Batilisk Wing Leafy Meat Glow Berry Dragoon Heart Shark Fin Soup Limpets Seaweed Bean Bugs Gummy Slug Flytrap Stalk Lesser Glow Berry Roasted Pepper Onion Garlic Fish Cordon Bleu Poison Dartfrog Legs Kelp Fronds • Digging up a Grave • Digging through a Dung Pile with bare hands • Crafting Phobic Experiment Sanguine Experiment Psychosis Experiment Sulfuric Experiment • Bats from opening a Chest or chopping a tree during Hallowed Nights ( Don't Starve Together ) • Being hit by Manure thrown by Splumonkey Prime Ape; Sanity: -10
+Action: •Eating Monster Meat Blue Mushroom Deerclops Eyeball Guardian's Horn Phlegm Shark Fin Mussel Eye of the Tiger Shark Pepper • Going through a Worm Hole Electric Isosceles • Using The Lazy Explorer • Entering map boundaries in Shipwrecked • Being carried by BFB • Unsummoning Abigail as Wendy ( Don't Starve Together icon ); Sanity: -15
+Action: • Eating Monster Lasagna Monster Tartare • Being attacked by Charlie • Using Star Caller's Staff Deconstruction Staff Moon Caller's Staff • Crafting Arboretum Experiment • Picking up more than 20 Soul as Wortox; Sanity: -20
+Action: • Reading Books Books • Getting hit by lightning as WX-78; Sanity: -33
+Action: • Eating Green Mushroom Glommer's Goop • Reading Books • Using Telelocator Staff The Lazy Deserter • Spawning Abigail in singleplayer Don't Starve as Wendy; Sanity: -50
+Action: • Blowing from Queen Womant ( Hamlet icon ); Sanity: - between 25-50
+Action: • Using a Codex Umbra ( Don't Starve ); Sanity: -55 Max Sanity
+Action: • Resurrection via Life Giving Amulet Meat Effigy Touch Stone; Sanity: Set to 1/2 of maximum
+Action: • Absorbing damage via Vortex Cloak ( Hamlet icon ); Sanity: Damage absorbed ÷ 3.4
+Action: • Eating Grim Galette; Sanity: Set to Current health + 5
+
+## Temporal Sanity Table
+
+Name: • Sanity aura of Celestial Champion Celestial Revenant; Sanity (/min): ≤+400
+Name: • Sanity aura of Celestial Fissure; Sanity (/min): ≤+100
+Name: • Sleeping in Tent Siesta Lean-to; Sanity (/min): 60; Notes: Drains 60 & 20 Hunger /min respectively
+• Sanity aura of Hutch | ≤+40 | Must be very close to benefit from aura.
+Name: • Sanity aura of a Sisturn ( Wendy Blessed Sisturn II ); Sanity (/min): +40; Notes: Sisturn must contain petals in all four slots.
+Name: • Sanity aura of a Magic Flower; Sanity (/min): +36; Notes: Decreases hunger (roughly 0.5 per second) in exchange for sanity.
+Name: • Sanity aura of a Dwarf Star; Sanity (/min): ≤+25
+Name: • Sanity aura of a Sisturn Humble Lamb Idol; Sanity (/min): +25; Notes: Sisturn must contain petals in all four slots, Humble Lamb Idol must be level 3.
+Name: • Sanity aura of a friendly Pig Bunnyman Wildbore Bottlenose Ballphin , nearby Parrot Pirate , and Sand Castle • Sanity aura of a glowing Brainy Sprout; Sanity (/min): ≤+25; Notes: Must be very close to benefit from aura.
+Name: • Playing as Maxwell (character); Sanity (/min): +20, +6.75 in Don't Starve Together
+Name: • Being near a fire as Willow ( Don't Starve Together ); Sanity (/min): ≤+11 per fire; Notes: Amount depends on strength of fire.
+Name: • Sanity aura of Humble Lamb Idol • Wearing Enlightened Crown; Sanity (/min): +10; Notes: Humble Lamb Idol must be level 2.
+Name: • Being near a fire as Willow; Sanity (/min): ≤+10; Notes: Amount depends on strength of fire.
+Name: • Wearing Lucky Beast Head Lucky Beast Body Lucky Beast Tail and using /dance emote; Sanity (/min): +6.67; Notes: Can increase up to +20/min if there are other players nearby (wearing a costume piece and dancing).
+Name: • Wearing Tam o' Shanter • Wearing Shark Tooth Crown while on Boats; Sanity (/min): +6.67
+Name: • Sanity aura of Glommer Humble Lamb Idol Friendly Fruit Fly or Pudgy Beefalo; Sanity (/min): +6.25; Notes: Must be very close to benefit from aura, Humble Lamb Idol must be level 1.
+Name: • Being inside Slanty Shanty; Sanity (/min): +6.25
+Name: • Wearing Hibearnation Vest Royal Crown; Sanity (/min): +4.44
+Name: • Wearing Top Hat Cat Cap Floral Shirt Dapper Vest Thulecite Suit Scalemail Fashion Goggles Desert Goggles; Sanity (/min): +3.33
+Name: • Wearing Feather Hat Summer Frest Breezy Vest Puffy Vest Life Giving Amulet Chilled Amulet Magiluminescence Construction Amulet The Lazy Forager Belt of Hunger Pretty Parasol Tropical Parasol Limestone Suit Windbreaker Sleek Hat Pirate Hat Pith Hat Pinetree Pioneer Hat or holding Rawling; Sanity (/min): +2
+
+Name: • Wearing Garland Winter Hat; Sanity (/min): +1.33
+Name: • Day on Lunar Island; Sanity (/min): +0.625
+Name: • Wearing Seawreath; Sanity (/min): -1.33
+Name: • Wearing Spiderhat One-man Band Fashion Melon; Sanity (/min): -2; Notes: For One-Man Band this is the default insanity aura without followers.
+Name: • Insanity aura of Night Light; Sanity (/min): -3; Notes: Only when active, except for Willow
+Name: • Rain; Sanity (/min): ≤-3.3; Notes: Sanity loss depends on "precipitation rate".
+Name: • Wetness; Sanity (/min): ≤-3.3; Notes: Sanity loss is not linear, e.g. at 50 Wetness the sanity loss is -1.67 instead of -3.33
+Name: • Wearing Nightmare Amulet; Sanity (/min): -3.3
+Name: • Being on land as Woodlegs; Sanity (/min): -4.8
+Name: • Dusk , Night and Caves; Sanity (/min): -5
+Name: • Wearing soaked items.; Sanity (/min): -6 per item
+Name: • Being Poisoned; Sanity (/min): -6
+Name: • Insanity aura of Houndius Shootius; Sanity (/min): -6.25
+Name: • Wearing Silver Necklace to forestall a Werepig transformation; Sanity (/min): -6.6
+Name: • Insanity aura of Scorpion; Sanity (/min): ≤-10
+Name: • Wearing Gas Mask Night Armor • Total darkness on Lunar Island; Sanity (/min): -10
+Name: • Being attached by Gnat Swarm; Sanity (/min): -12.5
+Name: • Wearing Bone Helm or holding Dark Sword; Sanity (/min): -20
+Name: • Insanity aura of Umbralla Evil Flowers Spider Slurper Depths Worm Dangling Depth Dweller Snaptooth Viper Snake • Insanity aura of Spider Warrior Cave Spider Spitter ( Reign of Giants ); Sanity (/min): ≤-25
+• Sanity aura of a Sisturn ( Blessed Sisturn III ) | -25 | Sisturn must contain Dark Petals in all four slots.
+
+Name: • Insanity aura of Slot Machine; Sanity (/min): ≤-40; Notes: Increases by approximately -4/min per 10 coins collected
+Name: • Wearing One-man Band and having Pig or Bunnyman befriended; Sanity (/min): -2 (-25 per follower)
+Name: • Insanity aura of Hound Red Hound Blue Hound Spider Warrior Beardling Beardlord Tentacle Big Tentacle Ghost Pipspook Night Hand Thulecite Club Crocodog Crocodog Sea Hound Spider Warrior Crabbit Pirate Ghost Spider Monkey Snaptooth Ancient Spirit Antlion Woven Shadow Clay Hound Cave Spider Spitter Vampire Bat Hound Batilisk; Sanity (/min): ≤-40
+• Sanity aura of a Sisturn ( Wendy Blessed Sisturn III ) | -40 | Sisturn must contain Dark Petals in all four slots.
+Name: • Total darkness; Sanity (/min): -50
+Name: • Freezing as Willow Don't Starve Together; Sanity (/min): -100
+Name: • Insanity aura of Treeguard Crawling Horror Terrorbeak Werepig Palm Treeguard Shadow Creature Shadow Pieces Shadow Pieces • Insanity aura of Klaus BFB Pugalisk Ancient Herald Iron Hulk Eye of Terror Eye of Terror Nightmare Werepig Hound Batilisk Rock Master Grim Harrier Umbral Abomination; Sanity (/min): ≤-100
+Name: • Insanity aura of Deerclops Spider Queen Bearger Dragonfly Sealnado Reanimated Skeleton Reanimated Skeleton Klaus Ancient Herald Iron Hulk Nightmare Werepig Scrappy Werepig Crystal Deerclops Possessed Varg Great Depths Worm Shrouded Queen; Sanity (/min): ≤-400
+Name: • Insanity aura of Ancient Obelisk Nightmare Rampart; Sanity (/min): ≤-800
+Name: • Insanity aura of Nightmare Light; Sanity (/min): ≤-900; Notes: Shadow Creatures spawned from Nightmare Lights are not present during the "warning" phase of the Nightmare Cycle .
+
+## Character Specifics
+
+Sanity maximums:
+
+100-440 Max Sanity - WX-78 Don't Starve Together (depending on how many Processing Circuits Don't Starve Together / Super-Processing Circuits Don't Starve Together are installed) 100-300 Max Sanity - WX-78 (depending on upgrades) 250 Max Sanity - Wickerbottom 200 Max Sanity - Wilson , Wendy , Wolfgang , Woodie , Maxwell , Walani Don't Starve: Shipwrecked , Warly Don't Starve: Shipwrecked , Wormwood Don't Starve: Hamlet , Wheeler Don't Starve: Hamlet , Winona Don't Starve Together , Walter Don't Starve Together , Wanda Don't Starve Together 150-200 Max Sanity - Wurt Don't Starve Together (depending on King of the Merms ) 150 Max Sanity - Wes , Wagstaff , Wilbur Don't Starve: Shipwrecked , Wortox Don't Starve Together 120 Max Sanity - Willow , Wigfrid Don't Starve: Reign of Giants , Woodlegs Don't Starve: Shipwrecked 100 Max Sanity - Webber Don't Starve: Reign of Giants , Wilba Don't Starve: Hamlet 75 Max Sanity - Wes Don't Starve Together
+
+Characters with the potential to stay sane longer:
+
+Wendy - 0.75x Sanity is lost while in darkness or near monsters. Willow - Gains Sanity while near a fire. Maxwell - Sanity is restored at a rate of 20 (6.75 in Don't Starve Together ) in points per minute. Wigfrid Don't Starve: Reign of Giants - Gains Sanity after killing Mobs . Walani Don't Starve: Shipwrecked - Due to her drying off quicker, the combined Sanity loss from wetness would be reduced over time. She also does not have a sanity drain from Wetness itself, although she does have a sanity drain from Wet Items. Warly Don't Starve: Shipwrecked - Gains more Sanity from Crock Pot meals. Wilba Don't Starve: Hamlet - 1.5x Sanity is lost while in darkness, but no loss of sanity in darkness in Werepig form. Wormwood Don't Starve: Hamlet - Gains Sanity when planting most Plants . Don't Starve Together He doesn't have a sanity drain from Wetness itself and Wet Items. Wurt Don't Starve Together - Doesn't have a sanity drain from Wetness itself and Wet Items. Gains Sanity when holding Fish. Wanda Don't Starve Together - Takes half the sanity drain from staff items when middle-aged, and a quarter the sanity drain when old-aged. Loses only a third the usual sanity drain from equippable Shadow Items (the Dark Sword and Night Armor ) when middle-aged, and no sanity drain when old-aged.

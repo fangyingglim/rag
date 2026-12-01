@@ -1,0 +1,72 @@
+Wickerbottom (Don't Starve Together)
+
+Wickerbottom
+Status: Health: 125; Hunger: 150; Sanity: 250
+Special Item(s): Bookcase Birds of the World Horticulture, Abridged Applied Silviculture Sleepytime Stories The End is Nigh On Tentacles The Angler's Survival Guide Pyrokinetics Explained Overcoming Arachnophobia Tempering Temperatures Lux Aeterna Practical Rain Rituals Lunar Grimoire Apicultural Notes Horticulture, Expanded Lux Aeterna Redux Fiery Pen
+Starting Item(s): Papyrus ×2
+Favorite Food: Surf 'n' Turf
+Code: "wickerbottom"
+
+## Special Power
+
+### Books
+
+Glommer's Flower Main article: Books Wickerbottom can craft her Magic Books with Papyrus and other different ingredients. She can read these for beneficial effects, but at the cost of a lot of Sanity. The Books that she can craft are:
+
+- Horticulture, Abridged Horticulture, Abridged - When read, up to 10 plants that grow edible will advance to the next stage. Farm Plants grow completely but cannot give giant plants.
+- Applied Silviculture Applied Silviculture - When read, all plants that do not grow edible advance to the max stage of their growth.
+- The Angler's Survival Guide The Angler's Survival Guide - When read near the Ocean , a shoal of fish spawns nearby.
+- Pyrokinetics Explained Pyrokinetics Explained - Burning or smoldering objects in a radius will be extinguished and Wickerbottom will receive a Fiery Pen with the amount of uses being equal to the amount of objects put out, gets more durability for objects on fire, less for smoldering objects.
+- Overcoming Arachnophobia Overcoming Arachnophobia - Creates web that slows mobs on it and lasts for 2 minutes.
+- Tempering Temperatures Tempering Temperatures - Sets temperature of all players in radius to 35 and dries them and their items off.
+- Lux Aeterna Lux Aeterna - Creates a beam of light with a radius of approximately 3 tiles, lasts 4 minutes, also causes an earthquake when read in the caves.
+- Practical Rain Rituals Practical Rain Rituals - Toggles rain on or off; when standing directly on top of farm soil it gets fully saturated with water instantly.
+- Lunar Grimoire Lunar Grimoire - The current or following night will be transformed into a full moon, unless it already is.
+- Apicultural Notes Apicultural Notes - Spawns 2 loyal Grumble Bees as followers, up to 16 total.
+- Horticulture, Expanded Horticulture, Expanded - Similar to Horticulture, Abridged, the limit is increased to 15 (up from 10), farm plants gets their nutrients and tending need maximised.
+- The Everything Encyclopedia The Everything Encyclopedia - Unlocks ability to prototype items 1 tier higher for all players in the radius.
+- Lux Aeterna Redux Lux Aeterna Redux - Same as Lux Aeterna but lasts 2 days.
+
+The Books can be read a maximum of 5 times each and drain 33 or 50 Sanity with each reading session. This is somewhat offset by Wickerbottom's higher maximum Sanity, but eventually some Sanity restoring means will be required for continued usage of the Books.
+
+### Science level
+
+Wickerbottom can make all Science Machine recipes without having to build the Science Machine, but does not gain the 15 Sanity per prototype for those since she already knows them at the start of the game. The rest of the recipes can be prototyped with a Science Machine even though they would normally require an Alchemy Engine. Therefore, only a Science Machine is needed to unlock all Science recipes for prototyping. The only two exceptions are the books "On Tentacles" and "Applied Silviculture" - she needs an Alchemy Engine to prototype them. This free tier of knowledge does not apply to Magic research machines though.
+
+### Insomniac
+
+Wickerbottom lacks the ability to sleep due to her being an insomniac means restore structures like Tent , Bed Roll , Fur Roll , Siesta Lean-to or the Tent Roll would be a waste of resources and the player will need other means to restore Sanity. She still suffers from the Grogginess effect of Bearger and Gestalt but will not fall asleep.
+
+### Spoiled Food
+
+She also hates spoiled Food, which will cause her Sanity management to suffer greatly. Eating stale food costs her no Sanity, but neither does it restore any. Stale Food also restores less Hunger and no Health than fresh Food of the same type. Raw Food has no penalties outside of its normal ones (e.g. Green Caps ) if it is fresh.
+
+Stage: Green (Fresh); Effect: Restores the full amount of Hunger , Health and Sanity for a given Food
+Stage: Yellow (Stale); Effect: Restores 1/3 (normally 2/3) of Hunger , doesn't restore any Health , or Sanity
+Stage: Red (Spoiled); Effect: Unable to consume
+
+### Others
+
+- Wickerbottom's favorite food is Surf 'n' Turf , meaning she gains 15 bonus Hunger when consuming the food.
+
+## Tips
+
+- During the early days, it is advised to craft a Backpack and Shovel as soon as possible to start storing dug Grass Tufts , Saplings and Berry Bushes for the player's future base, saving them the time to go back and acquire these items.
+- Having early access to variety of books is valuable; therefore, setting the base in reasonable proximity to Swamps is a good strategy, and visiting Swamps frequently is a requirement to use Books reliably. An alternative way is to find the Moon Quay island to get the Monkeytails there.
+- Eating Cooked Green Caps is highly recommended during the early days, as well as going after the Tam o' Shanter in Winter and creating Bee Boxes for Taffy in later days, in order to get good use out of the Books. Horticulture, Abridged can be used in tandem with a Mushroom Planter to cultivate large amounts of Green Caps, provided the player has an excess of living logs. Eating cooked Cactus Flesh is also a good way to quickly restore Sanity; however, Jelly Salad is the go-to end game Sanity restoring food considering its easy and cheap recipe and 50 sanity gain.
+- Birds of the World book allows the player to produce mass amounts of Feathers if it is coupled with Sleepytime Stories , Bird Traps , Lureplants or Mobs that will hunt the birds, such as MacTusk or Merm .
+- The lightning from The End is Nigh can be use to farm Infused Moon Shard from spawned Charged Glassy Rocks at an active Moonstorm with a Lighting Rod . It can also charge an allied WX-78 . Be mindful when using it without rain protection gear because it can stunlock Wickerbottom herself and may pose the risk of burning valuable items when lighting strikes them.
+- Due to her insomnia, she cannot sleep under Winter's Feast Tree in Winter's Feast to get presents.
+- Sleepytime Stories allows picking easy fights with swarms of mobs such as Clockwork Monsters or Spiders . It also works exactly as Pan Flute which allows calming down Dragonfly . The downside of this strategy is that the book takes more time to read, so the player has to use it preemptively when the last larvae dies.
+- On Tentacles is generally only useful as a tentacle pit spawner which allows the player to easily fight many enemies such as Hounds , Bee Queen , Walrus and Spiders . The downside of this strategy is that it's dangerous and the player may need a Lazy Forager to pick up the loot risk-free and a Bone Helmet to use several books to make the trap efficient without needing to fight of Shadow Creatures.
+- Horticulture, Abridged allows Wickerbottom to mass-produce crops such as Dragon Fruit , Shrooms from Mushroom Planters . The downside is that plants planted with this method will be unlikely to grow large sizes. Horticulture, Expanded works the same as the Abridged version, allowing to grow more crops per use. It also has fewer uses.
+- Applied Silviculture grows nearby trees and twigs. It also calms down Tree Guards which allows Wickerbottom to easily create Treeguard traps without wasting pine cones. Whenever Bearger spawns, using this book to grow trees for him to knock down yields high profits.
+- Pyrokinetics Explained extinguishes nearby fires, including all campfires, and gives back a Fiery Pen which works like a fire staff. This book is mainly used during summer or spring, when a wildfire occurs during to a lightning strike.
+- Overcoming Arachnophobia can be used on the Ancient Guardian fight to slow down his charging attack.
+- Tempering Temperatures can help when exploring the Ocean or dealing with heavy rain as it undoes the negative effects of rain.
+- Lux Aeterna and its Redux variant creates a beam of light above the character, and can be used to cause Earthquakes in the caves.
+- Practical Rain Rituals is the go-to book to craft during the first Spring. If you can beat Moose/Goose to craft it, the book allows the player to completely bypass this season's downside - constant rain. In Summer, it can be used to disable the Sandstorm in the Desert Biome. Moreover, Wickerbottom's control of rain can be beneficial when using any electric weapons like the Morning Star , Wigfrid's Elding Spear , or Warly's Volt Goat Chaud-Froid effect.
+- The Lunar Grimoire can be made quickly by visiting the Archive in the caves, which holds two Iridescent Gems . She can put those books in her Bookcase for it to restore durability so she can repeatedly use them before the Mysterious Energy is activated.
+- Apicultural Notes spawns 2 Grumble Bees helping the player. The maximum amount of bees commanded at once is 18. It is helpful when fighting non-AoE bosses such as Klaus , Dragonfly (Excluding enraged attack), Antlion , Spider Queen and more. However, the Bee Queen will assume control over the spawned bees, and bees count as monsters, making Pigs hostile towards them.
+- The Everything Encyclopedia is mainly useful when the player needs tier 2 magic items such as Dark Swords in the early game, as it allows the player to craft it using only a Prestihatitator .
+- If Wickerbottom attempts to use the Book while under the Lunacy effect, it will not trigger Shadow Creatures spawn.

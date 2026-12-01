@@ -1,0 +1,23 @@
+Battle Helm (Don't Starve Together)
+
+Battle Helm
+Description: "The unicorn is what protects you."
+Equipable: Equip slot head hud
+Durability: 525 hp
+Stack: Does not stack
+Protection: 80%
+Water resistance: 20%
+Ingredient1: Gold Nugget ×2 Rocks ×2 ( Wigfrid only)
+Filters: 
+Tier: Always available
+Spawn code: "wathgrithrhat"
+
+The Battle Helm is a wearable Armor item for the head slot and is exclusive to Wigfrid . Wigfrid starts the game with it in her Inventory and is the only character able to craft it. It requires 2 Gold Nuggets and 2 Rocks to craft.
+
+It absorbs 80% of incoming damage and provides a 20% bonus to water resistance .
+
+Due to its stats and cheap recipe, the Battle Helm is a great alternative to the Football Helmet and will secure the head armor slot for a long time for Wigfrid players.
+
+## Tips
+
+- Wigfrid is allowed to give other players the Battle Helm and Battle Spear , making her a great asset to the team. However, she is the only one allowed to craft it.

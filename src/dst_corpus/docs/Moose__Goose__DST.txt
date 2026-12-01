@@ -1,0 +1,94 @@
+Moose/Goose (Don't Starve Together)
+
+Moose
+Health: 6000
+Walking Speed: 8
+Running Speed: 12
+Special Ability: Honks to make the player drop their weapon.
+Drops: Meat x6, Drumstick x2, Down Feather/DST x3-5, Sketch for Moose/Goose Figure
+Damage: 75 to player (56.25 Wigfrid ) 150 to mobs
+Attack Period: 3
+Attack Range: 5.5
+Ice staff: 4
+Sleep dart: 1
+Spawn code: "moose"
+
+The Moose/Goose is one of the Giants in Don't Starve Together . She can appear 2–4 days into Spring and disappears when Summer arrives, even in the middle of combat.
+
+## Spawn
+
+Upon world generation, there will be several Moose/Goose Nests created (up to nine, but some may fail to be placed). Each Spring (except on Spring or Winter starts, unless the player restarts the game after day 27 in Spring), 50% of these nests will become occupied after 0.5 to 1.5 days, rounding up (or 0%, 25%, 75%, 100% of the nests for other world configuration options, respectively).
+
+### Natural Spawn
+
+The Moose/Goose Eggs will appear 0.25-0.5 days after arrival with the Moose/Goose in the After Laying Eggs State .
+
+### Called by Mosling
+
+Every Moose/Goose Egg will hatch 5 Moslings 2 days after spawning. The player can hammer it to spawn 5 Moslings immediately.
+
+When any of the Moslings take damage from a mob or player, they will run to the Moose/Goose Nests and start screaming. This will spawn the Moose/Goose in the After Hatching State , in which she targets the mob/player that hit the Mosling right away.
+
+Moslings can't call/spawn another Moose/Goose if the previous one wasn't despawned.
+
+## States
+
+In all states Moose/Goose uses a Melee Attack and a Honk. She will target anyone who attacked her.
+
+### Before Hatching State
+
+Before Hatching State is the state that Moose/Goose is in after spawning with the Moose/Goose Eggs. She will follow her target no matter how far away she gets from her eggs. In this state Moose/Goose can despawn only after hatching 5 Moslings.
+
+### After Hatching State
+
+This is state of the Moose/Goose if she was spawned by the Moslings screaming.
+
+Moose/Goose spawned this way will right away target the mob/player that hit the Mosling.
+
+If Moose/Goose went too far away from her Moose/Goose Nest she will start going back to it. In this state she can despawn after 1 day (8 min) after spawning.
+
+## Actions
+
+### Melee Attack
+
+Common melee attack that can damage only targeted player/mob. Can be used in any state.
+
+### Honk
+
+She uses this ability after 2-3 melee attacks. When Moose/Goose honks, all nearby players (except Wurt ) drop their hand equipped items and these items slide a short distance away from the player in the direction away from the boss. Can be used in any state.
+
+## After Defeat
+
+When killed, it will drop Meat x6, Drumstick x2, Down Feather x3-5 and Sketch for Moose/Goose Figure .
+
+All her Moslings will become aggressive.
+
+### Winter Feast
+
+Only during the Event : Winter's Feast Winter's Feast During event Winter's Feast she drops Moose/Goose Magnificent Adornment
+
+## Despawn
+
+In the Before Hatching State she flies away and despawns after Moose/Goose Eggs with which she was spawned hatches 5 Moslings, no matter if she was in battle or on screen.
+
+In the After Hatching State she will despawn if Summer starts or if it is past 1 day (8 min) from her spawning, no matter if she was in battle or on screen.
+
+## Tips
+
+- Players can put a Houndius Shootius on a Boat and anchor the boat offshore to kill the Moose/Goose without taking damage.
+- It's possible to kill multiple Moose/Gooses easily if the player is near them and a Frog Rain is occurring, allowing the Frogs to attack Moslings . This way, they can get a large amount of Frog Legs , Meat , Drumstick s and Down Feathers with little to no effort.
+- It's recommend to build a Lightning rod before fighting the Moose/Goose as Moslings can cause Lightning and burn the Down Feathers.
+- Avoid building bases near Moose/Goose Nests, since Moose/Goose can break walls and Moslings can steal food from Crock Pots , Drying Racks , Berry Bushes , etc.
+
+## Sounds
+
+Moose/Goose sounds: Moose/Goose attacking.
+Moose/Goose sounds: Moose/Goose Honk.
+Moose/Goose sounds: Moose/Goose dying.
+Moose/Goose sounds: Moose/Goose getting hurt.
+Moose/Goose sounds: Moose/Goose walk (jump).
+Moose/Goose sounds: Moose/Goose Sleep.
+Moose/Goose sounds: Moose/Goose Taunt.
+Moose/Goose sounds: Moose/Goose Preen.
+Moose/Goose sounds: Moose/Goose Preen Rustle.
+Moose/Goose sounds: Moose/Goose lay an egg (unused).

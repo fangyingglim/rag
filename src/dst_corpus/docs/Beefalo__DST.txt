@@ -1,0 +1,289 @@
+Beefalo (Don't Starve Together)
+
+Beefalo
+Health: 1000
+Naughtiness: 4
+Walking Speed: 1.5
+Running Speed: 7
+Diet: Veggie Veggie Roughage Roughage
+Special Ability: Becomes hostile periodically and spawns Baby Beefalo Can be tamed
+Drops: Drop: Meat ×4, Beefalo Wool ×3, Beefalo Horn 33% Periodic: Manure Shaving: Beefalo Wool ×3
+Damage: 34
+Attack Period: 4
+Attack Range: 3
+Ice staff: 3
+Sleep dart: 3
+Tool: Can be Shaved Razor
+Biome: Savanna , Mandrake Forest
+Spawn code: "beefalo"
+
+Beefalo are neutral Animals that spawn in the Savanna biome . Upon death, they drop 4 Meat , 3 Beefalo Wool , & 1 Beefalo Horn (33% chance). Shaving them while asleep also drops 3 Beefalo Wool, which will regrow in three days. When blown, Beefalo Horn causes up to 5 grown Beefalo to follow during daytime .
+
+An injured Beefalo regenerates 6.9 Health every 10 seconds. They have a maximum of 1000 health and a full regeneration takes 3 days.
+
+Beefalo drop Manure every 40-60 seconds, provided there is only 1 other Manure within 10 Tiles , and none within 4 tiles.
+
+Considered innocent creatures, killing one adds 4 points to the player's Naughtiness level, which may spawn Krampus .
+
+Beefalo can be fed any Veggie or Roughage item. Each feeding raises the Beefalo's Obedience by 10%. A Beefalo can be fitted with a Saddle at 10% Obedience or higher, and mounted at 50% or higher, for a large speed increase. Attempting to saddle a Beefalo below 10% Obedience makes it aggressive for a short time.
+
+A mounted Beefalo bucks its rider off when its buck timer runs out. The timer's length scales linearly with Domestication , from 50 seconds at 0% to 800 seconds at 100%, and is multiplied by 0.3 until the Beefalo is fully tamed. In practice: 15 seconds at 0%, about one minute at 20%, four minutes at 100% before the final feeding, and 13 minutes 20 seconds once tamed. The timer is multiplied by a further 0.2 while the Beefalo is shaved or in heat (these stack), and by 1.3 for a Wigfrid with the relevant skill. The timer restarts on mounting and whenever Obedience rises , so feeding or brushing mid-ride resets the countdown; dismounting and remounting does the same.
+
+Consistently riding a bonded Beefalo (or keeping its Hunger above 0% only when unmounted) will slowly increase its Domestication , becoming tame after about 20-25 days (although this can be shortened by 5 days with a Brush ). Taming a Beefalo gives it a unique appearance and stat set based on its Tendency , and makes it appear on the Map .
+
+## Baby Beefalo
+
+Baby Beefalo
+Health: 300
+Naughtiness: 6
+Walking Speed: 2
+Running Speed: 9
+Diet: Veggie Veggie , but cannot be fed.
+Special Ability: Grows slowly into a Beefalo
+Drops: Morsel ×3, Beefalo Wool (Baby) Morsel ×4, Beefalo Wool ×2 (Toddler) Meat ×3, Beefalo Wool ×2 (Teen) Manure Periodic
+Ice staff: 2
+Sleep dart: 1 (Baby) 2 (Toddler, Teen)
+Spawns From: Beefalo
+Spawn code: "babybeefalo"
+
+Baby Beefalos are the offspring of Beefalo. They grow into a Toddler, then a Teen, and finally, an adult; each stage takes 3-5 days.
+
+They follow their parent, cannot attack, and run away when approached. If the parent is killed, they will walk towards the murder spot, even if chased away a long distance. They roam around freely once they become adults.
+
+Killing one raises Naughtiness by 6 points.
+
+## Behavior
+
+### Herds
+
+Every wild Beefalo belongs to a herd, an invisible entity that tracks its members and their shared heat cycle. A herd's position is not fixed : every 6–8 seconds it moves to the average position of its members that are within 20 units of it and not currently fighting. Members remember this point as their "herd" location and wander around it — up to 20 units away during the day, and only 5 units at dusk and night, which is why herds bunch together as evening falls. Because the anchor follows the members, herds drift slowly over time. If no member is within 20 units (for example, after the herd has been killed or scattered), the herd position stays frozen where it was and stragglers return to it.
+
+A herd holds at most 12 members. Every 6–8 seconds it also causes any herdless Beefalo within 40 units to join the herd, and merges with any other herd within 40 units that has fewer than four members, provided the combined total stays at or below 12.
+
+Baby Beefalo count as herd members. A fully tamed Beefalo leaves its herd and no longer participates in heat.
+
+### Mating Season
+
+Heat is decided per herd, and every member enters and leaves it together. A Beefalo that matures or joins a herd while it is in heat enters heat immediately.
+
+Herds are in heat for all of Spring . Outside Spring, each herd runs a fixed cycle of 20 days out of heat followed by 3 days in heat. The cycle is reset to a fresh 20-day wait when Spring ends, so every herd that existed during Spring shares the same off-season schedule. With default season lengths this produces two synchronized off-season heats per year: one around the 6th–8th day of Autumn and one around the 9th–11th day of Winter. A newly generated world's herds start their counter on day 1, so the very first off-season heat falls on roughly the first three days of Winter. Season length and the heat cycle can be adjusted or disabled in World Settings.
+
+While a herd is in heat it spawns Baby Beefalo. The first arrives 1–2 days after heat begins and further calves follow every 1–2 days for as long as heat lasts, so a 3-day heat usually produces one or two calves and a full Spring can turn a single Beefalo into a large herd. Calves only spawn while no player is nearby (off-screen), and only if all of the following hold: the herd has fewer than 12 members, at least one member is an untamed Beefalo not currently being ridden (it becomes the parent and the calf appears at its position), fewer than 16 Beefalo are within 40 units, and fewer than 6 Baby Beefalo are within 20 units.
+
+Beefalo in heat target any mob, player, or pet within 5 units regardless of the odds, and will chase it as long as they stay within 30 units of the herd. A player who is riding a Beefalo is never targeted by in-heat Beefalo. A Beefalo Hat also prevents the wearer from being targeted, but other nearby players, pets, and mobs still draw aggro. Beefalo in heat also wake up if approached, and will not be tamed or shaved reliably; see Mating Season vs. Taming .
+
+## Hunting
+
+Beefalo attack every four seconds, making it easy to kite them by quickly striking 5-6 times before dodging. While possible to hit a Beefalo 7 times before dodging, doing this requires perfect timing which is hard to consistently do.
+
+When a wild Beefalo is attacked, up to 5 other adult Beefalo within 30 units (7.5 tiles) also target the attacker. When not in heat, a Beefalo gives up a chase after about 6 seconds without landing a hit, so Beefalo that were not attacked directly lose interest quickly.
+
+Although faster than the player, they must stop for a moment before attacking, allowing an easy escape.
+
+One may lure a single Beefalo away from the herd by attacking it, bonding it with a Beefalo Bell , or feeding it.
+
+Below is the number of hits it takes with each weapon to kill a Beefalo when playing with characters with a default damage modifier. The Weather Pain , Brightshade Staff , and Bee Mine are not included due to their random natures. This table does not take into account the damage bonus gained from characters with a lunar or shadow affinity . It also does not take into account the 40% damage bonus Wendy gets from attacking the same mob as Abigail , Wanda's damage bonus with Shadow weapons (except for the Alarming Clock , which does accurately reflect that bonus), or Wolfgang's damage multiplier when he isn't mighty .
+
+It takes 3 blasts with an Ice Staff to freeze Beefalo, and 3 Sleep Darts to put it to sleep.
+
+## Bonded Beefalo
+
+Beefalo can be bonded with by using the Beefalo Bell . Bonded Beefalo will always stick close to their bonded Beefalo Bell, regardless of its domestication or hunger stats.
+
+- When held by a player, Bonded Beefalo will follow this specific player around.
+- When long-range teleportation is used (i.e. through Wormholes or other methods), Bonded Beefalo will teleport with the player (precisely arriving anywhere off-screen, running towards the player).
+- Bonded Beefalo will follow players to different Shards (e.g. from the Forest to a Cave world, or vice versa).
+- When a bonded Beefalo Bell is dropped elsewhere in the world, its bonded Beefalo will make an effort to run towards the bell, no matter the proximity (unless hitched to a Beefalo Grooming Station ).
+- Only the player carrying the bell can ride or shave a bonded Beefalo. Other players are refused ("That's someone else's Beefalo").
+- A bonded Beefalo can be given a name at the Beefalo Grooming Station , within 12 units, up to 50 characters.
+
+A Beefalo cannot be bonded to a Beefalo Bell in another shard.
+
+## Domesticating/Taming a Beefalo
+
+### Overview
+
+Taming a Beefalo takes a considerable amount of time and resources, but can usually be started in the first few days of the game, taming a Beefalo is among the fastest practical ways for the player to explore the non-ocean parts of the world. Food for the player and Beefalo can be gathered while mounted and taming. In addition to providing high-speed transportation, a mounted Beefalo is a melee weapon with unlimited durability and a shield for up to 1000 hp of melee damage absorption, which also regenerates health (though care must be taken not to let the Beefalo be killed). The 'Pudgy' temperament also provides a sanity aura.
+
+#### Advantages over other speed boosts
+
+It removes the need to cobblestone the world. Riding a Beefalo negates speed penalties from equipping items like a Marble Suit or Piggyback and allows fast travel regardless of which hand or chest-slot items are equipped. A rider Beefalo with a Glossamer Saddle is slightly over twice the player's base speed, which takes up multiple equip slots and cobblestone to approach on foot. Once fully tamed, tendencies other than Ornery require no recurrent cost, unlike items such as the Magiluminescence. A Beefalo is the only way for a character other than a Mighty Wolfgang , Walter (with the help of his dog Woby ), Wanda (with her Rift Watch ), or Wortox (with his Soul Hop) to move heavy items like Suspicious Marbles and Celestial altar pieces overland quickly.
+
+#### Mounted Combat Mechanics
+
+One may freely make melee attacks with the Beefalo while mounted. Mobs' melee attacks will hit the Beefalo instead of the player, but ranged attacks (e.g. Clockwork Bishop , MacTusk ) will target the rider directly. A Charged Volt Goat will also target the rider directly, despite not being a ranged attack.
+
+The combination of saddle and temperament determine the melee damage output (see tables below). If the player wields a ranged weapon while riding, it will be used instead of the Beefalo's attack.
+
+#### Mounting During Combat
+
+Mounting a Beefalo during a fight can be treacherous. Multiple enemies can keep either the Beefalo or the player stun-locked. The Beefalo can ignore the player's attempts to mount, or feed it healing foods, preferring to fight instead (especially while in heat). At night, the Beefalo can also fall asleep (be especially careful of this in the caves where the day/night cycle is not always apparent).
+
+An Ornery temperament, or not-fully-tamed Beefalo often needs to be fed before mounting, making it a 2-step process. Once a Beefalo is fully domesticated and the temperament is locked in, only the Ornery still needs to be fed before mounting. This is the main drawback of the Ornery temperament.
+
+#### Mating Season vs. Taming
+
+A fully domesticated Beefalo will no longer go into heat or be influenced by mating season. However, heat poses multiple problems during the taming process. A shaved or in-heat Beefalo will buck the player off in 1/5th the current ride duration, and these can stack, meaning that if one rides a shaved and in-heat Beefalo, the ride time is 1/25th. Even if the player wears a Beefalo Hat to overcome Beefalo aggression, the Beefalo will continue to aggro on other players, pets, and any nearby mobs, even if those mobs are likely to kill the Beefalo.
+
+A Beefalo in heat can be left at a Salt Lick in a safe area until its season is over. In the Spring, 20 days is enough time for a single Beefalo to turn into an entire new herd which will require several salt licks. Combined with Beefalo wanting to fight every angry spring Bee and the sanity drain of wearing a soggy Beefalo hat all season, it's best to avoid domestication in Spring altogether.
+
+If the Beefalo is in heat outside of Spring , taking the Beefalo into or out of the Caves will make it docile again. The same technique can be used to break herd allegiances (this may be a bug).
+
+### The 4 Attributes of Taming
+
+There are four statistics to keep track of while taming a Beefalo:
+
+- Domestication - the overall progress toward having a tendency locked into a fully domesticated Beefalo.
+- Obedience - saddling , mounting, and riding tolerance
+- Hunger (and Health) - a bonded Beefalo gains Domestication whenever its hunger is above zero or it is being ridden. Health is covered here too because It's such an important part of Beefalo care Non-food healing has such a small effect on a Beefalo's over-all health Food provides a Beefalo with 4x the health benefits (or detriments) that it would give a survivor.
+- Tendency - the set of special perks a fully tamed Beefalo will receive
+
+#### Domestication (timer/attribute)
+
+A Beefalo can be tamed in a minimum of 20 game days, or 15 with a daily Brushing . A bonded Beefalo gains 1/960 Domestication every 10 seconds (5% per day) whenever it is being ridden or its Hunger is above zero. Brushing once per day adds 1/60 (1.67%) and drops a Beefalo Wool ; brushing again the same day does nothing. A Wigfrid with the relevant skill multiplies all Domestication gains by 1.15.
+
+When the Beefalo is neither ridden nor fed, Domestication decays. The decay starts at zero and ramps up linearly over 10 days of neglect to a maximum of 1/1920 every 10 seconds (2.5% per day). Taken from 100%, this means about 12.5% is lost over the first 10 days and 2.5% per day thereafter, for a total loss of all Domestication (and all accumulated Tendency points) after 45 days. Any gain resets the ramp.
+
+Parking a Beefalo at a Salt Lick (by dropping its bell there) pauses Domestication decay and Tendency decay entirely. It does not pause Obedience decay, so remove the saddle with a Saddlehorn first or the Beefalo will shake it off and damage it. A Salt Lick supports one Beefalo for 15 days (30 for the Gourmet version). Keeping the Beefalo's hunger above zero while parked lets it keep gaining Domestication without being ridden.
+
+A Beefalo generates 300 hunger per day and holds 375, so it must be fed regularly to tame it without riding. The most economical feed is Steamed Twigs at 100 hunger; three keep a Beefalo fed for a day. One before bed keeps hunger above zero overnight so Domestication continues to accrue while the Beefalo sleeps. Feeding a Beefalo that is already at 100% hunger makes it regurgitate, costing 1% Domestication and 30% Obedience; it farts as a warning when fed past 80% (300 hunger).
+
+A Beefalo attacked by a player loses 30% Domestication and all Obedience. This can be used to change the Tendency of a tamed Beefalo without starting over (see Tendencies ). Attacking a Beefalo's offspring does not reduce its Domestication but does make nearby adults attack the player.
+
+Domestication is capped at 100%. Reaching it does not tame the Beefalo by itself: the Beefalo becomes "ready", and the next time it is fed while not full it becomes fully domesticated, taking on a groomed appearance and locking in whichever Tendency is dominant at that moment. If Domestication decays below 95% before that feeding, the ready state is lost and must be regained. Hunger continues to drain normally at 100%; nothing about reaching 100% pauses it.
+
+The following items make domestication easier. The bell, saddle, and (in Spring) hat are the usual prerequisites:
+
+- Beefalo Bell (so it doesn't run away or follow the player into the caves)
+- Saddle (to ride it) - there are several kinds, but the cheapest will do for taming.
+- Beefalo Hat (so it doesn't attack the player when it goes into heat)
+- Crock Pot (for Steamed Twigs)
+- Salt Lick (to give oneself a break, esp. during heat)
+- Brush (speeds domestication and yields wool)
+
+#### Hunger and food
+
+A Beefalo has a maximum of 375 Hunger and loses 300 per day. Beefalo only eat Veggie and Roughage items and will refuse anything else — including Meat -based food, Butter , Glommer's Goop , Jellybeans , and Royal Jelly . Offering a sleeping Beefalo an item it will not eat wakes it up. A Beefalo will not accept food while it has a combat target.
+
+Edibles restore their normal hunger value, but Beefalo receive 4 times the food's health effect, positive or negative: a Blue Cap heals 80 Health instead of 20, and a Red Cap damages for 80. Food that has a negative hunger or health value makes the Beefalo pause with a disgusted expression. Eating itself takes time proportional to the food's hunger value — under half a second for a twig, up to about 8 seconds for a 150-hunger dish — and the Beefalo cannot be mounted until it finishes. Zero-hunger items such as Foliage , Light Bulbs and Petals still count as a feeding for Obedience.
+
+A Beefalo's hunger can be read from its behavior: with hunger above zero it mostly plays a chewing idle animation, while at zero it sniffs at the empty ground instead. A Beefalo with any Domestication also begs at nearby players when its hunger drops below 45% (about 169). It farts after a meal that leaves it above 80% hunger, and regurgitates if fed while already full (see above).
+
+Because of the 4× health effect, healing foods are far more effective than salves. Taming a Beefalo fully can cost up to 640 Twigs over 20 days; economical diets include Cut Grass , Foliage , Light Bulbs , Petals , Stone Fruit , and Twigs.
+
+Icon: Beefalo Treats; Food: Beefalo Treats; Hunger: 25; Health: 75; Health ×4: 300; Perish time (days): 10d
+Icon: Fresh Fruit Crepes/DST; Food: Fresh Fruit Crepes; Hunger: 150; Health: 60; Health ×4: 240; Perish time (days): 10d
+Icon: Waffles/DST; Food: Waffles; Hunger: 37.5; Health: 60; Health ×4: 240; Perish time (days): 6d
+Icon: Dragonpie/DST; Food: Dragonpie; Hunger: 75; Health: 40; Health ×4: 160; Perish time (days): 15d
+Icon: Flower Salad/DST; Food: Flower Salad; Hunger: 12.5; Health: 40; Health ×4: 160; Perish time (days): 6d
+Icon: Trail Mix/DST; Food: Trail Mix; Hunger: 12.5; Health: 30; Health ×4: 120; Perish time (days): 15d
+Icon: Figatoni; Food: Figatoni; Hunger: 56.25; Health: 30; Health ×4: 120; Perish time (days): 6d
+Icon: Asparagus Soup/DST; Food: Asparagus Soup; Hunger: 18.75; Health: 20; Health ×4: 80; Perish time (days): 15d
+Icon: Butter Muffin/DST; Food: Butter Muffin; Hunger: 37.5; Health: 20; Health ×4: 80; Perish time (days): 15d
+Icon: Creamy Potato Purée; Food: Creamy Potato Purée; Hunger: 37.5; Health: 20; Health ×4: 80; Perish time (days): 15d
+Icon: Roast Toma Root; Food: Roasted Toma Root; Hunger: 12.5; Health: 20; Health ×4: 80; Perish time (days): 10d
+Icon: Blue Cap/DST; Food: Blue Cap; Hunger: 12.5; Health: 20; Health ×4: 80; Perish time (days): 10d
+Icon: Banana Pop; Food: Banana Pop; Hunger: 12.5; Health: 20; Health ×4: 80; Perish time (days): 10d
+Icon: Eggplant/DST; Food: Braised Eggplant; Hunger: 25; Health: 20; Health ×4: 80; Perish time (days): 6d
+Icon: Roast Potato; Food: Roasted Potato; Hunger: 25; Health: 20; Health ×4: 80; Perish time (days): 6d
+Icon: Pomegranate; Food: Sliced Pomegranate; Hunger: 12.5; Health: 20; Health ×4: 80; Perish time (days): 3d
+Icon: Steamed Twigs; Food: Steamed Twigs; Hunger: 100; Health: 15; Health ×4: 60; Perish time (days): 20d
+Icon: Glow Berry/DST; Food: Glow Berry; Hunger: 25; Health: 10; Health ×4: 40; Perish time (days): 10d
+Icon: Cut Grass/DST; Food: Cut Grass; Hunger: 4.6875; Health: 1; Health ×4: 4; Perish time (days): Never
+Icon: Light Bulb/DST; Food: Light Bulb; Hunger: 0; Health: 1; Health ×4: 4; Perish time (days): 6d
+
+Icon: Twigs/DST; Food: Twigs; Hunger: 9.375; Health: 0.5; Health ×4: 2; Perish time (days): Never
+
+#### Obedience
+
+Obedience is a continuous 0–100% value representing a Beefalo's willingness to be ridden. A wild Beefalo starts at 0%. Thresholds:
+
+- 10% — can be saddled. Below this it refuses the saddle and becomes hostile briefly if trying to mount.
+- 40% — keeps its saddle. Below this it shakes the saddle off (damaging it) the next time it idles.
+- 50% — can be mounted. Below this it refuses the rider.
+
+Obedience always decays at 50% per day (about 1% every 10 seconds), even when the Beefalo is parked at a Salt Lick. A Beefalo at zero hunger loses an additional 100% per day, for 150% per day total — so keeping hunger above zero makes Obedience last three times as long.
+
+Changes to Obedience:
+
+Event: Fed (any accepted item, not already full); Change: +10%
+Event: Brushed (once per day); Change: +40%
+Event: Overfed (fed while at 100% hunger); Change: −30%
+Event: Hit by a mob while being ridden (untamed only); Change: −1%
+Event: Attacked by a player; Change: set to 0%
+Event: Shaved; Change: set to 0%
+
+A fully tamed Beefalo can never drop below the minimum Obedience of its Tendency (Default 80%, Ornery 45%, Rider 95%, Pudgy 60%). Only the Ornery minimum is below the 50% mounting threshold, so an Ornery Beefalo must sometimes be fed before mounting; all others can always be mounted.
+
+#### Tendencies
+
+A Beefalo accumulates points in three Tendencies while being tamed. Whichever is dominant at the final feeding is locked in. A Tendency is dominant when it holds more than half of all points; if no Tendency does, or the total is below 0.1, the Beefalo becomes Default. Tendency points decay slowly over time — each Tendency loses about 0.022 points per day (1/45 of a full point) — except while the Beefalo is parked at a Salt Lick, which pauses this decay along with Domestication decay. All points are wiped if the Beefalo goes feral (both Domestication and hunger at zero).
+
+The current leading Tendency can be identified by the Beefalo's face, which updates as points change, but it grants no benefits until the Beefalo is tamed. The only way to change a fully tamed Beefalo's Tendency is to attack it, costing 30% Domestication (at least 6 days of retraining); it then re-locks whichever Tendency is dominant at the next 100% feeding.
+
+Here are the 4 tendencies and their attributes. Damage and speed are also affected by saddle choice which is broken out in a table below.
+
+Tendency: Default; Base Obedience: 80%; Base Speed: 7; Saddle: 9.8; Damage: 34; Training Method: No Tendency holds more than half of all points, or total points < 0.1.; Notes: Same stats as a wild Beefalo.
+Tendency: Ornery; Base Obedience: 45%; Base Speed: 7; Saddle: 9.8; Damage: 50; Training Method: +0.004 per hit the Beefalo takes while being ridden +0.004 per attack the rider makes while mounted. Note: Damage taken while unmounted does not count; Notes: Must be fed before mounting.
+Rider | 95% | 8 | 11.2 | 25 | +1/2400 per second mounted (about +0.2 per day of riding) | Useful for fast travel.
+Tendency: PudgyDomesticatedBeefalo Pudgy; Base Obedience: 60%; Base Speed: 6.5; Saddle: 9.1; Damage: 20; Training Method: +1/2400 per point of hunger digested while hunger is above 50% (about +0.125 per day of continuous feeding) +0.02 per overfeeding (this costs 1% Domestication); Notes: Sanity +6.25/min.
+
+A Default Beefalo and an Ornery one have the same speed. The difference between them is an increase in damage (from Tentacle Spike to Darksword) at the cost of having to feed before mounting. When an Ornery (or not-fully-domesticated) Beefalo's obedience drops below 50%, it must be fed past that threshold before mounting.
+
+While an ornery Beefalo with any saddle(or default Beefalo with a war saddle) is fantastic for day-to-day mobs, the time and resource cost of taming one makes their death a devastating setback. Without very good kiting, Beefalo will wear down quickly in long boss fights, and healing them requires getting off of them which can expose one to danger.
+
+Most Beefalo are primarily ridden as rapid transportation, and/or as an infinite durability weapon against common smaller mobs, especially 400hp Terrorbeaks, 300hp Crawling Horrors, and 100hp Spiders. The number of hits to kill a mob determines how quickly they can dispatch one, which in turn can possibly determine how many opponents the player can face at once. Assuming that anyone will upgrade the basic Saddle to either a Glossamer or War Saddle, here are the available temperament and saddle combinations along with their speed and damage:
+
+Additional Columns:
+
+- Boost Comparison - the most common non-Beefalo items that provide a similar Survivor Speed boost
+- Damage - in hp
+- Weapon - the most common weapon that deals that approximate amount of damage.
+- Hits to 400 - The number of hits it will take to kill a Terrorbeak, Spider Warrior, or Dangling Depth Dweller (all have 400 hp)
+- Hits to 300 - Number of hits to kill a Crawling Horror (has 300 hp). This is the most common shadow monster fought when "farming" nightmare fuel and a non-degrading weapon is ideal for this task.
+- Hits to 100 - Number of hits to kill a Spider, Red Hound, Blue Hound, Frog, Bee, etc. (all have 100hp)
+
+Temperament & Saddle: Rider & Glossamer; Speed: 12.4; Boost Comparison: Cobblestones + Walking Cane + Magiluminescence (11.7); Damage: 25; Weapon: Axe (27.2); Armor: 0%; Hits to 400: 16; Hits to 300: 12; Hits to 100: 4
+Temperament & Saddle: Rider & Nightmare; Speed: 11.6; Boost Comparison: Cobblestones + Thulecite Club + Magiluminescence (10.3); Damage: 43**; Weapon: Wigfrids Spear (42.5); Armor: 60%*; Hits to 400: 10; Hits to 300: 7; Hits to 100: 3
+Temperament & Saddle: Rider & Saddle; Speed: 11.2; Boost Comparison: Cobblestones + Thulecite Club + Magiluminescence (10.3); Damage: 25; Weapon: Axe (27.2); Armor: 0%; Hits to 400: 16; Hits to 300: 12; Hits to 100: 4
+Temperament & Saddle: Ornery & Glossamer; Speed: 10.85; Boost Comparison: Cobblestones + Thulecite Club + Magiluminescence (10.3); Damage: 50; Weapon: Tentacle Spike (51); Armor: 0%; Hits to 400: 8; Hits to 300: 6; Hits to 100: 2
+Temperament & Saddle: Default & Glossamer; Speed: 10.85; Boost Comparison: Cobblestones + Thulecite Club + Magiluminescence (10.3); Damage: 34; Weapon: Regular spear (34); Armor: 0%; Hits to 400: 12; Hits to 300: 9; Hits to 100: 3
+Temperament & Saddle: Rider & Battle; Speed: 10.4; Boost Comparison: Cobblestones + Thulecite Club + Magiluminescence (10.3); Damage: 30; Weapon: Axe (27.2); Armor: 40%; Hits to 400: 14; Hits to 300: 10; Hits to 100: 4
+Temperament & Saddle: Ornery & Nightmare; Speed: 10.15; Boost Comparison: Cobblestones + Walking Cane (9.75); Damage: 68**; Weapon: Darksword (68); Armor: 60%*; Hits to 400: 6; Hits to 300: 5; Hits to 100: 2
+Temperament & Saddle: Default & Nightmare; Speed: 10.15; Boost Comparison: Cobblestones + Walking Cane (9.75); Damage: 52**; Weapon: Tentacle Spike (51); Armor: 60%*; Hits to 400: 8; Hits to 300: 6; Hits to 100: 2
+Temperament & Saddle: Pudgy & Glossamer; Speed: 10.075; Boost Comparison: Cobblestones + Walking Cane (9.75); Damage: 20; Weapon: Walking Cane (17); Armor: 0%; Hits to 400: 20; Hits to 300: 15; Hits to 100: 5
+Temperament & Saddle: Rider & War; Speed: 10; Boost Comparison: Cobblestones + Walking Cane (9.75); Damage: 41; Weapon: Wigfrids Spear (42.5); Armor: 0%; Hits to 400: 10; Hits to 300: 8; Hits to 100: 3
+Temperament & Saddle: Ornery & Saddle; Speed: 9.8; Boost Comparison: Cobblestones + Walking Cane (9.75); Damage: 50; Weapon: Tentacle Spike (51); Armor: 0%; Hits to 400: 8; Hits to 300: 6; Hits to 100: 2
+Temperament & Saddle: Default & Saddle; Speed: 9.8; Boost Comparison: Cobblestones + Walking Cane (9.75); Damage: 34; Weapon: Regular spear (34); Armor: 0%; Hits to 400: 12; Hits to 300: 9; Hits to 100: 3
+Temperament & Saddle: Pudgy & Nightmare; Speed: 9.425; Boost Comparison: Cobblestones + Magiluminescence (9.36); Damage: 38**; Weapon: Regular spear (34); Armor: 60%*; Hits to 400: 11; Hits to 300: 8; Hits to 100: 3
+
+Temperament & Saddle: Ornery & Battle; Speed: 9.1; Boost Comparison: Cobblestones + Thulecite Club (8.58); Damage: 55; Weapon: Tentacle Spike (51); Armor: 40%; Hits to 400: 8; Hits to 300: 6; Hits to 100: 2
+Temperament & Saddle: Default & Battle; Speed: 9.1; Boost Comparison: Cobblestones + Thulecite Club (8.58); Damage: 39; Weapon: Wigfrids Spear (42.5); Armor: 40%; Hits to 400: 11; Hits to 300: 8; Hits to 100: 3
+Temperament & Saddle: Pudgy & Saddle; Speed: 9.1; Boost Comparison: Cobblestones + Thulecite Club (8.58); Damage: 20; Weapon: Walking Cane (17); Armor: 0%; Hits to 400: 20; Hits to 300: 15; Hits to 100: 5
+Temperament & Saddle: Ornery & War; Speed: 8.75; Boost Comparison: Cobblestones + Thulecite Club (8.58); Damage: 66; Weapon: Darksword (68); Armor: 0%; Hits to 400: 7; Hits to 300: 5; Hits to 100: 2
+Temperament & Saddle: Default & War; Speed: 8.75; Boost Comparison: Cobblestones + Thulecite Club (8.58); Damage: 50; Weapon: Tentacle Spike (51); Armor: 0%; Hits to 400: 8; Hits to 300: 6; Hits to 100: 2
+Temperament & Saddle: Pudgy & Battle; Speed: 8.45; Boost Comparison: Cobblestones (7.8); Damage: 25; Weapon: Axe (27.2); Armor: 40%; Hits to 400: 16; Hits to 300: 12; Hits to 100: 4
+Temperament & Saddle: Pudgy & War; Speed: 8.125; Boost Comparison: Cobblestones (7.8); Damage: 36; Weapon: Regular spear (34); Armor: 0%; Hits to 400: 12; Hits to 300: 9; Hits to 100: 3
+
+* The Nightmare Saddle also grants 15 Planar Defense, which is not reflected in this table. ** The Nightmare Saddle's bonus is 18 Planar Damage; here it is counted as regular bonus damage.
+
+## Tips
+
+- An unmounted Beefalo does not know when to run away from a fight and can quickly get itself into fatal trouble with a variety of hostile mobs, spring bees especially. Running away from the scene with the bell on one's person, or tossing it in a wormhole are effective ways to remove a Beefalo from the situation.
+- A Saddlehorn is not required to swap between two saddles- Attempting to put a saddle on a saddled Beefalo will remove the other saddle. This can be used as an advantage, for example for a default Beefalo who wants to swap between Glossamer Saddle for getting around and War Saddle for fighting. (Especially important for default to reach the 50 damage threshold)
+- If one is unable to keep Beefalo's Obedience above 40% during training, remove the saddle with a Saddlehorn to preserve its durability. When choosing not to ride the Beefalo this way, leave the Beefalo's bell (and therefore the Beefalo) at a Salt Lick to avoid loss of Domestication.
+- The first season is a good time to start taming a Beefalo, as the player will presumably spend most of it exploring the map. This will greatly speed up exploration and mitigate the need to keep the Beefalo fed.
+- When rushing the Ruins , one can bond a Beefalo using a Beefalo Bell in advance. It will follow the player into the Caves and into the Ruins, and can be killed whenever the player needs its Meat for a Ham Bat . This way the player can craft up to two Ham Bats when they find the ruins, without the meat spoiling before they get there.
+- Similarly, the Beefalo Bell can be used to safely lure a single Beefalo far enough away from its herd, allowing the player to kill it one on one.
+- Ornery points are only gained while mounted. Riding into Bees, Baby Tentacles , or Lureplant eyeplants trains Ornery quickly, since they deal many small hits and die fast; each hit taken and each attack landed is worth +0.004. Be wary of Baby Tentacles, as they can overpower and can easily kill the Beefalo. Letting an unmounted Beefalo get attacked does not give points towards the Ornery tendency.
+- Try to accomplish useful work while riding, such as exploring the map, picking Cacti (the Beefalo will take damage for the player), picking Stone Fruit Bushes , Grass Tufts or Twigs, and fixing Marble Sculptures . Taking down Beehives is much safer on a Beefalo.
+
+- The speed penalty from the Piggyback or Marble Suit doesn't apply when riding a Beefalo. Thus, a Beefalo can allow carrying more items or better protection from ranged attacks from Clockwork Bishops and MacTusk without the speed penalty.
+
+- Taming a Beefalo can be additionally advantageous for the following characters: Wendy and Wes : Their -25% damage penalty does not affect the Beefalo, but Abigail's damage bonus does affect the Beefalo. Wormwood and Maxwell : Their health-related downsides are mitigated by the Beefalo absorbing the melee attacks. Wormwood attracts bees while blooming, so extra care must be taken in spring to not accidentally have bees swarm and kill an unmounted Beefalo. Walter : Unlike Woby , Beefalo's hunger doesn't affect its speed and won't buck the player off when it takes damage. This makes kiting and sling-shotting more consistent. Protection from melee damage and dealing melee damage without losing durability are huge advantages for preserving sanity and inventory slots for slingshot ammunition . Note that while Walter's Trusty Slingshot is equipped, the player is unable to use the Beefalo's melee attack as attacking will default to firing the slingshot. Unless the player is willing to equip and unequip the slingshot mid-battle to change modes of attack, the advantages of an Ornery Beefalo will be lost if only using the slingshot. If Walter has the Shadow Woby or Lunar Woby skills mastered, the unique advantages they provide rivals the advantages any Beefalo has over Woby.
+
+- If the rider is wearing either the Scalemail or the Bramble Husk , their counterattack properties will still trigger when the Beefalo is attacked without losing durability. While the Scalemail must be used with caution lest the flames get out of control, the Bramble Husk could prove invaluable against hordes of enemies that could stunlock the Beefalo.
+
+- General domestication strategy Bond a Beefalo with the Beefalo Bell Feed at least one item with a hunger value. Feed the Beefalo 10 items total to achieve 100% Obedience. Plentiful foods like Twigs, Cut Grass, Foliage, Petals or Light Bulbs are ideal. Saddle and mount. After 15 seconds, dismount or be bucked off. Bucking doesn't hurt anything, but dismounting is quicker and doesn't stun-lock the player, so it's often worthwhile to count the seconds and choose to dismount somewhere safe, rather than be momentarilly stunned on the ground with mobs attacking. It's especially important to choose dismount times at night because the Beefalo will quickly go to sleep when not mounted. To remount, feed a cheap item or two and hop back on. If it does not let the player mount, its Obedience is below 50%. Feed it enough items to max out its Obedience again. If Obedience drops below 40% while unmounted, the Beefalo will shake off it's saddle, decreasing the saddle's durability - avoid this by feeding to 100% obedience every 3 minutes, or removing the saddle. The buck timer grows continuously with Domestication. It reaches a full minute at 20% (3 days with a brush, 4 without) and 4 minutes at 100% before the final feeding. After about 3 minutes of riding, a partially tamed Beefalo's Obedience will be low enough (40%) that it will quickly shrug out of its saddle if it is dismounted for more than a second or two. Dismount before that point, then feed immediately to increase Obedience above 40%. Brush the Beefalo once a day if a Brush is available. Additional brushing will waste Brush durability without aiding Domestication. Feeding before riding is for obedience only. Feeding after riding is to keep hunger above zero in order to continue the gain of Domestication. The most economical food for this is Steamed Twigs. Leave the undomesticated Beefalo by a Salt Lick to avoid loss of Domestication in case hunger drops to zero while the player isn't riding it. Be sure to train the Beefalo to the preferred tendency before the final feeding at 100% domestication. If one wishes to get an ornery Beefalo without risk of losing the Beefalo, it is reccomended they get a Punching Bag , as attacking it grants ornery points. When crafting a Glossamer Saddle or War Saddle, consider using a Construction Amulet to mitigate the high cost of these items.
+- A saddled Beefalo does not trigger Tooth Traps or other traps.
+- Ghost players and Abigail can haunt a Beefalo to wake it, panic it, and make it drop Manure immediately.

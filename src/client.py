@@ -9,7 +9,7 @@ client = anthropic.Anthropic()
 CLAUDE_MODEL = os.getenv("CLAUDE_MODEL")
 
 
-def chat(messages, model=CLAUDE_MODEL, system=None, stop_sequences=[], max_tokens=1000, temperature=None):
+def chat(messages, model=CLAUDE_MODEL, system=None, stop_sequences=[], max_tokens=1000):
     """
     Send a message to Claude and get a response.
 

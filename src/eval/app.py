@@ -45,10 +45,10 @@ for result in results:
         "type": result["type"],
         "question": result["question"],
         "has evidence": bool(result["evidence"]),
-        "file rank": score["first_hit_rank"],
+        "file rank": score["file_first_hit_rank"],
         "evidence rank": score["evidence_first_hit_rank"],
-        "coverage@5": score["evidence_coverage_at"].get("5"),
-        "coverage@10": score["evidence_coverage_at"].get("10"),
+        "coverage@5": score["evidence_recall_at"].get("5"),
+        "coverage@10": score["evidence_recall_at"].get("10"),
         "best distance": result["retrieved"][0]["distance"],
     })
 questions_df = pd.DataFrame(rows)

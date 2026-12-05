@@ -6,8 +6,8 @@
     "wiki_page": "Sanity",
     "url": "https://dontstarve.wiki.gg/wiki/Sanity",
     "revid": 576706,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 15406
+    "fetched_at": "2026-12-03T16:52:34+00:00",
+    "chars": 11418
   },
   {
     "doc_id": "Day-Night_Cycle",
@@ -16,8 +16,8 @@
     "wiki_page": "Day-Night Cycle",
     "url": "https://dontstarve.wiki.gg/wiki/Day-Night_Cycle",
     "revid": 561679,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 11918
+    "fetched_at": "2026-12-03T16:52:44+00:00",
+    "chars": 10395
   },
   {
     "doc_id": "Shadow_Creature",
@@ -26,38 +26,38 @@
     "wiki_page": "Shadow Creature",
     "url": "https://dontstarve.wiki.gg/wiki/Shadow_Creature",
     "revid": 577666,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 1758
+    "fetched_at": "2026-12-03T16:53:00+00:00",
+    "chars": 1817
   },
   {
-    "doc_id": "Nightmare_Fuel__DST",
-    "file": "docs/Nightmare_Fuel__DST.txt",
+    "doc_id": "Nightmare_Fuel",
+    "file": "docs/Nightmare_Fuel.txt",
     "requested_title": "Nightmare Fuel",
     "wiki_page": "Nightmare Fuel/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Nightmare_Fuel/DST",
     "revid": 575816,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 9007
+    "fetched_at": "2026-12-03T16:53:02+00:00",
+    "chars": 8772
   },
   {
-    "doc_id": "Food__DST",
-    "file": "docs/Food__DST.txt",
+    "doc_id": "Food",
+    "file": "docs/Food.txt",
     "requested_title": "Food",
     "wiki_page": "Food/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Food/DST",
     "revid": 573859,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 10287
+    "fetched_at": "2026-12-03T16:53:04+00:00",
+    "chars": 10253
   },
   {
-    "doc_id": "Crock_Pot__DST",
-    "file": "docs/Crock_Pot__DST.txt",
+    "doc_id": "Crock_Pot",
+    "file": "docs/Crock_Pot.txt",
     "requested_title": "Crock Pot",
     "wiki_page": "Crock Pot/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Crock_Pot/DST",
     "revid": 573893,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 3086
+    "fetched_at": "2026-12-03T16:53:07+00:00",
+    "chars": 3067
   },
   {
     "doc_id": "Dishes",
@@ -66,108 +66,108 @@
     "wiki_page": "Dishes",
     "url": "https://dontstarve.wiki.gg/wiki/Dishes",
     "revid": 567880,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 24010
+    "fetched_at": "2026-12-03T16:53:13+00:00",
+    "chars": 16721
   },
   {
-    "doc_id": "Food_Value__DST",
-    "file": "docs/Food_Value__DST.txt",
+    "doc_id": "Food_Value",
+    "file": "docs/Food_Value.txt",
     "requested_title": "Food Value",
     "wiki_page": "Food Value/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Food_Value/DST",
     "revid": 565634,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 4497
+    "fetched_at": "2026-12-03T16:53:15+00:00",
+    "chars": 4663
   },
   {
-    "doc_id": "Ice_Box__DST",
-    "file": "docs/Ice_Box__DST.txt",
+    "doc_id": "Ice_Box",
+    "file": "docs/Ice_Box.txt",
     "requested_title": "Ice Box",
     "wiki_page": "Ice Box/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Ice_Box/DST",
-    "revid": 571311,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 1528
+    "revid": 578053,
+    "fetched_at": "2026-12-03T16:53:27+00:00",
+    "chars": 1544
   },
   {
-    "doc_id": "Tent__DST",
-    "file": "docs/Tent__DST.txt",
+    "doc_id": "Tent",
+    "file": "docs/Tent.txt",
     "requested_title": "Tent",
     "wiki_page": "Tent/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Tent/DST",
     "revid": 575908,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 2368
+    "fetched_at": "2026-12-03T16:53:29+00:00",
+    "chars": 2359
   },
   {
-    "doc_id": "Meat__DST",
-    "file": "docs/Meat__DST.txt",
+    "doc_id": "Meat",
+    "file": "docs/Meat.txt",
     "requested_title": "Meat",
     "wiki_page": "Meat/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Meat/DST",
     "revid": 575509,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 3505
+    "fetched_at": "2026-12-03T16:53:32+00:00",
+    "chars": 3588
   },
   {
-    "doc_id": "Meatballs__DST",
-    "file": "docs/Meatballs__DST.txt",
+    "doc_id": "Meatballs",
+    "file": "docs/Meatballs.txt",
     "requested_title": "Meatballs",
     "wiki_page": "Meatballs/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Meatballs/DST",
     "revid": 561508,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 2023
+    "fetched_at": "2026-12-03T16:53:43+00:00",
+    "chars": 1838
   },
   {
-    "doc_id": "Meaty_Stew__DST",
-    "file": "docs/Meaty_Stew__DST.txt",
+    "doc_id": "Meaty_Stew",
+    "file": "docs/Meaty_Stew.txt",
     "requested_title": "Meaty Stew",
     "wiki_page": "Meaty Stew/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Meaty_Stew/DST",
     "revid": 573538,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 2181
+    "fetched_at": "2026-12-03T16:53:46+00:00",
+    "chars": 2014
   },
   {
-    "doc_id": "Pierogi__DST",
-    "file": "docs/Pierogi__DST.txt",
+    "doc_id": "Pierogi",
+    "file": "docs/Pierogi.txt",
     "requested_title": "Pierogi",
     "wiki_page": "Pierogi/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Pierogi/DST",
     "revid": 575276,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 2170
+    "fetched_at": "2026-12-03T16:53:48+00:00",
+    "chars": 2040
   },
   {
-    "doc_id": "Taffy__DST",
-    "file": "docs/Taffy__DST.txt",
+    "doc_id": "Taffy",
+    "file": "docs/Taffy.txt",
     "requested_title": "Taffy",
     "wiki_page": "Taffy/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Taffy/DST",
     "revid": 575805,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 1917
+    "fetched_at": "2026-12-03T16:53:51+00:00",
+    "chars": 1806
   },
   {
-    "doc_id": "Powdercake__DST",
-    "file": "docs/Powdercake__DST.txt",
+    "doc_id": "Powdercake",
+    "file": "docs/Powdercake.txt",
     "requested_title": "Powdercake",
     "wiki_page": "Powdercake/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Powdercake/DST",
     "revid": 573907,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 1663
+    "fetched_at": "2026-12-03T16:53:53+00:00",
+    "chars": 1543
   },
   {
-    "doc_id": "Seasons__DST",
-    "file": "docs/Seasons__DST.txt",
+    "doc_id": "Seasons",
+    "file": "docs/Seasons.txt",
     "requested_title": "Seasons",
     "wiki_page": "Seasons/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Seasons/DST",
     "revid": 575458,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 1372
+    "fetched_at": "2026-12-03T16:53:56+00:00",
+    "chars": 1365
   },
   {
     "doc_id": "Winter",
@@ -176,8 +176,8 @@
     "wiki_page": "Winter",
     "url": "https://dontstarve.wiki.gg/wiki/Winter",
     "revid": 574535,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 9425
+    "fetched_at": "2026-12-03T16:54:02+00:00",
+    "chars": 8941
   },
   {
     "doc_id": "Freezing",
@@ -186,8 +186,8 @@
     "wiki_page": "Freezing",
     "url": "https://dontstarve.wiki.gg/wiki/Freezing",
     "revid": 577799,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 13613
+    "fetched_at": "2026-12-03T16:54:08+00:00",
+    "chars": 12094
   },
   {
     "doc_id": "Overheating",
@@ -196,58 +196,48 @@
     "wiki_page": "Overheating",
     "url": "https://dontstarve.wiki.gg/wiki/Overheating",
     "revid": 571022,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 12212
+    "fetched_at": "2026-12-03T16:54:14+00:00",
+    "chars": 10507
   },
   {
-    "doc_id": "Thermal_Stone__DST",
-    "file": "docs/Thermal_Stone__DST.txt",
+    "doc_id": "Thermal_Stone",
+    "file": "docs/Thermal_Stone.txt",
     "requested_title": "Thermal Stone",
     "wiki_page": "Thermal Stone/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Thermal_Stone/DST",
     "revid": 576387,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 4221
+    "fetched_at": "2026-12-03T16:54:16+00:00",
+    "chars": 4181
   },
   {
-    "doc_id": "Puffy_Vest__DST",
-    "file": "docs/Puffy_Vest__DST.txt",
+    "doc_id": "Puffy_Vest",
+    "file": "docs/Puffy_Vest.txt",
     "requested_title": "Puffy Vest",
     "wiki_page": "Puffy Vest/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Puffy_Vest/DST",
     "revid": 565402,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 952
+    "fetched_at": "2026-12-03T16:54:20+00:00",
+    "chars": 936
   },
   {
-    "doc_id": "Beefalo_Hat__DST",
-    "file": "docs/Beefalo_Hat__DST.txt",
+    "doc_id": "Beefalo_Hat",
+    "file": "docs/Beefalo_Hat.txt",
     "requested_title": "Beefalo Hat",
     "wiki_page": "Beefalo Hat/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Beefalo_Hat/DST",
     "revid": 570669,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 1506
+    "fetched_at": "2026-12-03T16:54:23+00:00",
+    "chars": 1474
   },
   {
-    "doc_id": "Beefalo__DST",
-    "file": "docs/Beefalo__DST.txt",
+    "doc_id": "Beefalo",
+    "file": "docs/Beefalo.txt",
     "requested_title": "Beefalo",
     "wiki_page": "Beefalo/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Beefalo/DST",
     "revid": 577481,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 36679
-  },
-  {
-    "doc_id": "Guides__Taming_a_Beefalo",
-    "file": "docs/Guides__Taming_a_Beefalo.txt",
-    "requested_title": "Guides/Taming a Beefalo",
-    "wiki_page": "Guides/Taming a Beefalo",
-    "url": "https://dontstarve.wiki.gg/wiki/Guides/Taming_a_Beefalo",
-    "revid": 541536,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 5740
+    "fetched_at": "2026-12-03T16:54:25+00:00",
+    "chars": 39746
   },
   {
     "doc_id": "Beefalo_Treats",
@@ -256,8 +246,8 @@
     "wiki_page": "Beefalo Treats",
     "url": "https://dontstarve.wiki.gg/wiki/Beefalo_Treats",
     "revid": 557427,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 1294
+    "fetched_at": "2026-12-03T16:54:39+00:00",
+    "chars": 1138
   },
   {
     "doc_id": "Forget-Me-Lots",
@@ -266,108 +256,108 @@
     "wiki_page": "Forget-Me-Lots",
     "url": "https://dontstarve.wiki.gg/wiki/Forget-Me-Lots",
     "revid": 569070,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 1504
+    "fetched_at": "2026-12-03T16:54:45+00:00",
+    "chars": 1538
   },
   {
-    "doc_id": "Birchnut__DST",
-    "file": "docs/Birchnut__DST.txt",
+    "doc_id": "Birchnut",
+    "file": "docs/Birchnut.txt",
     "requested_title": "Birchnut",
     "wiki_page": "Birchnut/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Birchnut/DST",
     "revid": 562396,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 3375
+    "fetched_at": "2026-12-03T16:54:47+00:00",
+    "chars": 3246
   },
   {
-    "doc_id": "Characters__DST",
-    "file": "docs/Characters__DST.txt",
+    "doc_id": "Characters",
+    "file": "docs/Characters.txt",
     "requested_title": "Characters",
     "wiki_page": "Characters/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Characters/DST",
     "revid": 571711,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 5027
+    "fetched_at": "2026-12-03T16:54:49+00:00",
+    "chars": 4055
   },
   {
-    "doc_id": "Wigfrid__Dont_Starve_Together",
-    "file": "docs/Wigfrid__Dont_Starve_Together.txt",
+    "doc_id": "Wigfrid",
+    "file": "docs/Wigfrid.txt",
     "requested_title": "Wigfrid",
     "wiki_page": "Wigfrid/Don't Starve Together",
     "url": "https://dontstarve.wiki.gg/wiki/Wigfrid/Don%27t_Starve_Together",
     "revid": 573856,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 14200
+    "fetched_at": "2026-12-03T16:54:51+00:00",
+    "chars": 13032
   },
   {
-    "doc_id": "Wilson__Dont_Starve_Together",
-    "file": "docs/Wilson__Dont_Starve_Together.txt",
+    "doc_id": "Wilson",
+    "file": "docs/Wilson.txt",
     "requested_title": "Wilson",
     "wiki_page": "Wilson/Don't Starve Together",
     "url": "https://dontstarve.wiki.gg/wiki/Wilson/Don%27t_Starve_Together",
     "revid": 571900,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 12331
+    "fetched_at": "2026-12-03T16:54:53+00:00",
+    "chars": 9929
   },
   {
-    "doc_id": "Wendy__Dont_Starve_Together",
-    "file": "docs/Wendy__Dont_Starve_Together.txt",
+    "doc_id": "Wendy",
+    "file": "docs/Wendy.txt",
     "requested_title": "Wendy",
     "wiki_page": "Wendy/Don't Starve Together",
     "url": "https://dontstarve.wiki.gg/wiki/Wendy/Don%27t_Starve_Together",
     "revid": 577716,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 20754
+    "fetched_at": "2026-12-03T16:54:55+00:00",
+    "chars": 19371
   },
   {
-    "doc_id": "Willow__Dont_Starve_Together",
-    "file": "docs/Willow__Dont_Starve_Together.txt",
+    "doc_id": "Willow",
+    "file": "docs/Willow.txt",
     "requested_title": "Willow",
     "wiki_page": "Willow/Don't Starve Together",
     "url": "https://dontstarve.wiki.gg/wiki/Willow/Don%27t_Starve_Together",
     "revid": 571901,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 13959
+    "fetched_at": "2026-12-03T16:55:00+00:00",
+    "chars": 13900
   },
   {
-    "doc_id": "Wolfgang__Dont_Starve_Together",
-    "file": "docs/Wolfgang__Dont_Starve_Together.txt",
+    "doc_id": "Wolfgang",
+    "file": "docs/Wolfgang.txt",
     "requested_title": "Wolfgang",
     "wiki_page": "Wolfgang/Don't Starve Together",
     "url": "https://dontstarve.wiki.gg/wiki/Wolfgang/Don%27t_Starve_Together",
     "revid": 573735,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 27311
+    "fetched_at": "2026-12-03T16:55:02+00:00",
+    "chars": 26380
   },
   {
-    "doc_id": "Wickerbottom__Dont_Starve_Together",
-    "file": "docs/Wickerbottom__Dont_Starve_Together.txt",
+    "doc_id": "Wickerbottom",
+    "file": "docs/Wickerbottom.txt",
     "requested_title": "Wickerbottom",
     "wiki_page": "Wickerbottom/Don't Starve Together",
     "url": "https://dontstarve.wiki.gg/wiki/Wickerbottom/Don%27t_Starve_Together",
     "revid": 566055,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 9843
+    "fetched_at": "2026-12-03T16:55:04+00:00",
+    "chars": 9493
   },
   {
-    "doc_id": "Deerclops__DST",
-    "file": "docs/Deerclops__DST.txt",
+    "doc_id": "Deerclops",
+    "file": "docs/Deerclops.txt",
     "requested_title": "Deerclops",
     "wiki_page": "Deerclops/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Deerclops/DST",
     "revid": 574236,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 6199
+    "fetched_at": "2026-12-03T16:55:06+00:00",
+    "chars": 6561
   },
   {
-    "doc_id": "Bearger__DST",
-    "file": "docs/Bearger__DST.txt",
+    "doc_id": "Bearger",
+    "file": "docs/Bearger.txt",
     "requested_title": "Bearger",
     "wiki_page": "Bearger/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Bearger/DST",
     "revid": 574591,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 7083
+    "fetched_at": "2026-12-03T16:55:08+00:00",
+    "chars": 6729
   },
   {
     "doc_id": "Antlion",
@@ -376,18 +366,18 @@
     "wiki_page": "Antlion",
     "url": "https://dontstarve.wiki.gg/wiki/Antlion",
     "revid": 576259,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 5831
+    "fetched_at": "2026-12-03T16:55:15+00:00",
+    "chars": 6248
   },
   {
-    "doc_id": "Moose__Goose__DST",
-    "file": "docs/Moose__Goose__DST.txt",
+    "doc_id": "Moose-Goose",
+    "file": "docs/Moose-Goose.txt",
     "requested_title": "Moose/Goose",
     "wiki_page": "Moose/Goose/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Moose/Goose/DST",
     "revid": 572264,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 4469
+    "fetched_at": "2026-12-03T16:55:17+00:00",
+    "chars": 4270
   },
   {
     "doc_id": "Bee_Queen",
@@ -396,8 +386,8 @@
     "wiki_page": "Bee Queen",
     "url": "https://dontstarve.wiki.gg/wiki/Bee_Queen",
     "revid": 574147,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 7807
+    "fetched_at": "2026-12-03T16:55:24+00:00",
+    "chars": 9763
   },
   {
     "doc_id": "Celestial_Champion",
@@ -406,8 +396,8 @@
     "wiki_page": "Celestial Champion",
     "url": "https://dontstarve.wiki.gg/wiki/Celestial_Champion",
     "revid": 573065,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 10995
+    "fetched_at": "2026-12-03T16:55:30+00:00",
+    "chars": 15439
   },
   {
     "doc_id": "Lunar_Island",
@@ -416,167 +406,157 @@
     "wiki_page": "Lunar Island",
     "url": "https://dontstarve.wiki.gg/wiki/Lunar_Island",
     "revid": 571638,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 2901
+    "fetched_at": "2026-12-03T16:55:36+00:00",
+    "chars": 2881
   },
   {
-    "doc_id": "Spider__DST",
-    "file": "docs/Spider__DST.txt",
+    "doc_id": "Spider",
+    "file": "docs/Spider.txt",
     "requested_title": "Spider",
     "wiki_page": "Spider/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Spider/DST",
     "revid": 570925,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 10572
+    "fetched_at": "2026-12-03T16:55:38+00:00",
+    "chars": 13031
   },
   {
-    "doc_id": "Spider_Queen__DST",
-    "file": "docs/Spider_Queen__DST.txt",
+    "doc_id": "Spider_Queen",
+    "file": "docs/Spider_Queen.txt",
     "requested_title": "Spider Queen",
     "wiki_page": "Spider Queen/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Spider_Queen/DST",
     "revid": 570822,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 8360
+    "fetched_at": "2026-12-03T16:55:41+00:00",
+    "chars": 9922
   },
   {
-    "doc_id": "Spider_Den__DST",
-    "file": "docs/Spider_Den__DST.txt",
+    "doc_id": "Spider_Den",
+    "file": "docs/Spider_Den.txt",
     "requested_title": "Spider Den",
     "wiki_page": "Spider Den/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Spider_Den/DST",
     "revid": 575464,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 6443
+    "fetched_at": "2026-12-03T16:55:43+00:00",
+    "chars": 5800
   },
   {
-    "doc_id": "Tentacle__DST",
-    "file": "docs/Tentacle__DST.txt",
+    "doc_id": "Tentacle",
+    "file": "docs/Tentacle.txt",
     "requested_title": "Tentacle",
     "wiki_page": "Tentacle/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Tentacle/DST",
     "revid": 575538,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 6705
+    "fetched_at": "2026-12-03T16:55:46+00:00",
+    "chars": 8357
   },
   {
-    "doc_id": "Tallbird__DST",
-    "file": "docs/Tallbird__DST.txt",
+    "doc_id": "Tallbird",
+    "file": "docs/Tallbird.txt",
     "requested_title": "Tallbird",
     "wiki_page": "Tallbird/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Tallbird/DST",
     "revid": 574897,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 6785
+    "fetched_at": "2026-12-03T16:55:48+00:00",
+    "chars": 11256
   },
   {
-    "doc_id": "Battle_Spear__DST",
-    "file": "docs/Battle_Spear__DST.txt",
+    "doc_id": "Battle_Spear",
+    "file": "docs/Battle_Spear.txt",
     "requested_title": "Battle Spear",
     "wiki_page": "Battle Spear/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Battle_Spear/DST",
     "revid": 564134,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 1289
+    "fetched_at": "2026-12-03T16:55:50+00:00",
+    "chars": 1174
   },
   {
-    "doc_id": "Battle_Helm__DST",
-    "file": "docs/Battle_Helm__DST.txt",
+    "doc_id": "Battle_Helm",
+    "file": "docs/Battle_Helm.txt",
     "requested_title": "Battle Helm",
     "wiki_page": "Battle Helm/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Battle_Helm/DST",
     "revid": 571047,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 983
+    "fetched_at": "2026-12-03T16:55:53+00:00",
+    "chars": 954
   },
   {
-    "doc_id": "Ham_Bat__DST",
-    "file": "docs/Ham_Bat__DST.txt",
+    "doc_id": "Ham_Bat",
+    "file": "docs/Ham_Bat.txt",
     "requested_title": "Ham Bat",
     "wiki_page": "Ham Bat/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Ham_Bat/DST",
     "revid": 570583,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 2311
+    "fetched_at": "2026-12-03T16:55:55+00:00",
+    "chars": 2267
   },
   {
-    "doc_id": "Spear__DST",
-    "file": "docs/Spear__DST.txt",
+    "doc_id": "Spear",
+    "file": "docs/Spear.txt",
     "requested_title": "Spear",
     "wiki_page": "Spear/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Spear/DST",
     "revid": 575902,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 787
+    "fetched_at": "2026-12-03T16:55:58+00:00",
+    "chars": 824
   },
   {
-    "doc_id": "Gold_Nugget__DST",
-    "file": "docs/Gold_Nugget__DST.txt",
+    "doc_id": "Gold_Nugget",
+    "file": "docs/Gold_Nugget.txt",
     "requested_title": "Gold Nugget",
     "wiki_page": "Gold Nugget/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Gold_Nugget/DST",
     "revid": 575817,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 9000
+    "fetched_at": "2026-12-03T16:56:01+00:00",
+    "chars": 8060
   },
   {
-    "doc_id": "Pig_King__DST",
-    "file": "docs/Pig_King__DST.txt",
+    "doc_id": "Pig_King",
+    "file": "docs/Pig_King.txt",
     "requested_title": "Pig King",
     "wiki_page": "Pig King/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Pig_King/DST",
-    "revid": 576523,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 6507
+    "revid": 578106,
+    "fetched_at": "2026-12-03T16:56:04+00:00",
+    "chars": 6465
   },
   {
-    "doc_id": "Pig__DST",
-    "file": "docs/Pig__DST.txt",
+    "doc_id": "Pig",
+    "file": "docs/Pig.txt",
     "requested_title": "Pig",
     "wiki_page": "Pig/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Pig/DST",
     "revid": 576234,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 8223
+    "fetched_at": "2026-12-03T16:56:06+00:00",
+    "chars": 9039
   },
   {
-    "doc_id": "Pig_House__DST",
-    "file": "docs/Pig_House__DST.txt",
+    "doc_id": "Pig_House",
+    "file": "docs/Pig_House.txt",
     "requested_title": "Pig House",
     "wiki_page": "Pig House/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Pig_House/DST",
-    "revid": 576440,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 2902
+    "revid": 578057,
+    "fetched_at": "2026-12-03T16:56:09+00:00",
+    "chars": 2885
   },
   {
-    "doc_id": "Sewing_Kit__DST",
-    "file": "docs/Sewing_Kit__DST.txt",
+    "doc_id": "Sewing_Kit",
+    "file": "docs/Sewing_Kit.txt",
     "requested_title": "Sewing Kit",
     "wiki_page": "Sewing Kit/DST",
     "url": "https://dontstarve.wiki.gg/wiki/Sewing_Kit/DST",
     "revid": 577398,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 2954
+    "fetched_at": "2026-12-03T16:56:12+00:00",
+    "chars": 2497
   },
   {
-    "doc_id": "Guides__Getting_Started_Guide",
-    "file": "docs/Guides__Getting_Started_Guide.txt",
+    "doc_id": "Guides-Getting_Started_Guide",
+    "file": "docs/Guides-Getting_Started_Guide.txt",
     "requested_title": "Guides/Getting Started Guide",
     "wiki_page": "Guides/Getting Started Guide",
     "url": "https://dontstarve.wiki.gg/wiki/Guides/Getting_Started_Guide",
     "revid": 257203,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 16349
-  },
-  {
-    "doc_id": "Guides__Combatting_Bosses",
-    "file": "docs/Guides__Combatting_Bosses.txt",
-    "requested_title": "Guides/Combatting Bosses",
-    "wiki_page": "Guides/Combatting Bosses",
-    "url": "https://dontstarve.wiki.gg/wiki/Guides/Combatting_Bosses",
-    "revid": 66357,
-    "fetched_at": "2026-11-30T13:34:30+00:00",
-    "chars": 11246
+    "fetched_at": "2026-12-03T16:56:18+00:00",
+    "chars": 15342
   }
 ]

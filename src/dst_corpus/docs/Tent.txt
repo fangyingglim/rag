@@ -1,0 +1,29 @@
+Tent (Don't Starve Together)
+
+Tent
+Restores health and sanity, reduces wetness and raises body temperature, at the expense of hunger. It can be burned.
+Health restored: +2/second
+Hunger change: -1/second
+Sanity restored: +1/second
+Durability: 15 uses
+Tool: can be hammered with a Hammer
+Crafting ingredients: Silk ×6, Twigs ×4, Rope ×3
+Crafting station needed: Alchemy Engine
+Crafting menu tabs: Healing, Structures, Winter Items
+
+The Tent is a Survival structure that can be used to sleep during Dusk and Night, like an immobile Straw Roll or Fur Roll. It requires 6 Silk, 4 Twigs, 3 Rope to craft and an Alchemy Engine to prototype.
+
+Tents can be used 15 times before disappearing. If the player destroys one with a Hammer, the number of resources returned is inversely proportional to number of times the player's used the Tent (the more times the Tent is used, the fewer resources it will drop when demolished).
+
+Sleeping in a Tent affects stats over time rather than instantly. Using a Tent restores 1 Sanity and 2 Health per second but costs 1 Hunger per second. It also reduces Wetness by 1 per second, and raises Body Temperature by 1 per second, up to 40 degrees. All outside temperature sources are ignored, so the player's temperature will not increase or decrease if it is above 40. At least 26 Hunger is required before sleeping in a Tent.
+
+The Tent can protect against the environment (e.g. Wetness, Freezing) while sleeping. The player is also immune to any damage except fire while using the tent.
+
+## Tips
+
+- The Tent is unusable by Wickerbottom due to her insomnia.
+- Unequipping any items that lose durability while worn (e.g. Winter Hat, Miner Hat) before sleeping will save their durability.
+- It is most efficient to sleep with low health and sanity and with high hunger to stay asleep longer.
+- You should have food prepared to eat when waking up so health isn't lost from starvation.
+- Even though Wormwood cannot heal from eating food, the Tent allows him to deal with this restriction by converting Hunger points to Health (and Sanity). Assuming there is an abundant supply of food, Wormwood can repeatedly replenish his health this way in order to farm valuable Living Logs.
+- Wearing a Slurper, Belt of Hunger, Hibearnation Vest or Funcap or playing as Wolfgang, Wes, or Warly doesn't change the Hunger cost of sleeping in a Tent.

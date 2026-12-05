@@ -6,7 +6,7 @@ licensed under Creative Commons Attribution-ShareAlike 4.0
 sections such as quotes and galleries were removed. This adapted text is released
 under the same license.
 
-Fetched: 2026-11-30T13:34:30+00:00
+Fetched: 2026-12-03T16:56:18+00:00 (latest page; per-page times are in manifest.json)
 
 | Page | Revision | URL |
 |---|---|---|
@@ -18,7 +18,7 @@ Fetched: 2026-11-30T13:34:30+00:00
 | Crock Pot/DST | 573893 | https://dontstarve.wiki.gg/wiki/Crock_Pot/DST?oldid=573893 |
 | Dishes | 567880 | https://dontstarve.wiki.gg/wiki/Dishes?oldid=567880 |
 | Food Value/DST | 565634 | https://dontstarve.wiki.gg/wiki/Food_Value/DST?oldid=565634 |
-| Ice Box/DST | 571311 | https://dontstarve.wiki.gg/wiki/Ice_Box/DST?oldid=571311 |
+| Ice Box/DST | 578053 | https://dontstarve.wiki.gg/wiki/Ice_Box/DST?oldid=578053 |
 | Tent/DST | 575908 | https://dontstarve.wiki.gg/wiki/Tent/DST?oldid=575908 |
 | Meat/DST | 575509 | https://dontstarve.wiki.gg/wiki/Meat/DST?oldid=575509 |
 | Meatballs/DST | 561508 | https://dontstarve.wiki.gg/wiki/Meatballs/DST?oldid=561508 |
@@ -34,7 +34,6 @@ Fetched: 2026-11-30T13:34:30+00:00
 | Puffy Vest/DST | 565402 | https://dontstarve.wiki.gg/wiki/Puffy_Vest/DST?oldid=565402 |
 | Beefalo Hat/DST | 570669 | https://dontstarve.wiki.gg/wiki/Beefalo_Hat/DST?oldid=570669 |
 | Beefalo/DST | 577481 | https://dontstarve.wiki.gg/wiki/Beefalo/DST?oldid=577481 |
-| Guides/Taming a Beefalo | 541536 | https://dontstarve.wiki.gg/wiki/Guides/Taming_a_Beefalo?oldid=541536 |
 | Beefalo Treats | 557427 | https://dontstarve.wiki.gg/wiki/Beefalo_Treats?oldid=557427 |
 | Forget-Me-Lots | 569070 | https://dontstarve.wiki.gg/wiki/Forget-Me-Lots?oldid=569070 |
 | Birchnut/DST | 562396 | https://dontstarve.wiki.gg/wiki/Birchnut/DST?oldid=562396 |
@@ -62,9 +61,8 @@ Fetched: 2026-11-30T13:34:30+00:00
 | Ham Bat/DST | 570583 | https://dontstarve.wiki.gg/wiki/Ham_Bat/DST?oldid=570583 |
 | Spear/DST | 575902 | https://dontstarve.wiki.gg/wiki/Spear/DST?oldid=575902 |
 | Gold Nugget/DST | 575817 | https://dontstarve.wiki.gg/wiki/Gold_Nugget/DST?oldid=575817 |
-| Pig King/DST | 576523 | https://dontstarve.wiki.gg/wiki/Pig_King/DST?oldid=576523 |
+| Pig King/DST | 578106 | https://dontstarve.wiki.gg/wiki/Pig_King/DST?oldid=578106 |
 | Pig/DST | 576234 | https://dontstarve.wiki.gg/wiki/Pig/DST?oldid=576234 |
-| Pig House/DST | 576440 | https://dontstarve.wiki.gg/wiki/Pig_House/DST?oldid=576440 |
+| Pig House/DST | 578057 | https://dontstarve.wiki.gg/wiki/Pig_House/DST?oldid=578057 |
 | Sewing Kit/DST | 577398 | https://dontstarve.wiki.gg/wiki/Sewing_Kit/DST?oldid=577398 |
 | Guides/Getting Started Guide | 257203 | https://dontstarve.wiki.gg/wiki/Guides/Getting_Started_Guide?oldid=257203 |
-| Guides/Combatting Bosses | 66357 | https://dontstarve.wiki.gg/wiki/Guides/Combatting_Bosses?oldid=66357 |

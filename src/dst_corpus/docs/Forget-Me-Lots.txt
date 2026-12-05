@@ -1,41 +1,35 @@
 Forget-Me-Lots (Don't Starve Together)
 
 Forget-Me-Lots
-Hunger: 0; Health: 0; Sanity Restored: 1
-Food type: Veggie Vegetables
+Restores: 0 Hunger, 0 Health, 1 Sanity
+It can be burned.
+Food type: Veggie
 Food value: Decoration Value × 1
 Burn time: 15/7.5 sec
-Spoil: 3 days
-Can be burned: Can be Burned
-Stack: 40
+Spoils in: 3 days
+Stack size: 40
 Dropped by: Forget-Me-Lots Plant
-Spawn code: "forgetmelots"
 
-Forget-Me-Lots are a Vegetable Food exclusive to Don't Starve Together and introduced in Return of Them .
+Forget-Me-Lots are a Vegetable Food exclusive to Don't Starve Together and introduced in Return of Them.
 
-They can be harvested from a Forget-Me-Lots Plant . They are used to prepare Soothing Tea and Beefalo Treats in a Crock Pot . As Wendy, they can also be used to make Ghastly Experience .
+They can be harvested from a Forget-Me-Lots Plant. They are used to prepare Soothing Tea and Beefalo Treats in a Crock Pot. As Wendy, they can also be used to make Ghastly Experience.
 
 ## Dried Forget-Me-Lots
 
 Dried Forget-Me-Lots
-Hunger: 0; Health: 1; Sanity Restored: 5
-Food type: Veggie Veggie
+Restores: 0 Hunger, 1 Health, 5 Sanity
+It can be burned.
+Food type: Veggie
 Food value: Decoration Value × 1
-Burn time: Fuel/DST 15 sec
-Can be burned: Can be Burned
-Stack: 40
-Spawn code: "forgetmelots_dried"
+Burn time: 15 sec
+Stack size: 40
 
-Dried Forget-Me-Lots are made from drying Forget-Me-Lots on the Drying Rack . They can be used to make Forget-Me-Lots Tea at Pearl's Tea Shop .
+Dried Forget-Me-Lots are made from drying Forget-Me-Lots on the Drying Rack. They can be used to make Forget-Me-Lots Tea at Pearl's Tea Shop.
 
 ## Recipe
 
-Forget-Me-Lots | Drying Rack | Dried Forget-Me-Lots
-
-Forget-Me-Lots All | Sweetener | Ice | Filler | Crock Pot | Soothing Tea | Filler cannot be Monster Food , Meats , Fish , Egg , Dairy , Inedible or Vegetable .
-
-Forget-Me-Lots All | Birchnut | Twigs | Filler | Crock Pot | Beefalo Treats
-
-Forget-Me-Lots | × 1 | Mourning Glory | × 3 | Interface arrow right | Ghastly Experience | Wendy | Ghastly Experience (Skill)
-
-Dried Forget-Me-Lots | × 6 / 4 / 2 | Empty Bottle (DST) | Pearl's Tea Shop | Forget-Me-Lots Tea
+- Dried Forget-Me-Lots: dried on a Drying Rack from Forget-Me-Lots
+- Soothing Tea: Forget-Me-Lots (any kind) + Sweetener + Ice + 1 Filler, cooked in a Crock Pot. Filler cannot be Monster Food, Meats, Fish, Egg, Dairy, Inedible or Vegetable.
+- Beefalo Treats: Forget-Me-Lots (any kind) + Birchnut + Twig + 1 Filler, cooked in a Crock Pot.
+- Ghastly Experience: crafted from Forget-Me-Lots ×1, Mourning Glory ×3 (Wendy only; needs the Ghastly Experience skill)
+- Forget-Me-Lots Tea: bought at Pearl's Tea Shop with Dried Forget-Me-Lots ×6 (×4 once Pearl's Decoration Score is above 50, ×2 above 75), Empty Bottle (given back after all 10 uses of the tea)

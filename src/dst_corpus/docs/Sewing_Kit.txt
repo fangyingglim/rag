@@ -1,0 +1,54 @@
+Sewing Kit (Don't Starve Together)
+
+Sewing Kit
+Repairs degraded clothing.
+Durability: 5 uses
+Stack size: Does not stack
+Crafting ingredients: Log ×1, Silk ×8, Hound's Tooth ×2
+Crafting station needed: Alchemy Engine
+Crafting menu tabs: Tools, Clothing
+
+The Sewing Kit is an Item that allows the player to restore 5 Days of Durability per use on certain items, up to their maximum, lengthening the duration that they can be used. It requires an Alchemy Engine to prototype, and costs 8 Silk, 2 Hound's Tooth, and 1 Log to craft. The Sewing Kit has 5 uses.
+
+The Sewing Kit is used by selecting it in the inventory, then right-clicking on the item to be repaired. Items can be repaired while they are equipped, in the inventory, resting on the ground, or in a container. It should be noted that items do not lose durability while they are in an inventory or container, only when equipped.
+
+## Eligible Items
+
+The Sewing Kit may be used to repair the following items:
+
+Name: Rabbit Earmuffs; Durability Restored: 100%
+Name: Beefalo Hat; Durability Restored: 50%
+Name: Feather Hat; Durability Restored: 62.5%
+Name: Fashion Goggles; Durability Restored: 50%
+Name: Desert Goggles; Durability Restored: 50%
+Name: Winter Hat; Durability Restored: 50%
+Name: Tam o' Shanter; Durability Restored: 20%
+Name: Top Hat; Durability Restored: 62.5%
+Name: Dapper Vest; Durability Restored: 50%
+Name: Breezy Vest; Durability Restored: 33.3%
+Name: Puffy Vest; Durability Restored: 33.3%
+Name: Belt of Hunger; Durability Restored: 63%
+Name: Hibearnation Vest; Durability Restored: 71%
+Name: Umbrella; Durability Restored: 83%
+Name: Eyebrella; Durability Restored: 55.5%
+Name: Rain Hat; Durability Restored: 50%
+Name: Rain Coat; Durability Restored: 50%
+Name: Cat Cap; Durability Restored: 50%
+Name: Summer Frest; Durability Restored: 62.5%
+Name: Straw Hat; Durability Restored: 100%
+
+Name: Thermal Stone; Durability Restored: 100%
+Name: Bernie (Willow's); Durability Restored: 100%
+Name: Pinetree Pioneer Hat Walter; Durability Restored: 50%
+Name: Astroggles; Durability Restored: 100%
+Name: Chirpy Scarf; Durability Restored: 100%
+Name: Chirpy Cloak; Durability Restored: 100%
+Name: Chirpy Capelet; Durability Restored: 100%
+Name: Pirate's Bandana; Durability Restored: 83%
+Name: Captain's Tricorn; Durability Restored: 83%
+Name: Polly Roger's Hat; Durability Restored: 83%
+Name: Salty Dog's Hat; Durability Restored: 83%
+
+## Usage
+
+- Weaponized Warble: crafted from Sewing Kit, Papyrus, Feather Pencil (Wigfrid only)

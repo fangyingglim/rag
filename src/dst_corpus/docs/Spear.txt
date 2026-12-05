@@ -1,0 +1,22 @@
+Spear (Don't Starve Together)
+
+Spear
+Damage: 34
+Equip slot: hand
+Durability: 150 Uses
+Stack size: Does not stack
+Dropped by: Ornate Chest
+Crafting ingredients: Twigs ×2, Rope ×1, Flint ×1
+Crafting station needed: Science Machine
+Crafting menu tabs: Weapons
+
+The Spear is a Melee Weapon found in the Weapons Filter. It requires 1 Flint, 1 Rope, and 2 Twigs to craft and a Science Machine to prototype.
+
+The Spear's Durability allows for 150 hits, meaning each hit will reduce it by 0.66%.
+
+## Usage
+
+- Ice Staff: crafted at a Prestihatitator from Spear, Blue Gem
+- Fire Staff: crafted at a Shadow Manipulator from Spear, Nightmare Fuel ×2, Red Gem
+- Merm Flort-ifications: crafted at an Alchemy Engine from Spear ×2, Boards ×5, Tentacle Spots (Wurt only)
+- Fencing Sword: crafted at an Alchemy Engine from Spear ×1, Flint ×2

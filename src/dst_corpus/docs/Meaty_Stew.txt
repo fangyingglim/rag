@@ -1,0 +1,27 @@
+Meaty Stew (Don't Starve Together)
+
+Meaty Stew
+Restores: 150 Hunger, 12 Health, 5 Sanity
+It can be burned.
+Food type: Meat
+Spoils in: 10 Days
+Stack size: 40
+Food recipe: at least 3.0 Meats value + 1 Filler, cooked in a Crock Pot. Filler cannot be Inedibles.
+Cooktime: 15 sec
+
+Meaty Stew is a Crock Pot food item cooked by adding 3.0 units of Meats. It takes 15 seconds to cook. It is one of the most filling food items in the game, restoring an astounding 150 Hunger.
+
+Adding Twigs, Mandrakes, Tallbird Eggs, any sweeteners, or more than one Monster Meat will result in Kabobs, Mandrake Soup, Bacon and Eggs, Honey Ham, or Monster Lasagna respectively. Because of the high Meats value requirement and prohibition of multiple Monster Meat, at least 1 piece of normal Meat is required to cook Meaty Stew.
+
+Meaty Stew fills a stomach significantly more than its components alone. As such, it boasts an incredible ingredient-to-output efficiency, rivaling Meatballs made with ice whilst not requiring any filler. It will completely fill the belly of all characters, except for Wolfgang, Webber, Warly, Wortox, Wanda, and WX-78 (with either Gastrogain Circuit installed). To avoid wasting hunger value, it's best to hold off on eating Meaty Stew until a character is either starving, or about to (for instance, after sleeping).
+
+Meaty Stew ties with Cooked Mandrake, Fresh Fruit Crepes, and Tall Scotch Eggs as the most belly-filling food in the game. While it lacks the health boost of the latter two and the small sanity boost of crepes, it does not require any limited, unrenewable or exceptionally rare ingredients and can be depended on as a staple food source.
+
+## Examples
+
+- 1x Meat, 1x Monster Meat, 2x Morsel in Crock Pot
+- 2x Meat, 1x Monster Meat, 1x Carrot in Crock Pot
+- 1x Meat, 1x Leafy Meat, 1x Monster Meat, 1x Egg in Crock Pot
+- 3x Normal Meats, 1x Ice in Crock Pot
+- 1x Raw Fish, 1x Leafy Meat, 1x Monster Meat, 1x Kelp Frond in Crock Pot
+- 1x Monster Meat, 1x Leafy Meat, 2x Frog Legs in Crock Pot

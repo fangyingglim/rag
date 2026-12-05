@@ -1,0 +1,123 @@
+Spider (Don't Starve Together)
+
+Spider
+Health: 100
+Walking speed (units per second): 3
+Running speed (units per second): 5
+Diet: Meat, Horrible
+Sanity aura (sanity gained or lost per minute while standing near it): -25
+Drops: Monster Meat 50%, Silk 25%, Spider Gland 25%
+When haunted: Panics. Always drops a Spider Gland on death
+Damage: 20
+Attack period (seconds from one attack to the next): 3
+Attack range (in units; 1 unit is the width of a Wall): 3
+Ice Staff hits to freeze it: 2
+Sleep Darts to put it to sleep: 2
+Spoils in: 5 days
+Tool: can be trapped with a Trap (Only Common Trap)
+Dropped by: Tumbleweed (0.1%x3), Junk Pile (57.14%)
+Spawns From: Spider Den, Spider Queen
+
+Spiders are commonly found aggressive Monsters that live in Spider Dens. They can also be spawned from a Spider Queen. They are generally nocturnal; only coming out in daylight if their den is attacked, or if the webbing from their dens is stepped on. Spiders are generally found wandering alone, but will join together if one of them is attacked. When killed, all types of Spiders drop either one Monster Meat, a piece of Silk, or a Spider Gland.
+
+When playing as Webber, a spider can be tamed by feeding them any kind of meat; even Monster Meat. When tamed, it will attack any creature Webber attacks except Shadow Creatures. The spider can be dismissed if the Shoo Box is used. If the Webby Whistle is used, any spider in any tier den (even Spider Warriors) will emerge for a few seconds, then retreat back to their den. However, the Webby Whistle can also be used for pacifying tamed spiders, if they aggro on another player or monster, they'll come back to Webber. Any spider can be turned into another type of spider if Webber uses a Switcherdoodle on them.
+
+Spiders have a chance to spawn after picking Tumbleweeds.
+
+Webber can pick up Spiders directly into his inventory, without the need to catch them in a Trap.
+
+## Behavior
+
+If a survivor other than Webber steps on the Sticky Webbing around a Spider Den, it will prompt a number of Spiders (how many Spiders spawn and what type they are depends on the amount of Spiders left and the level of their den) to come out, roar, and investigate the spot of webbing. Attacking those Spiders while either party is on the webbing signals the entire cluster to the den's defense. If a player merely steps on a corner and runs far enough from the webbing, then the Spiders will go to that corner, give another roar, and then retreat from the sun. If the player spends some time on the Sticky Webbing, the Spiders will follow the player until they're killed, the Spiders die, or the player runs too far.
+
+At dusk, Spiders leave their dens and roam around. If left alone, they return to their dens at dawn. A Spider that's caught outside during the day (whether its den was destroyed or it's too far away) falls asleep. Spending a few seconds close to a sleeping Spider awakens it and causes it to attack, though it will go back to sleep if it's outrun. Spiders spawned by Spider Queens will not naturally sleep, and will instead simply stick nearby the Queen. If the Queen is killed, they will act like homeless spiders and sleep during the day as normal.
+
+Spiders that get too close to bright lights like Campfires usually get frightened and flee, unless they see food or they are targeting something.
+
+Spiders that see any kind of meat on the ground will attempt to eat it. Spiders are comfortable eating even their own Monster Meat and inedible Pig Skin. Unlike normal Pigs, Spiders are endlessly hungry and will easily eat an entire stack of Meat if allowed. Spiders ignore placed Traps even while in the middle of an attack, making them easy to bait into the Traps.
+
+## Hunting
+
+Spiders found wandering at Night can easily be killed with melee weapons. When hit, Spiders will be stunlocked and unable to attack for a few moments, during which time they can be hit again. After the first Spider is hit, other nearby Spiders will come to defend it. If they are far enough apart, each Spider can be quickly killed before the others are in range. If the Player is being chased by multiple Spiders close together, they can kite them. This involves striking a Spider and then running out of range before other Spiders can attack. Over time, each Spider will be hit multiple times and killed.
+
+At night, most Spiders will leave their Dens. Larger Dens, however, contain many Spiders (Tier 2 and 3 Dens spawn Spider Warriors), and only a few leave at a time. When one of these Spiders is killed, another Spider will emerge to take its place. Killing these Spiders as they leave will slowly empty the Den and allow it to be destroyed. Emptying a Den in this manner will also prevent the spawning of Spider Warriors, who will spawn if the Den is attacked before it is empty. Another way is to step on the webbing, which will cause some Spiders to emerge (just like during daytime), and then run away. The Spiders won't go back into the den if it's dusk or night. Doing so will not cause Warriors to spawn. If all Spiders are outside, the Player can easily destroy their Den because this will not aggro them.
+
+Wendy can use the Spiders' vulnerability to stunlock to her advantage with Abigail, as her attack is frequent and can hit more than 10 Spiders at once, allowing the Spiders to be killed swiftly and quickly with little to no damage to Abigail. It is best to attack the spiders at dusk or night, so as to ensure a greater number of available targets for Abigail.
+
+When Spiders fight with Pigs, they can eat the spoils of the battle (Meats and Pig Skins) very fast, so when trying to gather resources, the player has to be fast to get what the Pigs drop if they die to the Spiders.
+
+Spiders can also be caught in small animal Traps. When placed on the ground, Traps can be baited with any meat, even that which was gathered from their fellow Spiders, to lure in a Spider. Alternatively, Spiders can be led into unbaited traps once they start chasing, as they will not try to dodge them. One way the player can clear a Spider Den is to place several Traps, attack the Den to draw out all the Spiders within, and lead the Spiders (and Spider Warriors) into the traps.
+
+The player can also place a Lureplant by the Spider Den and surround it with walls except for the plant, and the Spiders will go to it from time to time. The Lureplant will pick up and eat the loot dropped by the Spiders, and the player must be wary not to let the plant digest it.
+
+Another way to farm Spiders requires the player to go into caves to get some Bunny Puffs. The player can use them to build Rabbit Hutches around a Den (at least 4). During dusk and night the Bunnymen and the Spiders will fight each other, with the Bunnies usually winning. The player then can gather all the materials at dawn. This is more advantageous than using Pigs since the Bunnymen will not eat the Monster Meat dropped by the Spiders.
+
+Below is the number of hits it takes with each weapon to kill a Spider when playing with characters with a default damage modifier. The Weather Pain, Brightshade Staff, and Bee Mine are not included due to their random natures. This table does not take into account the damage bonus gained from characters with a lunar or shadow affinity. It also does not take into account the 40% damage bonus Wendy gets from attacking the same mob as Abigail, Wanda's damage bonus with Shadow weapons (except for the Alarming Clock, which does accurately reflect that bonus), or Wolfgang's damage multiplier when he isn't mighty.
+
+Hits to kill a Spider with each weapon (default damage; a character's own weapon uses that character's damage):
+- Brightshade Bomb: 1
+- Gunpowder: 1
+- Alarming Clock (Wanda): 1 (Old), 2 (Middle age), 2 (Young), 4 (Out of fuel)
+- Charged Elding Spear (Wigfrid): 1 (1 if the target is wet)
+- Pure Horror Rounds (Walter): 1 (1 with Void Cowl)
+- Brightshade Sword: 2 (2 with Brightshade Helm)
+- Howlitzer: 2
+- Blow Dart: 1
+- Electric Dart: 2 (1 if the target is wet)
+- Gloomerang: 2 - 10 (2 - 7 with Void Cowl)
+- Dark Sword, Glass Cutter: 2
+- Knabsack (Wortox): 2 - 8
+- Houndius Shootius: 2
+- Tooth Trap, Anenemy: 2
+- Elding Spear: 2 (2 if the target is wet) (note: The uncharged Elding Spear's damage is character-dependent)
+- Thulecite Club, Seedshell: 2
+- Kablooies (Walter): 2 (note: The number for Kablooies does not take into account their explosions, so fewer Kablooies might be needed than this table says)
+- Ham Bat: 2 - 4
+- Dread Pebbles (Walter): 2 (2 with Void Cowl)
+- Battle Rönd (Wigfrid): 2
+
+Hits to kill a Spider with each weapon (default damage; a character's own weapon uses that character's damage):
+- Tentacle Spike, Shield of Terror, Battle Paddle, Cursed Rounds, Marbles, Rabbit King Cudgel: 2
+- Strident Trident: 2 (Melee on land), 2 (Melee on ocean), 2 (spell)
+- Moonshots (Walter): 2 (Direct hit), 3 (AoE)
+- Slurtle Slime: 2
+- Morning Star: 3 (2 if the target is wet)
+- Shockscrap Shots (Walter): 3 (2 if the target is wet)
+- Bat Bat, Battle Spear: 3
+- Gembell, Firebell, Icebell (Wolfgang): 2 (When thrown)
+- Bramble Trap: 3
+- Spear: 3
+- Gold Rounds (Walter): 3
+- Marbell (Wolfgang): 2 (When thrown)
+- Boomerang, Tail o' Three Cats, Bull Kelp Stalk, Cutless: 4
+- Golden Dumbbell (Wolfgang): 2 (When thrown)
+- Stinger Zingers (Walter): 4 (Direct hit), 6 (AoE)
+- Slow-Down Rounds, Pebbles (Walter): 6
+- Dumbbell, Thermbell (Wolfgang): 3 (When thrown)
+
+It takes 2 blasts with an Ice Staff to freeze Spider, and 2 Sleep Darts to put it to sleep.
+
+## Usage & Farming
+
+Although they are a dangerous foe early on and a constant nuisance during the late game, Spiders have many uses. Firstly, they are a renewable source of Spider Glands, which are an important ingredient for healing items, and Monster Meat, which can be used as a filler ingredient in Crock Pot recipes. They are also the main source of Silk in the game other than from shaving Webber's beard. All of these things make them a good candidate for farming, which can be done fairly easily. Simply planting one or two dens inside a space enclosed with walls will usually be sufficient to contain them, as they will not often attempt to break down the walls, and will usually not succeed in doing so before night falls if they do. Once an enclosure has been established, the player has several methods of killing them. Building a spider enclosure around a Tentacle is also a good idea, as the Spiders will instantly aggro on it as soon as they emerge from their Den, will send wave after wave against it to little or no effect, and will not prioritize eating drops from slain Spiders over attacking the Tentacle. However, the player should beware of the Tentacle when picking up the drops.
+
+The player must take care not to leave the Den unattended for too long, or it may eventually spawn a Spider Queen, a somewhat dangerous foe who can potentially destroy a small base.
+
+In addition, if playing as Webber, Spiders can become valuable allies, especially when Spider Warriors are present, as they will attack both monsters and wild animals due to their high aggression, even without being bribed. A usual tactic is to gather an angry mass of foes and then lead them back to the Spiders, allowing the two sides to destroy each other. The player needs to be careful of being hit by either party, and should not forget to collect all the drops, or the Spiders will eat them. Building a base close to one or more Spider Dens also offers some insurance from Batilisk and Hound attacks.
+
+- Monster Meat, Silk or Spider Gland: dropped when a Spider is killed, either on the ground or by murdering one held in the inventory
+- Spider Warrior: made by feeding a Warrior Switcherdoodle to a Spider (only Webber can craft Switcherdoodles; any player can feed one)
+- Dangling Depth Dweller: made by feeding a Dangler Switcherdoodle to a Spider (only Webber can craft Switcherdoodles; any player can feed one)
+- Cave Spider: made by feeding a Cave Switcherdoodle to a Spider (only Webber can craft Switcherdoodles; any player can feed one)
+- Spitter: made by feeding a Spitter Switcherdoodle to a Spider (only Webber can craft Switcherdoodles; any player can feed one)
+- Shattered Spider: made by feeding a Shatter Switcherdoodle to a Spider (only Webber can craft Switcherdoodles; any player can feed one)
+- Nurse Spider: made by feeding a Nurse Switcherdoodle to a Spider (only Webber can craft Switcherdoodles; any player can feed one)
+- Sea Strider: made by feeding a Strider Switcherdoodle to a Spider (only Webber can craft Switcherdoodles; any player can feed one)
+
+## Shadow Rift Content
+
+This content is available only after activating the Shadow Rift. While in Acid Rain it will deal 50% more damage, move 15% faster, and take 25% less damage. Its breath is visible while these effects are active.
+
+## Tips
+
+- At night, a Spider that gets close to a player's wall may attack it. The Spider will generally keep attacking the wall until either the arrival of dawn, it breaks through the wall, or the Spider is killed.

@@ -1,5 +1,5 @@
 {
-  "source": "Exported from the 'DST RAG Eval Questions' Sheet (revision 23), plus evidence phrases checked against the 522-chunk corpus",
+  "source": "Exported from the 'DST RAG Eval Questions' Sheet (revision 23), plus evidence phrases checked against the 488-chunk corpus (2026-12-05 rebuild)",
   "questions": [
     {
       "id": "S1",
@@ -23,8 +23,11 @@
       "gold_status": "verified",
       "evidence": [
         [
-          "Dusk , Night and Caves; Sanity (/min): -5"
+          "Dusk, Night and Caves; Sanity (/min): -5"
         ]
+      ],
+      "key_facts": [
+        "You lose 5 sanity per minute at dusk, at night, and in caves"
       ]
     },
     {
@@ -41,6 +44,9 @@
         [
           "attack the player when their sanity is below 15%"
         ]
+      ],
+      "key_facts": [
+        "Shadow creatures attack when sanity is below 15%"
       ]
     },
     {
@@ -50,7 +56,7 @@
       "group": "Sanity",
       "expected_files": [
         "Shadow_Creature.txt",
-        "Nightmare_Fuel__DST.txt"
+        "Nightmare_Fuel.txt"
       ],
       "gold_status": "verified",
       "evidence": [
@@ -71,14 +77,28 @@
         "Dishes.txt"
       ],
       "gold_status": "verified",
-     "evidence": [
-        ["Dish: Ice Cream;"],
-        ["Dish: Jelly Salad;"],
-        ["Dish: Lobster Dinner;"],
-        ["Dish: Banana Pop; DLC: Don't Starve Together icon"],
-        ["Dish: Banana Shake;"],
-        ["Dish: Salsa Fresca;"],
-        ["Dish: Vegetable Stinger;"]
+      "evidence": [
+        [
+          "Dish: Ice Cream;"
+        ],
+        [
+          "Dish: Jelly Salad;"
+        ],
+        [
+          "Dish: Lobster Dinner;"
+        ],
+        [
+          "Dish: Banana Pop;"
+        ],
+        [
+          "Dish: Banana Shake;"
+        ],
+        [
+          "Dish: Salsa Fresca;"
+        ],
+        [
+          "Dish: Vegetable Stinger;"
+        ]
       ]
     },
     {
@@ -87,9 +107,9 @@
       "type": "multi-page",
       "group": "Sanity",
       "expected_files": [
-        "Wigfrid__Dont_Starve_Together.txt",
-        "Taffy__DST.txt",
-        "Meat__DST.txt",
+        "Wigfrid.txt",
+        "Taffy.txt",
+        "Meat.txt",
         "Dishes.txt"
       ],
       "gold_status": "verified",
@@ -99,15 +119,21 @@
           "classified as \"goodies\""
         ],
         [
-          "Health: -3 0 ( Wanda ); Sanity Restored: 15",
+          "Restores: 25 Hunger (40 for Wanda), -3 Health (0 for Wanda), 15 Sanity",
           "Dish: Taffy;"
         ],
         [
-          "Hunger: 25; Health: 20; Sanity Restored: 15"
+          "Restores: 25 Hunger, 20 Health, 15 Sanity"
         ],
         [
-          "Hunger: 25; Health: 3; Sanity Restored: 0"
+          "Restores: 25 Hunger, 3 Health, 0 Sanity"
         ]
+      ],
+      "key_facts": [
+        "Wigfrid can only eat Meat and Goodies, so she can eat all three",
+        "Taffy restores 15 sanity",
+        "Jerky restores 15 sanity",
+        "Cooked Meat restores 0 sanity"
       ]
     },
     {
@@ -116,7 +142,7 @@
       "type": "exact",
       "group": "Sanity",
       "expected_files": [
-        "Wigfrid__Dont_Starve_Together.txt"
+        "Wigfrid.txt"
       ],
       "gold_status": "verified",
       "evidence": [
@@ -131,8 +157,8 @@
       "type": "how-to",
       "group": "Food",
       "expected_files": [
-        "Food__DST.txt",
-        "Guides__Getting_Started_Guide.txt"
+        "Food.txt",
+        "Guides-Getting_Started_Guide.txt"
       ],
       "gold_status": "hand-graded",
       "evidence": []
@@ -143,7 +169,7 @@
       "type": "exact",
       "group": "Food",
       "expected_files": [
-        "Food__DST.txt"
+        "Food.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -161,19 +187,31 @@
       "type": "multi-page",
       "group": "Food",
       "expected_files": [
-        "Ice_Box__DST.txt",
+        "Ice_Box.txt",
         "Dishes.txt",
-        "Meatballs__DST.txt",
-        "Pierogi__DST.txt",
-        "Meaty_Stew__DST.txt",
-        "Food__DST.txt"
+        "Meatballs.txt",
+        "Pierogi.txt",
+        "Meaty_Stew.txt",
+        "Food.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
-        ["Perishables will only receive 50% of spoilage rate", "Container: Ice Box"],
-        ["Dish: Pierogi;", "Hunger: 37.5; Health: 40; Sanity Restored: 5"],
-        ["Dish: Meatballs;", "Hunger: 62.5; Health: 3; Sanity Restored: 5"],
-        ["Dish: Meaty Stew;", "Hunger: 150; Health: 12; Sanity Restored: 5"]
+        [
+          "Perishables will only receive 50% of spoilage rate",
+          "Container: Ice Box"
+        ],
+        [
+          "Dish: Pierogi;",
+          "Restores: 37.5 Hunger, 40 Health, 5 Sanity"
+        ],
+        [
+          "Dish: Meatballs;",
+          "Restores: 62.5 Hunger, 3 Health, 5 Sanity"
+        ],
+        [
+          "Dish: Meaty Stew;",
+          "Restores: 150 Hunger, 12 Health, 5 Sanity"
+        ]
       ]
     },
     {
@@ -182,7 +220,7 @@
       "type": "exact",
       "group": "Food",
       "expected_files": [
-        "Tent__DST.txt"
+        "Tent.txt"
       ],
       "gold_status": "verified",
       "evidence": [
@@ -201,8 +239,8 @@
       "group": "Seasons",
       "expected_files": [
         "Freezing.txt",
-        "Puffy_Vest__DST.txt",
-        "Beefalo_Hat__DST.txt"
+        "Puffy_Vest.txt",
+        "Beefalo_Hat.txt"
       ],
       "gold_status": "verified",
       "evidence": [
@@ -221,7 +259,7 @@
       "type": "exact",
       "group": "Seasons",
       "expected_files": [
-        "Seasons__DST.txt"
+        "Seasons.txt"
       ],
       "gold_status": "verified",
       "evidence": [
@@ -239,7 +277,7 @@
       "type": "multi-page",
       "group": "Seasons",
       "expected_files": [
-        "Seasons__DST.txt"
+        "Seasons.txt"
       ],
       "gold_status": "verified",
       "evidence": [
@@ -254,14 +292,14 @@
       "type": "multi-page",
       "group": "Seasons",
       "expected_files": [
-        "Thermal_Stone__DST.txt",
-        "Puffy_Vest__DST.txt",
-        "Beefalo_Hat__DST.txt"
+        "Thermal_Stone.txt",
+        "Puffy_Vest.txt",
+        "Beefalo_Hat.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "Stack: Does not stack\nIngredient1: Rocks ×10"
+          "Stack size: Does not stack\nCrafting ingredients: Rocks ×10"
         ],
         [
           "insulation factor of 240",
@@ -275,7 +313,7 @@
       "type": "exact",
       "group": "Beefalo",
       "expected_files": [
-        "Beefalo__DST.txt"
+        "Beefalo.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -295,13 +333,13 @@
       "expected_files": [
         "Beefalo_Treats.txt",
         "Forget-Me-Lots.txt",
-        "Birchnut__DST.txt"
+        "Birchnut.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "Food recipe: Inedible x1 Forget-Me-Lots x1 Birchnuts x1",
-          "Inedibles , Birchnut seed and Forget-Me-Lots"
+          "Food recipe: Inedible + Forget-Me-Lots (any kind) + Birchnut",
+          "Inedibles, Birchnut seed and Forget-Me-Lots"
         ],
         [
           "harvested from a Forget-Me-Lots Plant",
@@ -310,6 +348,13 @@
         [
           "Dropped by: Birchnut Tree"
         ]
+      ],
+      "key_facts": [
+        "Beefalo Treats are cooked in a Crock Pot",
+        "The recipe is 1 Inedible, 1 Forget-Me-Lots, 1 Birchnut and 1 Filler",
+        "Inedibles are items like Twigs",
+        "Forget-Me-Lots are harvested from a Forget-Me-Lots Plant",
+        "Birchnuts are dropped by Birchnut Trees"
       ]
     },
     {
@@ -318,7 +363,7 @@
       "type": "exact",
       "group": "Beefalo",
       "expected_files": [
-        "Beefalo__DST.txt"
+        "Beefalo.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -333,7 +378,7 @@
       "type": "exact",
       "group": "Characters",
       "expected_files": [
-        "Wigfrid__Dont_Starve_Together.txt"
+        "Wigfrid.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -352,8 +397,8 @@
       "type": "how-to",
       "group": "Characters",
       "expected_files": [
-        "Characters__DST.txt",
-        "Guides__Getting_Started_Guide.txt"
+        "Characters.txt",
+        "Guides-Getting_Started_Guide.txt"
       ],
       "gold_status": "hand-graded",
       "evidence": []
@@ -364,12 +409,12 @@
       "type": "multi-page",
       "group": "Characters",
       "expected_files": [
-        "Wilson__Dont_Starve_Together.txt",
-        "Willow__Dont_Starve_Together.txt",
-        "Wolfgang__Dont_Starve_Together.txt",
-        "Wendy__Dont_Starve_Together.txt",
-        "Wickerbottom__Dont_Starve_Together.txt",
-        "Wigfrid__Dont_Starve_Together.txt"
+        "Wilson.txt",
+        "Willow.txt",
+        "Wolfgang.txt",
+        "Wendy.txt",
+        "Wickerbottom.txt",
+        "Wigfrid.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -399,9 +444,9 @@
       "type": "multi-page",
       "group": "Characters",
       "expected_files": [
-        "Wigfrid__Dont_Starve_Together.txt",
-        "Wendy__Dont_Starve_Together.txt",
-        "Wilson__Dont_Starve_Together.txt"
+        "Wigfrid.txt",
+        "Wendy.txt",
+        "Wilson.txt"
       ],
       "gold_status": "verified",
       "evidence": [
@@ -505,7 +550,7 @@
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "Delay: 160 seconds; Items: Rocks"
+          "- Rocks, Egg, Second-hand Dentures, Bent Spork, Air Unfreshener, Leaky Teacup, Shoe Horn, Collected Dust: each delays the next disturbance by 160 seconds"
         ],
         [
           "frozen, warm, or hot Thermal Stone enrages it"
@@ -518,13 +563,13 @@
       "type": "exact",
       "group": "Bosses & mobs",
       "expected_files": [
-        "Spider_Queen__DST.txt",
-        "Spider_Den__DST.txt"
+        "Spider_Queen.txt",
+        "Spider_Den.txt"
       ],
       "gold_status": "verified",
       "evidence": [
         [
-          "Drops: Monster Meat ×4 Silk ×4 Spider Eggs"
+          "Drops: Monster Meat ×4, Silk ×4, Spider Eggs ×1"
         ],
         [
           "A Spider Den has 3 growth stages"
@@ -537,7 +582,7 @@
       "type": "open-ended",
       "group": "Bosses & mobs",
       "expected_files": [
-        "Spider__DST.txt"
+        "Spider.txt"
       ],
       "gold_status": "hand-graded",
       "evidence": []
@@ -548,7 +593,7 @@
       "type": "exact",
       "group": "Bosses & mobs",
       "expected_files": [
-        "Tentacle__DST.txt"
+        "Tentacle.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -563,7 +608,7 @@
       "type": "exact",
       "group": "Bosses & mobs",
       "expected_files": [
-        "Tallbird__DST.txt"
+        "Tallbird.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -581,7 +626,7 @@
       "type": "exact",
       "group": "Bosses & mobs",
       "expected_files": [
-        "Deerclops__DST.txt"
+        "Deerclops.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -597,7 +642,7 @@
       "group": "Bosses & mobs",
       "expected_files": [
         "Bee_Queen.txt",
-        "Bearger__DST.txt"
+        "Bearger.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -615,8 +660,8 @@
       "type": "exact",
       "group": "Gear",
       "expected_files": [
-        "Battle_Spear__DST.txt",
-        "Wigfrid__Dont_Starve_Together.txt"
+        "Battle_Spear.txt",
+        "Wigfrid.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -636,7 +681,7 @@
       "type": "exact",
       "group": "Gear",
       "expected_files": [
-        "Battle_Helm__DST.txt"
+        "Battle_Helm.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -654,7 +699,7 @@
       "type": "exact",
       "group": "Gear",
       "expected_files": [
-        "Ham_Bat__DST.txt"
+        "Ham_Bat.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -672,10 +717,10 @@
       "type": "multi-page",
       "group": "Gear",
       "expected_files": [
-        "Battle_Spear__DST.txt",
-        "Ham_Bat__DST.txt",
-        "Spear__DST.txt",
-        "Wigfrid__Dont_Starve_Together.txt"
+        "Battle_Spear.txt",
+        "Ham_Bat.txt",
+        "Spear.txt",
+        "Wigfrid.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -687,7 +732,7 @@
           "highest damage is 59.5"
         ],
         [
-          "\"Use the pointy end.\"\nDamage: 34"
+          "Spear\nDamage: 34"
         ]
       ]
     },
@@ -697,8 +742,8 @@
       "type": "multi-page",
       "group": "Gear",
       "expected_files": [
-        "Gold_Nugget__DST.txt",
-        "Pig_King__DST.txt"
+        "Gold_Nugget.txt",
+        "Pig_King.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -716,8 +761,8 @@
       "type": "multi-page",
       "group": "Gear",
       "expected_files": [
-        "Pig__DST.txt",
-        "Pig_House__DST.txt"
+        "Pig.txt",
+        "Pig_House.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -735,7 +780,7 @@
       "type": "exact",
       "group": "Gear",
       "expected_files": [
-        "Sewing_Kit__DST.txt"
+        "Sewing_Kit.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -750,15 +795,15 @@
       "type": "exact",
       "group": "Cooking",
       "expected_files": [
-        "Meat__DST.txt"
+        "Meat.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "Hunger: 25; Health: 1; Sanity Restored: -10"
+          "Restores: 25 Hunger, 1 Health, -10 Sanity"
         ],
         [
-          "Hunger: 25; Health: 3; Sanity Restored: 0"
+          "Restores: 25 Hunger, 3 Health, 0 Sanity"
         ]
       ]
     },
@@ -769,18 +814,18 @@
       "group": "Cooking",
       "expected_files": [
         "Dishes.txt",
-        "Meatballs__DST.txt",
-        "Meaty_Stew__DST.txt"
+        "Meatballs.txt",
+        "Meaty_Stew.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
         [
           "Dish: Meatballs;",
-          "Food recipe: Meats x0.25 Filler x3"
+          "Food recipe: at least 0.25 Meats value + 3 Filler"
         ],
         [
           "Dish: Meaty Stew;",
-          "Food recipe: Meats x3.0 Filler x1"
+          "Food recipe: at least 3.0 Meats value + 1 Filler"
         ]
       ]
     },
@@ -790,9 +835,9 @@
       "type": "multi-page",
       "group": "Cooking",
       "expected_files": [
-        "Wigfrid__Dont_Starve_Together.txt",
-        "Pierogi__DST.txt",
-        "Taffy__DST.txt"
+        "Wigfrid.txt",
+        "Pierogi.txt",
+        "Taffy.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -814,29 +859,29 @@
       "type": "multi-page",
       "group": "Cooking",
       "expected_files": [
-        "Meatballs__DST.txt",
-        "Meaty_Stew__DST.txt",
-        "Pierogi__DST.txt",
-        "Taffy__DST.txt",
+        "Meatballs.txt",
+        "Meaty_Stew.txt",
+        "Pierogi.txt",
+        "Taffy.txt",
         "Dishes.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
         [
           "Dish: Meatballs;",
-          "Hunger: 62.5; Health: 3; Sanity Restored: 5"
+          "Restores: 62.5 Hunger, 3 Health, 5 Sanity"
         ],
         [
           "Dish: Meaty Stew;",
-          "Hunger: 150; Health: 12; Sanity Restored: 5"
+          "Restores: 150 Hunger, 12 Health, 5 Sanity"
         ],
         [
           "Dish: Pierogi;",
-          "Hunger: 37.5; Health: 40; Sanity Restored: 5"
+          "Restores: 37.5 Hunger, 40 Health, 5 Sanity"
         ],
         [
           "Dish: Taffy;",
-          "Health: -3 0 ( Wanda ); Sanity Restored: 15"
+          "Restores: 25 Hunger (40 for Wanda), -3 Health (0 for Wanda), 15 Sanity"
         ]
       ]
     },
@@ -846,24 +891,24 @@
       "type": "multi-page",
       "group": "Cooking",
       "expected_files": [
-        "Pierogi__DST.txt",
-        "Meatballs__DST.txt",
-        "Meaty_Stew__DST.txt",
+        "Pierogi.txt",
+        "Meatballs.txt",
+        "Meaty_Stew.txt",
         "Dishes.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
         [
           "Dish: Pierogi;",
-          "Hunger: 37.5; Health: 40; Sanity Restored: 5"
+          "Restores: 37.5 Hunger, 40 Health, 5 Sanity"
         ],
         [
           "Dish: Meatballs;",
-          "Hunger: 62.5; Health: 3; Sanity Restored: 5"
+          "Restores: 62.5 Hunger, 3 Health, 5 Sanity"
         ],
         [
           "Dish: Meaty Stew;",
-          "Hunger: 150; Health: 12; Sanity Restored: 5"
+          "Restores: 150 Hunger, 12 Health, 5 Sanity"
         ]
       ]
     },
@@ -888,7 +933,7 @@
       "type": "exact",
       "group": "Cooking",
       "expected_files": [
-        "Powdercake__DST.txt"
+        "Powdercake.txt"
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -906,7 +951,7 @@
       "type": "open-ended",
       "group": "Open-ended",
       "expected_files": [
-        "Guides__Getting_Started_Guide.txt"
+        "Guides-Getting_Started_Guide.txt"
       ],
       "gold_status": "hand-graded",
       "evidence": []
@@ -917,7 +962,7 @@
       "type": "open-ended",
       "group": "Open-ended",
       "expected_files": [
-        "Guides__Getting_Started_Guide.txt"
+        "Guides-Getting_Started_Guide.txt"
       ],
       "gold_status": "hand-graded",
       "evidence": []
@@ -928,8 +973,8 @@
       "type": "open-ended",
       "group": "Open-ended",
       "expected_files": [
-        "Seasons__DST.txt",
-        "Guides__Getting_Started_Guide.txt"
+        "Seasons.txt",
+        "Guides-Getting_Started_Guide.txt"
       ],
       "gold_status": "hand-graded",
       "evidence": []
@@ -940,8 +985,7 @@
       "type": "open-ended",
       "group": "Open-ended",
       "expected_files": [
-        "Deerclops__DST.txt",
-        "Guides__Combatting_Bosses.txt"
+        "Deerclops.txt"
       ],
       "gold_status": "hand-graded",
       "evidence": []
@@ -953,7 +997,8 @@
       "group": "Declines",
       "expected_files": [],
       "gold_status": "decline",
-      "evidence": []
+      "evidence": [],
+      "key_facts": []
     },
     {
       "id": "D2",
@@ -984,7 +1029,7 @@
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "Dish: Bisque; DLC: Shipwrecked icon"
+          "Dish: Lobster Bisque;"
         ]
       ]
     },
@@ -998,9 +1043,6 @@
       ],
       "gold_status": "corpus-checked",
       "evidence": [
-        [
-          "Dish: Wobster Dinner;"
-        ],
         [
           "Dish: Lobster Dinner;"
         ]

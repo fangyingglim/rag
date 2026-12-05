@@ -21,8 +21,6 @@ __pycache__/
 
 .vscode
 
-
-
 # synthetic corupus stuff
 synthetic_corpus/
 results-brightloop/
@@ -36,3 +34,6 @@ src/eval/cached_decompositions.json
 handover.md
 ideas.md
 rag.md
+
+# raw wiki API responses (~400 KB a page; rebuild with fetch_dst_wiki.py --refresh)
+src/dst_corpus/raw/

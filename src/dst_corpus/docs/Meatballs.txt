@@ -1,0 +1,25 @@
+Meatballs (Don't Starve Together)
+
+Meatballs
+Restores: 62.5 Hunger, 3 Health, 5 Sanity
+It can be burned.
+Food type: Meat
+Spoils in: 10 Days
+Stack size: 40
+Food recipe: at least 0.25 Meats value + 3 Filler, cooked in a Crock Pot. Filler cannot be Inedibles.
+Cooktime: 15 sec
+
+Meatballs is a Meat Food item cooked in the Crock Pot by combining any Meats and fillers excluding Inedibles. However, adding 3.0 units of Meats will result in Meaty Stew instead. It takes 15 seconds to cook.
+
+Adding 2 or more Monster Foods will result in Monster Lasagna, unless Twigs are also added, which will then result in Wet Goop. Adding Honey will result in Honey Nuggets or Honey Ham. Adding a Mandrake will result in Mandrake Soup. Adding Eggplant and another Vegetable will result in Stuffed Eggplant. Using less than 1.0 units of Meats and using at least two Ice as fillers will result in Bunny Stew. Using Frog Legs as the main ingredient with vegetables as filler will result in Froggle Bunwich.
+
+Meatballs are a decent starter recipe for Hunger, especially when only working with monster meat. There are better alternatives, such as Meaty Stew, Honey Ham, Bacon and Eggs, that provide more Health and Hunger gain, or longer spoilage time. Attention should be paid to the ingredients used as depending on the recipe, meatballs may provide little to no hunger over their components (e.g. 1 Meat and 3 Carrots will provide no additional hunger).
+
+## Examples
+
+- 1x Monster Meat, 3x Red Cap in Crock Pot (tip: A recipe for Meatballs that extracts a lot of useful hunger value out of harmful ingredients)
+- 1x Morsel, 3x Berry in Crock Pot
+- 4x Morsels in Crock Pot
+- 1x Meat, 3x Kelp Fronds in Crock Pot
+- 1x Leafy Meat, 1x Berry, 1x Carrot, 1x Ice in Crock Pot
+- 1x Meat, 3x Ice in Crock Pot (note: Creates Bunny Stew if Meats value is less than 1.0)

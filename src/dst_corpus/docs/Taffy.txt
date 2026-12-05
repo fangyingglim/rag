@@ -1,0 +1,34 @@
+Taffy (Don't Starve Together)
+
+Taffy
+Restores: 25 Hunger (40 for Wanda), -3 Health (0 for Wanda), 15 Sanity
+It can be burned.
+Food type: Goodies
+Spoils in: 15 Days
+Stack size: 40
+Food recipe: at least 3.0 Sweetener value + 1 Filler, cooked in a Crock Pot. Filler cannot be Meats.
+Cooktime: 40 sec
+
+Taffy is a Crock Pot food item made by adding 3.0 units of Sweetener. It takes 40 seconds to cook.
+
+Adding any Meats will result in Honey Nuggets, unless 3 Honeycombs are used, which will then result in Meatballs. Adding 1 Pumpkin may result in Pumpkin Cookies.
+
+In Don't Starve Together, Taffy's food type is labelled under "Goodies", thus Wigfrid can eat it. It is also Wanda's favorite food and will restore an extra 15 Hunger and not incur a Health penalty when consumed.
+
+## Examples
+
+- 3x Honey, 1x Twig in Crock Pot (tip: A recipe for taffy that extenuates as much hunger value as possible)
+- 4x Honey in Crock Pot
+- 3x Honeycomb, 1x Berry in Crock Pot
+- 3x Sweetener, 1x Mandrake in Crock Pot (note: 50% chance to result in Mandrake Soup)
+- 3x Sweetener, 1x Pumpkin in Crock Pot (note: 50% chance to result in Pumpkin Cookies)
+- 3x Honey, 1x Ice in Crock Pot
+- 1x Royal Jelly, 3x Twigs in Crock Pot (note: Wanda benefits from cooking Royal Jelly into Taffy, as she doesn't benefit from Jellybeans' health regeneration, and restores an extra 15 Hunger from her favorite food. However, Jellybeans' regeneration is far superior for other survivors)
+
+## Usage
+
+- Glomglom: crafted at a Rock Den from Taffy, Glommer's Goop
+
+## Tips
+
+- For players who have a reliable source of Honey, Taffy can be a viable method for boosting Sanity, as the Health penalty from it can be negated by eating a Honey. With 4 Honey and 1 Twig, the player can restore a total of 0 Health, 34 Hunger, and 15 Sanity in this way.

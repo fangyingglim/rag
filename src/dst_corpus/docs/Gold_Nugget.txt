@@ -1,0 +1,97 @@
+Gold Nugget (Don't Starve Together)
+
+Gold Nugget
+Restores: 2 Hunger, 10 Health, 0 Sanity
+Food type: Elemental (non-survivor food)
+Stack size: 20
+Dropped by: Gold Vein, Stalagmite, StalagmiteTall, Burrow, Pirate Stash, Pig King, King of the Merms, Dragonfly ×4-8, Loot Stash
+Description: Transmute Nitre into Gold Nuggets.
+Crafting ingredients: Nitre ×3 (Wilson only)
+Crafting menu tabs: Wilson
+Skill: Transmute Ore II (for Wilson).
+
+A Gold Nugget is a mineral that is a required item for many Crafting recipes.
+
+Gold Nuggets can be found by mining Boulders (with gold veins on their side) or Stalagmites (found only in Caves). They can be found lying on the ground in Graveyards or Rocky biomes, and fall from the ceiling in Caves during Earthquakes. The Pig King will also exchange Gold Nuggets for certain items. They can be crafted by Wilson using Nitre if he has the "Transmute Ore II" skill unlocked. As some of the aforementioned items exchangeable for Gold Nuggets are renewable, this makes it a fully-renewable resource. Gold can also be farmable using Boulderbough.
+
+Like most other minerals, Gold Nuggets can be eaten by Slurtles and Snurtles, and Slurtles will attack a player carrying it if there aren't any other minerals in the immediate area.
+
+## Usage
+
+- Luxury Axe: crafted at an Alchemy Engine from Gold Nugget ×2, Twigs ×4
+- Opulent Pickaxe: crafted at an Alchemy Engine from Gold Nugget ×2, Twigs ×4
+- Regal Shovel: crafted at an Alchemy Engine from Gold Nugget ×2, Twigs ×4
+- Snazzy Pitchfork: crafted at an Alchemy Engine from Gold Nugget ×2, Twigs ×4
+- Saddle: crafted at an Alchemy Engine from Gold Nugget ×4, Pig Skin ×4, Beefalo Wool ×4
+- Brush: crafted at an Alchemy Engine from Gold Nugget ×2, Walrus Tusk, Steel Wool
+- Science Machine: crafted from Gold Nugget, Log ×4, Rocks ×4
+- Thermal Measurer: crafted at a Science Machine from Gold Nugget ×2, Boards ×2
+- Rainometer: crafted at a Science Machine from Gold Nugget ×2, Boards ×2, Rope ×2
+- Miner Hat: crafted at an Alchemy Engine from Gold Nugget, Straw Hat, Fireflies
+- Walking Cane: crafted at an Alchemy Engine from Gold Nugget ×2, Walrus Tusk, Twigs ×4
+- Birdcage: crafted at an Alchemy Engine from Gold Nugget ×6, Papyrus ×2, Seeds ×2
+- Chilled Amulet: crafted at a Prestihatitator from Gold Nugget ×3, Blue Gem
+- Night Light: crafted at a Prestihatitator from Gold Nugget ×4, Nightmare Fuel ×2, Red Gem
+- Life Giving Amulet: crafted at a Prestihatitator from Gold Nugget ×3, Nightmare Fuel ×2, Red Gem
+- Nightmare Amulet: crafted at a Shadow Manipulator from Gold Nugget ×6, Nightmare Fuel ×4, Purple Gem ×1
+- Telelocator Focus: crafted at a Shadow Manipulator from Gold Nugget ×8, Living Log ×4, Nightmare Fuel ×4
+- Lightning Rod: crafted at a Science Machine from Gold Nugget ×4, Cut Stone
+- Electrical Doodad: crafted at a Science Machine from Gold Nugget ×2, Cut Stone
+
+- Ice Box: crafted at an Alchemy Engine from Gold Nugget ×2, Gears, Cut Stone
+- Scaled Chest: crafted at an Alchemy Engine from Gold Nugget ×10, Boards ×4, Scales
+- Pocket Scale: crafted at a Science Machine from Gold Nugget ×1, Cut Stone ×1, Log ×1
+- Compass: crafted from Gold Nugget, Flint
+- Electric Dart: crafted at a Science Machine from Gold Nugget, Cut Reeds ×2, Saffron Feather
+- Lightning Conductor: crafted at a Think Tank from Gold Nugget ×5
+- Fashion Goggles: crafted at a Science Machine from Gold Nugget, Pig Skin
+- Splendid Garden Hoe: crafted at an Alchemy Engine from Gold Nugget ×2, Twigs ×4
+- Beefalo Bell: crafted at a Science Machine from Gold Nugget ×3, Flint ×1
+- Gold Flooring ×4: crafted after learning its Blueprint, from Gold Nugget ×1, Rocks ×1
+- Art?: crafted at a Sawhorse from Gold Nugget ×1, Rocks ×1, Flint ×1, Twigs ×1
+- Pleasant Portrait: crafted at a Sawhorse from Gold Nugget ×1, Twigs ×2, Log ×2, Feather Pencil ×1
+- Gramophone: crafted at an Alchemy Engine from Gold Nugget ×3, Electrical Doodad ×2, Gears ×1
+- Willow's Lighter: crafted from Gold Nugget, Rope, Petals ×3 (Willow only)
+- Golden Dumbbell: crafted from Gold Nugget ×4, Twigs ×1 (Wolfgang only)
+- Portable Crock Pot: crafted from Gold Nugget ×2, Charcoal ×6, Twigs ×6 (Warly only)
+- Portable Grinding Mill: crafted from Gold Nugget ×2, Electrical Doodad ×2, Twigs ×4 (Warly only)
+- Portable Seasoning Station: crafted from Gold Nugget ×2, Cut Stone ×3, Twigs ×6 (Warly only)
+- Winona's Spotlight: crafted from Gold Nugget ×2, Trusty Tape, Fireflies (Winona only)
+- Gold Rounds ×20: crafted at a Science Machine from Gold Nugget (Walter only)
+
+- Battle Helm: crafted from Gold Nugget ×2, Rocks ×2 (Wigfrid only)
+- Commander's Helm: crafted from Gold Nugget ×2, Beefalo Wool ×2, Marble ×1 (Wigfrid only; needs the Commander's Helm skill)
+- Battle Spear: crafted from Gold Nugget ×2, Flint ×2, Twigs ×2 (Wigfrid only)
+- Battle Rönd: crafted from Gold Nugget ×4, Beefalo Wool ×3 (Wigfrid only; needs the Battle Rönd skill)
+- Battle Call Canister: crafted from Gold Nugget ×3, Boards ×2, Azure Feather ×2, Beeswax ×2 (Wigfrid only; needs the Battle Call Canister skill)
+- Battle Saddle: crafted from Gold Nugget ×4, Marble ×3, Azure Feather ×6 (Wigfrid only; needs the Battle Saddle skill)
+- Shoo Box: crafted from Gold Nugget ×2, Boards ×2, Rope ×1 (Webber only)
+- Clockmaker's Tools: crafted from Gold Nugget, Flint, Twigs ×3 (Wanda only)
+- Backstep Watch: crafted from Gold Nugget ×2, Time Pieces (Wanda only)
+- Backtrek Watch: crafted at a Prestihatitator from Gold Nugget ×2, Time Pieces ×2, Walrus Tusk (Wanda only)
+- Nitre ×1: crafted from Gold Nugget ×2 (Wilson only; Transmute Ore II)
+- Gobbler Shrine: crafted from Gold Nugget ×4, Boards ×2 (Only during Year of the Gobbler event)
+- Varg Shrine: crafted from Gold Nugget ×4, Boards ×2 (Only during Year of the Varg event)
+- Pig Shrine: crafted from Gold Nugget ×4, Boards ×2 (Only during Year of the Pig King event)
+- Carrat Shrine: crafted from Gold Nugget ×4, Boards ×2 (Only during Year of the Carrat event)
+- Beefalo Shrine: crafted from Gold Nugget ×4, Boards ×2 (Only during Year of the Beefalo event)
+- Catcoon Shrine: crafted from Gold Nugget ×4, Boards ×2 (Only during Year of the Catcoon event)
+- Bunnyman Shrine: crafted from Gold Nugget ×4, Boards ×2 (Only during Year of the Bunnyman event)
+- Carrat Item: crafted at a Carrat Shrine from Gold Nugget ×4 (Only during Year of the Carrat event)
+- Starting Point Kit: crafted at a Carrat Shrine from Gold Nugget ×1 (Only during Year of the Carrat event)
+
+- Finish Line Kit: crafted at a Carrat Shrine from Gold Nugget ×1 (Only during Year of the Carrat event)
+- Judge's Booth Item: crafted at a Beefalo Shrine from Gold Nugget ×2, Boards ×4, Beefalo Wool ×2 (Only during Year of the Beefalo event)
+- Beefalo Stage Item: crafted at a Beefalo Shrine from Gold Nugget ×1, Boards ×2 (Only during Year of the Beefalo event)
+- Sewing Machine Kit: crafted at a Beefalo Shrine from Gold Nugget ×1, Stinger ×1, Silk ×2 (Only during Year of the Beefalo event)
+- Dragonfly Boat Kit: crafted at a Dragonfly Shrine from Gold Nugget ×3 (Only during Year of the Dragonfly event)
+- Claw Oar: crafted at a Dragonfly Shrine from Gold Nugget ×1 (Only during Year of the Dragonfly event)
+- Start Tower Kit: crafted at a Dragonfly Shrine from Gold Nugget ×4 (Only during Year of the Dragonfly event)
+- Cawnival Tokens: crafted from Gold Nugget ×1 (Only during Midsummer Cawnival event)
+- Cawnival Sapling: crafted from Gold Nugget ×1, Seeds ×3 (Only during Midsummer Cawnival event)
+- Prize Booth Kit: crafted from Gold Nugget ×1, Seeds ×3 (Only during Midsummer Cawnival event)
+- Eggs in a Basket Kit: crafted from Gold Nugget ×1, Seeds ×3 (Only during Midsummer Cawnival event)
+- Hubbub for Grub Kit: crafted from Gold Nugget ×1, Seeds ×3 (Only during Midsummer Cawnival event)
+- Egg Scramble Kit: crafted from Gold Nugget ×1, Seeds ×3 (Only during Midsummer Cawnival event)
+- Phobic Experiment: crafted at a Mad Scientist Lab from Gold Nugget, Frog Legs, 10 Sanity (Only during the Event: Hallowed Nights)
+- Ammo Pouch: crafted from Gold Nugget ×2, Silk ×6, Pig Skin ×4 (Walter only; Ammo Hoarder)

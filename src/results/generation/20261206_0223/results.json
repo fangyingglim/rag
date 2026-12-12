@@ -1,0 +1,4119 @@
+{
+  "settings": {
+    "retrieval": "hybrid_search",
+    "top_k": 10,
+    "generation_prompt": "GENERATION_PROMPT_V1_DST",
+    "judge_prompt": "JUDGE_PROMPT_V1_DST"
+  },
+  "summary": {
+    "overall": {
+      "questions": 56,
+      "all_facts_found": 48,
+      "fact_coverage": 0.918
+    },
+    "by_type": {
+      "DS vs DST": {
+        "questions": 2,
+        "all_facts_found": 2,
+        "fact_coverage": 1.0
+      },
+      "decline": {
+        "questions": 4,
+        "all_facts_found": 4,
+        "fact_coverage": 1.0
+      },
+      "exact": {
+        "questions": 27,
+        "all_facts_found": 26,
+        "fact_coverage": 0.986
+      },
+      "how-to": {
+        "questions": 2,
+        "all_facts_found": 2,
+        "fact_coverage": 1.0
+      },
+      "multi-page": {
+        "questions": 16,
+        "all_facts_found": 13,
+        "fact_coverage": 0.923
+      },
+      "open-ended": {
+        "questions": 5,
+        "all_facts_found": 1,
+        "fact_coverage": 0.619
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "S1",
+      "question": "What lowers sanity in DST?",
+      "type": "how-to",
+      "group": "Sanity",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions that being in the dark, or at dusk and night, drains sanity",
+        "Mentions being near monsters (insanity auras, e.g. Spiders or Tentacles)",
+        "Mentions eating certain foods, e.g. raw Meat, Monster Meat or spoiled food",
+        "Mentions getting wet or rain"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "answer": "Based on the wiki excerpts, here are the main things that lower sanity in Don't Starve Together:\n\n## Temporal (Ongoing) Sanity Drains\n- **Dusk, Night, and Caves**: -5/min\n- **Rain**: up to -3.3/min\n- **Wetness**: up to -3.3/min\n- **Total darkness**: -50/min\n- **Wearing certain items**: Night Armor (-10/min), Bone Helm or holding Dark Sword (-20/min), Nightmare Amulet (-3.3/min), Spiderhat/Fashion Melon (-2/min)\n- **Proximity to monsters**: Hounds, Ghosts, Tentacles, Shadow Creatures, and bosses all emit insanity auras ranging from -40/min up to -900/min\n\n## Instant Sanity Losses\n- **Eating bad food**: Raw meat, Monster Meat, spoiled food, Blue/Green/Red Caps, Durian, etc.\n- **Going through a Worm Hole**: -15\n- **Digging up a Grave**: -10\n- **Being attacked by Charlie** (darkness): -20\n- **Using certain magic items**: Telelocator Staff (-50), Star Caller's Staff (-20), Lazy Explorer (-15)\n- **Resurrection** (Meat Effigy, Amulet, Touch Stone): Sets sanity to half maximum\n\n(Source: Sanity.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Sanity.txt",
+          "section": "Sanity > Temporal Sanity Table"
+        },
+        {
+          "rank": 2,
+          "file": "Sanity.txt",
+          "section": "Sanity > Temporal Sanity Table"
+        },
+        {
+          "rank": 3,
+          "file": "Sanity.txt",
+          "section": "Sanity > Instant Sanity Table"
+        },
+        {
+          "rank": 4,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 5,
+          "file": "Sanity.txt",
+          "section": "Sanity > Instant Sanity Table"
+        },
+        {
+          "rank": 6,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Disadvantages"
+        },
+        {
+          "rank": 7,
+          "file": "Sanity.txt",
+          "section": "Sanity"
+        },
+        {
+          "rank": 8,
+          "file": "Sanity.txt",
+          "section": "Sanity > Insanity Effects"
+        },
+        {
+          "rank": 9,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Tips"
+        },
+        {
+          "rank": 10,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "question": "How much sanity do you lose per minute at night or in the dark?",
+      "type": "exact",
+      "group": "Sanity",
+      "is_decline": false,
+      "key_facts": [
+        "You lose 5 sanity per minute at dusk, at night, and in caves",
+        "You lose 50 sanity per minute in total darkness"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "Based on the provided wiki excerpts, there are two distinct rates of sanity loss during night/darkness:\n\n- **In dim light (dusk, night near a light source, or caves):** **-5 Sanity/min** for most characters\n- **In total darkness:** **-50 Sanity/min** for most characters\n\nWolfgang is an exception and loses more:\n- **In dim light with company:** -5.5 Sanity/min\n- **In dim light alone:** -6.25 Sanity/min\n- **In total darkness:** -55 Sanity/min (with company) or -62.5 Sanity/min (alone)\n\n(Source: Sanity.txt, Wolfgang.txt, Day-Night_Cycle.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Disadvantages"
+        },
+        {
+          "rank": 2,
+          "file": "Sanity.txt",
+          "section": "Sanity > Temporal Sanity Table"
+        },
+        {
+          "rank": 3,
+          "file": "Day-Night_Cycle.txt",
+          "section": "Day-Night Cycle > Night"
+        },
+        {
+          "rank": 4,
+          "file": "Sanity.txt",
+          "section": "Sanity > Temporal Sanity Table"
+        },
+        {
+          "rank": 5,
+          "file": "Sanity.txt",
+          "section": "Sanity > Insanity Effects"
+        },
+        {
+          "rank": 6,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 7,
+          "file": "Day-Night_Cycle.txt",
+          "section": "Day-Night Cycle > Dusk"
+        },
+        {
+          "rank": 8,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Tips"
+        },
+        {
+          "rank": 9,
+          "file": "Day-Night_Cycle.txt",
+          "section": "Day-Night Cycle > Caves"
+        },
+        {
+          "rank": 10,
+          "file": "Sanity.txt",
+          "section": "Sanity"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "question": "At what sanity level do shadow creatures start attacking?",
+      "type": "exact",
+      "group": "Sanity",
+      "is_decline": false,
+      "key_facts": [
+        "Shadow creatures attack when sanity is below 15%"
+      ],
+      "found": [
+        true
+      ],
+      "facts_found": 1,
+      "all_found": true,
+      "answer": "Based on the provided sources, Shadow Creatures begin to attack when a player's sanity drops **below 15%**. At this threshold, present Crawling Horrors and Terrorbeaks will attack, and it's not unusual for up to 3 Shadow Creatures to spawn simultaneously and assault the player.\n\n(Source: Shadow_Creature.txt, Sanity.txt)",
+      "judge_raw": "FACT 1: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Shadow_Creature.txt",
+          "section": "Shadow Creature"
+        },
+        {
+          "rank": 2,
+          "file": "Sanity.txt",
+          "section": "Sanity > Insanity Effects"
+        },
+        {
+          "rank": 3,
+          "file": "Sanity.txt",
+          "section": "Sanity"
+        },
+        {
+          "rank": 4,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 5,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Disadvantages"
+        },
+        {
+          "rank": 6,
+          "file": "Sanity.txt",
+          "section": "Sanity > Temporal Sanity Table"
+        },
+        {
+          "rank": 7,
+          "file": "Shadow_Creature.txt",
+          "section": "Shadow Creature"
+        },
+        {
+          "rank": 8,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Tips"
+        },
+        {
+          "rank": 9,
+          "file": "Willow.txt",
+          "section": "Willow > Tips"
+        },
+        {
+          "rank": 10,
+          "file": "Sanity.txt",
+          "section": "Sanity > Temporal Sanity Table"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "question": "What do shadow creatures drop, and what can you craft with it?",
+      "type": "multi-page",
+      "group": "Sanity",
+      "is_decline": false,
+      "key_facts": [
+        "Shadow Creatures drop Nightmare Fuel when killed",
+        "Nightmare Fuel is used to craft Magic items"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "## Shadow Creatures & Nightmare Fuel\n\n### What Shadow Creatures Drop\nShadow Creatures drop **Nightmare Fuel** when killed. Specifically:\n- **Crawling Horror, Terrorbeak, Terrorclaw** drop 1-2 Nightmare Fuel (100% chance)\n- **Lurking Nightmare** drops 1-4 Nightmare Fuel (100% chance)\n\n*(Note: Shadow Creatures that spawn from Nightmare Lights during the Nightmare Cycle despawn without any drops.)*\n\n---\n\n### What You Can Craft with Nightmare Fuel\n\nNightmare Fuel is used in a wide variety of recipes, including:\n\n**At a Prestihatitator:**\n- Shadow Manipulator, One-man Band, Night Light, Life Giving Amulet, Sleepytime Stories (Wickerbottom)\n\n**At a Shadow Manipulator:**\n- Dark Sword, Night Armour, Nightmare Amulet, Fire Staff, Telelocator Staff, Telelocator Focus, Belt of Hunger, Alarming Clock (Wanda)\n\n**Character-Specific Crafts:**\n- Codex Umbra (Maxwell), Abigail's Flower (Wendy), Treeguard Idol (Woodie), Cursed Rounds (Walter), Grim Galette (Warly), and more\n\nIt is also used to **fuel Night Lights** and to transform Chester into **Shadow Chester** (by filling all 9 of his slots on a Full Moon).\n\n(Source: Shadow_Creature.txt, Nightmare_Fuel.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Shadow_Creature.txt",
+          "section": "Shadow Creature"
+        },
+        {
+          "rank": 2,
+          "file": "Nightmare_Fuel.txt",
+          "section": "Nightmare Fuel"
+        },
+        {
+          "rank": 3,
+          "file": "Nightmare_Fuel.txt",
+          "section": "Nightmare Fuel > Usage"
+        },
+        {
+          "rank": 4,
+          "file": "Nightmare_Fuel.txt",
+          "section": "Nightmare Fuel > Gathering"
+        },
+        {
+          "rank": 5,
+          "file": "Wilson.txt",
+          "section": "Wilson > Skill Tree > Affinity"
+        },
+        {
+          "rank": 6,
+          "file": "Nightmare_Fuel.txt",
+          "section": "Nightmare Fuel > Usage"
+        },
+        {
+          "rank": 7,
+          "file": "Shadow_Creature.txt",
+          "section": "Shadow Creature"
+        },
+        {
+          "rank": 8,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Skill Tree > Affinity"
+        },
+        {
+          "rank": 9,
+          "file": "Nightmare_Fuel.txt",
+          "section": "Nightmare Fuel > Gathering > Drop table"
+        },
+        {
+          "rank": 10,
+          "file": "Spider.txt",
+          "section": "Spider > Usage & Farming"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "question": "Which Crock Pot dishes restore the most sanity?",
+      "type": "exact",
+      "group": "Sanity",
+      "is_decline": false,
+      "key_facts": [
+        "Ice Cream restores 50 sanity",
+        "Jelly Salad restores 50 sanity",
+        "Lobster Dinner restores 50 sanity"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "Based on the provided wiki excerpts, here are the Crock Pot dishes that restore the most sanity:\n\n1. **Jelly Salad** – +50 Sanity (requires Leafy Meats ×2 + Sweetener ×2.0)\n2. **Ice Cream, Lobster Dinner** – +50 Sanity (tied, though full recipes aren't detailed in the excerpts)\n3. **Banana Pop, Surf 'n' Turf, Spicy Vegetable Stinger, Salsa Fresca, Creamy Potato Purée, Moqueca** – +33 Sanity each\n4. **Melonsicle, Seafood Gumbo** – +20 Sanity each\n5. **Taffy, Pumpkin Cookies, Fresh Fruit Crepes, Royal Jelly, Fancy Spiralled Tubers, Puffed Potato Soufflé** – +15 Sanity each\n\nMost other standard Crock Pot dishes restore only **+5 Sanity**.\n\n(Source: Sanity.txt, Dishes.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Crock_Pot.txt",
+          "section": "Crock Pot > Tips"
+        },
+        {
+          "rank": 2,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 3,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 4,
+          "file": "Meatballs.txt",
+          "section": "Meatballs"
+        },
+        {
+          "rank": 5,
+          "file": "Meat.txt",
+          "section": "Meat > Tips"
+        },
+        {
+          "rank": 6,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 7,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 8,
+          "file": "Sanity.txt",
+          "section": "Sanity > Instant Sanity Table"
+        },
+        {
+          "rank": 9,
+          "file": "Crock_Pot.txt",
+          "section": "Crock Pot > Usage"
+        },
+        {
+          "rank": 10,
+          "file": "Dishes.txt",
+          "section": "Dishes"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "question": "Can Wigfrid eat Taffy, Jerky and Cooked Meat, and how much sanity does each restore?",
+      "type": "multi-page",
+      "group": "Sanity",
+      "is_decline": false,
+      "key_facts": [
+        "Wigfrid can only eat Meat and Goodies, so she can eat all three",
+        "Taffy restores 15 sanity",
+        "Jerky restores 15 sanity",
+        "Cooked Meat restores 0 sanity"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "facts_found": 3,
+      "all_found": false,
+      "answer": "Based on the provided wiki excerpts:\n\n**Taffy:** Yes, Wigfrid can eat Taffy. It is classified as a \"Goodies\" food type, and Wigfrid is explicitly able to eat \"Goodies\" items. It restores **15 Sanity**. (Sources: Wigfrid.txt, Taffy.txt)\n\n**Jerky:** Yes, Wigfrid can eat Jerky, as it is a meat-based food. It restores **15 Sanity**. (Sources: Meat.txt, Sanity.txt)\n\n**Cooked Meat:** While it is implied Wigfrid can eat it (she is restricted to meat-based foods), the provided wiki excerpts do not specifically state how much Sanity Cooked Meat restores. The information is not available in the provided wiki excerpts.\n\n(Sources: Wigfrid.txt, Taffy.txt, Meat.txt, Sanity.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: MISSING",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Meat.txt",
+          "section": "Meat > Tips"
+        },
+        {
+          "rank": 2,
+          "file": "Taffy.txt",
+          "section": "Taffy > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Taffy.txt",
+          "section": "Taffy"
+        },
+        {
+          "rank": 4,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        },
+        {
+          "rank": 6,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Meat.txt",
+          "section": "Meat > Jerky"
+        },
+        {
+          "rank": 9,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Battle Calls"
+        },
+        {
+          "rank": 10,
+          "file": "Sanity.txt",
+          "section": "Sanity > Instant Sanity Table"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "question": "How does Wigfrid gain sanity from fighting?",
+      "type": "exact",
+      "group": "Sanity",
+      "is_decline": false,
+      "key_facts": [
+        "Wigfrid gains Health and Sanity by attacking mobs",
+        "The gain is Mob's damage × 0.25 × (Weapon damage ÷ Mob's Health)"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "Based on the provided wiki excerpts, Wigfrid gains sanity from fighting in two ways:\n\n1. **From attacking mobs** (not from killing): She gains Sanity per hit based on the formula:\n**Sanity gain = Mob's damage × 0.25 × (Weapon damage ÷ Mob's Health)**\nFor example, attacking a Spider with her Battle Spear yields **2.125 Sanity per hit**.\n\n2. **From Battle Calls**: If she has the **Heartrending Ballad** active, nearby players gain +1 Health per hit, with Wigfrid players gaining an additional +0.5 Health per hit. The **Clear Minded Cadenza** also provides +1 Sanity per hit landed on enemies for nearby players (including Wigfrid).\n\nIt is worth noting that the Sanity gain from attacking is based on the damage **before** her 25% damage bonus is applied.\n\n(Source: Wigfrid.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        },
+        {
+          "rank": 2,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Inspiration"
+        },
+        {
+          "rank": 3,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid"
+        },
+        {
+          "rank": 4,
+          "file": "Sanity.txt",
+          "section": "Sanity > Character Specifics"
+        },
+        {
+          "rank": 5,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Battle Calls"
+        },
+        {
+          "rank": 6,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Tips"
+        },
+        {
+          "rank": 9,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Skill Tree > Arsenal"
+        },
+        {
+          "rank": 10,
+          "file": "Battle_Spear.txt",
+          "section": "Battle Spear > Skill Tree > Bragi's Blessing I"
+        }
+      ]
+    },
+    {
+      "id": "F1",
+      "question": "What are reliable early-game food sources?",
+      "type": "how-to",
+      "group": "Food",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions picking Carrots and Berries",
+        "Mentions cooking food, e.g. over a Campfire",
+        "Mentions trapping Rabbits",
+        "Mentions farming with Seeds (e.g. from Birds) or replanting Berry Bushes"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "answer": "Based on the provided wiki excerpts, here are reliable early-game food sources:\n\n- **Berries and Carrots** – Easy to collect and can be cooked over a Campfire. (Source: Guides-Getting_Started_Guide.txt)\n- **Rabbits** – Set traps to catch them consistently for a steady food supply. (Source: Guides-Getting_Started_Guide.txt)\n- **Birds** – Attack them or lure them with Seeds; they drop Seeds and can be killed for food. (Source: Guides-Getting_Started_Guide.txt)\n- **Pigs** – A good source of Meat early on, and can also be befriended to help you gather resources. (Source: Wigfrid.txt / Guides-Getting_Started_Guide.txt)\n- **Meatballs (Crock Pot)** – Once a Crock Pot is built, Meatballs are recommended as a solid early food option. (Source: Food.txt)\n- **Farm plots** – Tilling soil and planting Seeds provides an infinite food supply once established. (Source: Guides-Getting_Started_Guide.txt)\n- **Bee Boxes** – Producing Honey offers a renewable food source, though requires some setup. (Source: Guides-Getting_Started_Guide.txt)\n\n(Source: Guides-Getting_Started_Guide.txt, Food.txt, Wigfrid.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom > Tips"
+        },
+        {
+          "rank": 2,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Food.txt",
+          "section": "Food > Tips"
+        },
+        {
+          "rank": 4,
+          "file": "Food.txt",
+          "section": "Food"
+        },
+        {
+          "rank": 5,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 6,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Do's"
+        },
+        {
+          "rank": 7,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 7+"
+        },
+        {
+          "rank": 8,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Don'ts"
+        },
+        {
+          "rank": 9,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 2-7 > More Tips"
+        },
+        {
+          "rank": 10,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > During daytime"
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "question": "How long until food goes stale or spoils, and what slows it down?",
+      "type": "exact",
+      "group": "Food",
+      "is_decline": false,
+      "key_facts": [
+        "Food turns stale at 21–49% freshness and spoiled at 1–20%",
+        "An Ice Box halves the spoilage rate (food spoils twice as slowly)"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "## Food Freshness Stages\n\nFood moves through three stages based on **freshness percentage**:\n\n- **Fresh**: 50–100% → Full Hunger, Health, and Sanity restoration\n- **Stale**: 21–49% → 2/3 Hunger, 1/3 Health, **no Sanity**\n- **Spoiled**: 1–20% → 1/2 Hunger, **no Health**, **−10 Sanity**\n- **Rot**: 0% → Inedible (used as weak fertilizer)\n\nThe exact time to reach each stage depends on the item's individual perish timer.\n\n---\n\n## What Slows Spoilage Down\n\n| Method | Spoilage Rate |\n|---|---|\n| **Ice Box / Snow Chester** | 0.5× (half speed) |\n| **Insulated Pack** | 0.5× |\n| **Salt Box** | 0.25× |\n| **Bundled Supplies** | 0× (paused entirely) |\n| **Winter temperatures (below 0°)** | 0.75× |\n\n**What speeds it up:**\n- Left on the ground / Shadow Chester: **1.5×**\n- Wet food: **1.3×**\n- Summer (above 70°): **1.25×**\n\n**Additional notes:**\n- Cooking food **halves its current spoilage**\n- WX-78 is **unaffected** by stale/spoiled penalties\n- Wet food spoils **30% faster**\n\n(Source: Food.txt, Guides-Getting_Started_Guide.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        },
+        {
+          "rank": 2,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        },
+        {
+          "rank": 3,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 4,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        },
+        {
+          "rank": 5,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom > Special Power > Spoiled Food"
+        },
+        {
+          "rank": 6,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        },
+        {
+          "rank": 7,
+          "file": "Food.txt",
+          "section": "Food > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Food.txt",
+          "section": "Food > Food Temperature"
+        },
+        {
+          "rank": 9,
+          "file": "Powdercake.txt",
+          "section": "Powdercake"
+        },
+        {
+          "rank": 10,
+          "file": "Ice_Box.txt",
+          "section": "Ice Box > Tips"
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "question": "In an Ice Box, which lasts longest: Meatballs, Pierogi or Meaty Stew?",
+      "type": "multi-page",
+      "group": "Food",
+      "is_decline": false,
+      "key_facts": [
+        "An Ice Box halves the spoilage rate",
+        "Pierogi have a perish time of 20 days",
+        "Meatballs have a perish time of 10 days",
+        "Meaty Stew has a perish time of 10 days",
+        "Pierogi last the longest"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 5,
+      "all_found": true,
+      "answer": "Based on the spoilage rates and base spoil times provided:\n\n- **Meatballs**: 10 days base spoil time\n- **Meaty Stew**: 10 days base spoil time\n- **Pierogi**: 20 days base spoil time\n\nAn Ice Box has a spoilage rate of **0.5** (half the normal rate), which effectively doubles the time all items last. This means Pierogi would last approximately **40 days** in an Ice Box, compared to roughly **20 days** for both Meatballs and Meaty Stew.\n\n**Pierogi lasts the longest in an Ice Box.**\n\n(Source: Pierogi.txt, Meatballs.txt, Meaty_Stew.txt, Food.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND\nFACT 5: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Meatballs.txt",
+          "section": "Meatballs"
+        },
+        {
+          "rank": 2,
+          "file": "Pierogi.txt",
+          "section": "Pierogi"
+        },
+        {
+          "rank": 3,
+          "file": "Pierogi.txt",
+          "section": "Pierogi > Examples"
+        },
+        {
+          "rank": 4,
+          "file": "Meat.txt",
+          "section": "Meat > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Meatballs.txt",
+          "section": "Meatballs > Examples"
+        },
+        {
+          "rank": 6,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 7,
+          "file": "Pierogi.txt",
+          "section": "Pierogi > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 9,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        },
+        {
+          "rank": 10,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "question": "What does sleeping in a Tent restore and cost per second, and how much hunger do you need to use it?",
+      "type": "exact",
+      "group": "Food",
+      "is_decline": false,
+      "key_facts": [
+        "A Tent restores 1 Sanity and 2 Health per second",
+        "A Tent costs 1 Hunger per second",
+        "You need at least 26 Hunger to use a Tent"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "Based on the wiki, sleeping in a Tent has the following effects per second:\n\n- **Restores:** +2 Health/second and +1 Sanity/second\n- **Costs:** -1 Hunger/second\n- **Additional effects:** Reduces Wetness by 1/second and raises Body Temperature by 1/second (up to 40 degrees)\n\nTo use a Tent, you need **at least 26 Hunger** before sleeping in it.\n\n(Source: Tent.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Tent.txt",
+          "section": "Tent"
+        },
+        {
+          "rank": 2,
+          "file": "Tent.txt",
+          "section": "Tent > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Tips"
+        },
+        {
+          "rank": 4,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom > Special Power > Insomniac"
+        },
+        {
+          "rank": 5,
+          "file": "Spider_Den.txt",
+          "section": "Spider Den"
+        },
+        {
+          "rank": 6,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Mightiness"
+        },
+        {
+          "rank": 7,
+          "file": "Spider_Den.txt",
+          "section": "Spider Den"
+        },
+        {
+          "rank": 8,
+          "file": "Sanity.txt",
+          "section": "Sanity > Instant Sanity Table"
+        },
+        {
+          "rank": 9,
+          "file": "Sanity.txt",
+          "section": "Sanity > Temporal Sanity Table"
+        },
+        {
+          "rank": 10,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Hunger and food"
+        }
+      ]
+    },
+    {
+      "id": "W1",
+      "question": "How do you stay warm in Winter? Which items give the most insulation?",
+      "type": "exact",
+      "group": "Seasons",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions staying near a heat source, e.g. a fire or a heated Thermal Stone",
+        "Names the Puffy Vest and Beefalo Hat as the warmest items",
+        "The Puffy Vest and Beefalo Hat give 240 insulation each"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "## Staying Warm in Winter\n\n### General Strategies\n- Regularly return to a **heat source** (campfire, etc.)\n- Carry a **heated Thermal Stone** to store warmth\n- Wear **insulating clothing** to slow the rate your temperature drops\n- Always have the means to make fire in an emergency\n\n---\n\n### Top Insulation Items (by slot)\n\n| Item | Insulation | Slot |\n|------|-----------|------|\n| **Beefalo Hat** | 240 | Head |\n| **Puffy Vest** | 240 | Chest |\n| **Hibearnation Vest** | 240 | Chest |\n| Tam o' Shanter / Winter Hat | 120 | Head |\n| Rabbit Earmuffs / Cat Cap | 60 | Head |\n| Breezy/Dapper Vest | 60 | Chest |\n\n### Best Possible Combination\nThe warmest setup is a **Puffy Vest + Beefalo Hat + fully grown beard (Wilson only)**, totaling **615 insulation**, causing temperature to drop only **1 degree every 21.5 seconds**.\n\n### Character-Specific Notes\n- **Wilson & Webber** gain insulation from their beards as they grow\n- **Woodie** naturally has 45 insulation (and his Wereforms are immune to freezing)\n- **Willow** takes freezing damage at **double** the normal rate — extra caution needed!\n- **Wes** has -30 insulation, making him more vulnerable\n\n(Source: Freezing.txt, Puffy_Vest.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Freezing.txt",
+          "section": "Freezing > Game Mechanics > Rate of Temperature Change > Insulated Rate"
+        },
+        {
+          "rank": 2,
+          "file": "Freezing.txt",
+          "section": "Freezing > Survival > Insulated Clothing"
+        },
+        {
+          "rank": 3,
+          "file": "Overheating.txt",
+          "section": "Overheating > Game Mechanics > Rate of Temperature Change > Insulated Rate"
+        },
+        {
+          "rank": 4,
+          "file": "Freezing.txt",
+          "section": "Freezing > Survival > Other options"
+        },
+        {
+          "rank": 5,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features > Freezing"
+        },
+        {
+          "rank": 6,
+          "file": "Overheating.txt",
+          "section": "Overheating > Game Mechanics > Rate of Temperature Change > Insulated Rate"
+        },
+        {
+          "rank": 7,
+          "file": "Puffy_Vest.txt",
+          "section": "Puffy Vest"
+        },
+        {
+          "rank": 8,
+          "file": "Overheating.txt",
+          "section": "Overheating > Don't Starve Together"
+        },
+        {
+          "rank": 9,
+          "file": "Freezing.txt",
+          "section": "Freezing > Game Mechanics > Rate of Temperature Change > Insulated Rate"
+        },
+        {
+          "rank": 10,
+          "file": "Freezing.txt",
+          "section": "Freezing > Don't Starve Together"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "question": "How many days does each season last by default?",
+      "type": "exact",
+      "group": "Seasons",
+      "is_decline": false,
+      "key_facts": [
+        "Spring lasts 20 days by default",
+        "Winter lasts 15 days by default",
+        "Summer lasts 15 days by default",
+        "Autumn lasts 20 days by default"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "answer": "Based on the wiki excerpts, the default durations for each season are:\n\n- **Spring**: 20 days\n- **Summer**: 15 days\n- **Autumn**: 20 days\n- **Winter**: 15 days\n\n(Source: Seasons.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Winter.txt",
+          "section": "Winter"
+        },
+        {
+          "rank": 2,
+          "file": "Seasons.txt",
+          "section": "Seasons > Durations"
+        },
+        {
+          "rank": 3,
+          "file": "Day-Night_Cycle.txt",
+          "section": "Day-Night Cycle"
+        },
+        {
+          "rank": 4,
+          "file": "Seasons.txt",
+          "section": "Seasons > Patterns"
+        },
+        {
+          "rank": 5,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Spawn > Respawn > Was Defeated"
+        },
+        {
+          "rank": 6,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Behavior > Mating Season"
+        },
+        {
+          "rank": 7,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features"
+        },
+        {
+          "rank": 8,
+          "file": "Day-Night_Cycle.txt",
+          "section": "Day-Night Cycle > Seasons"
+        },
+        {
+          "rank": 9,
+          "file": "Wilson.txt",
+          "section": "Wilson > Tips"
+        },
+        {
+          "rank": 10,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "question": "Which boss shows up in each season?",
+      "type": "multi-page",
+      "group": "Seasons",
+      "is_decline": false,
+      "key_facts": [
+        "Moose/Goose appears in Spring",
+        "Antlion appears in Summer",
+        "Bearger appears in Autumn",
+        "Deerclops appears in Winter"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "answer": "Based on the wiki, each season has a unique Giant boss that spawns during their respective season:\n\n- **Spring** – Moose/Goose\n- **Summer** – Antlion\n- **Autumn** – Bearger\n- **Winter** – Deerclops\n\n(Source: Seasons.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Seasons.txt",
+          "section": "Seasons > Patterns"
+        },
+        {
+          "rank": 2,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 3,
+          "file": "Seasons.txt",
+          "section": "Seasons"
+        },
+        {
+          "rank": 4,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features"
+        },
+        {
+          "rank": 5,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion"
+        },
+        {
+          "rank": 6,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features"
+        },
+        {
+          "rank": 7,
+          "file": "Antlion.txt",
+          "section": "Antlion"
+        },
+        {
+          "rank": 8,
+          "file": "Deerclops.txt",
+          "section": "Deerclops"
+        },
+        {
+          "rank": 9,
+          "file": "Antlion.txt",
+          "section": "Antlion > States > Boss"
+        },
+        {
+          "rank": 10,
+          "file": "Moose-Goose.txt",
+          "section": "Moose/Goose > After Defeat > Winter Feast"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "question": "Do thermal stones stack, and how do they compare to a winter vest or beefalo hat?",
+      "type": "multi-page",
+      "group": "Seasons",
+      "is_decline": false,
+      "key_facts": [
+        "Thermal Stones do not stack",
+        "The Puffy Vest gives 240 insulation",
+        "The Beefalo Hat gives 240 insulation"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "## Thermal Stones: Stacking and Comparison\n\n**Stacking:**\nThermal Stones do **not stack** as inventory items. However, you can carry multiple stones and swap between them — keeping one charged near a heat source while carrying another is a recommended strategy.\n\n**Comparison to Winter Clothing:**\n\n| Item | Insulation |\n|---|---|\n| Beefalo Hat | 240 (Head) |\n| Puffy Vest / Hibearnation Vest | 240 (Chest) |\n| Thermal Stone | Works differently (see below) |\n\nThermal Stones don't provide a fixed insulation value like clothing does. Instead, they **adjust your target body temperature** based on the formula:\n- **In inventory:** T_b = (T_a + 2.1×T_h) / 3.1\n- **On the ground:** T_b = (T_a + T_h) / 2\n\nA Thermal Stone is only effective **as long as its temperature exceeds your body temperature** — once it cools below that point, it has no further effect.\n\nThe recommended standard winter setup is actually to **combine both**: a **Winter Hat + Thermal Stone**, using clothing for passive insulation and the stone to actively delay freezing during exploration.\n\n(Source: Thermal_Stone.txt, Freezing.txt, Puffy_Vest.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Freezing.txt",
+          "section": "Freezing > Game Mechanics > Rate of Temperature Change > Insulated Rate"
+        },
+        {
+          "rank": 2,
+          "file": "Freezing.txt",
+          "section": "Freezing > Don't Starve Together"
+        },
+        {
+          "rank": 3,
+          "file": "Freezing.txt",
+          "section": "Freezing > Survival > Other options"
+        },
+        {
+          "rank": 4,
+          "file": "Winter.txt",
+          "section": "Winter > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Thermal_Stone.txt",
+          "section": "Thermal Stone"
+        },
+        {
+          "rank": 6,
+          "file": "Puffy_Vest.txt",
+          "section": "Puffy Vest"
+        },
+        {
+          "rank": 7,
+          "file": "Thermal_Stone.txt",
+          "section": "Thermal Stone > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Overheating.txt",
+          "section": "Overheating > Game Mechanics > Rate of Temperature Change > Insulated Rate"
+        },
+        {
+          "rank": 9,
+          "file": "Thermal_Stone.txt",
+          "section": "Thermal Stone > Mechanics"
+        },
+        {
+          "rank": 10,
+          "file": "Freezing.txt",
+          "section": "Freezing > Tips"
+        }
+      ]
+    },
+    {
+      "id": "BF1",
+      "question": "How does beefalo domestication go up, and what makes it go down?",
+      "type": "exact",
+      "group": "Beefalo",
+      "is_decline": false,
+      "key_facts": [
+        "Domestication goes up while the Beefalo is ridden or its Hunger is above zero",
+        "Brushing it once a day adds extra Domestication",
+        "Attacking the Beefalo loses 30% Domestication",
+        "Domestication decays when the Beefalo is neither ridden nor fed"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "answer": "## Beefalo Domestication: Gains and Losses\n\n### How Domestication Goes Up\nA bonded Beefalo gains **1/960 Domestication every 10 seconds (5% per day)** whenever:\n- It is being **ridden**, OR\n- Its **Hunger is above zero**\n\nAdditional gains:\n- **Brushing once per day** adds 1.67% (and yields Beefalo Wool; brushing again the same day does nothing)\n- **Wigfrid** with the relevant skill multiplies all Domestication gains by **1.15**\n\n### How Domestication Goes Down\n- **Neglect** (neither ridden nor fed): decay starts at zero and ramps up over 10 days to a maximum of **2.5% per day**, totaling full loss after ~45 days of neglect. Any gain resets the ramp.\n- **Overfeeding** (feeding while at 100% hunger): costs **1% Domestication**\n- **Being attacked by a player**: costs **30% Domestication**\n- **Going feral** (both Domestication and Hunger at zero): **all points wiped**\n\n### How to Pause Decay\nParking the Beefalo at a **Salt Lick** (by dropping its bell there) **completely pauses Domestication decay**. Keeping its hunger above zero while parked also allows continued Domestication gain without riding.\n\n(Source: Beefalo.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Beefalo.txt",
+          "section": "Beefalo"
+        },
+        {
+          "rank": 2,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Tendencies"
+        },
+        {
+          "rank": 3,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Domestication (timer/attribute)"
+        },
+        {
+          "rank": 4,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Domestication (timer/attribute)"
+        },
+        {
+          "rank": 5,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > Overview > Mating Season vs. Taming"
+        },
+        {
+          "rank": 6,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Obedience"
+        },
+        {
+          "rank": 7,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Tendencies"
+        },
+        {
+          "rank": 8,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming"
+        },
+        {
+          "rank": 9,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Tips"
+        },
+        {
+          "rank": 10,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > Overview > Mounting During Combat"
+        }
+      ]
+    },
+    {
+      "id": "BF2",
+      "question": "What do you need to make Beefalo Treats, and where do you get each ingredient?",
+      "type": "multi-page",
+      "group": "Beefalo",
+      "is_decline": false,
+      "key_facts": [
+        "Beefalo Treats are cooked in a Crock Pot",
+        "The recipe is 1 Inedible, 1 Forget-Me-Lots, 1 Birchnut and 1 Filler",
+        "Inedibles are items like Twigs",
+        "Forget-Me-Lots are harvested from a Forget-Me-Lots Plant",
+        "Birchnuts are dropped by Birchnut Trees"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": false,
+      "answer": "## Beefalo Treats Recipe\n\nBeefalo Treats are cooked in a **Crock Pot** using:\n\n1. **Inedible** – common inedible items like Twigs, Bone Shards, or Ice\n2. **Forget-Me-Lots (any kind)** – including Dried Forget-Me-Lots; these are flowers found in the world\n3. **Birchnut** – obtained from Birchnut Trees\n4. **1 Filler** – any item that is NOT Meat, Fish, Monster Food, Eggs, Dairy, or Magic Value (e.g., Berries, Ice, Twigs)\n\n**Example combinations:**\n- 1x Twig + 1x Forget-Me-Lots + 1x Birchnut + 1x Ice\n- 2x Twigs + 1x Dried Forget-Me-Lots + 1x Birchnut\n- 1x Bone Shard + 1x Forget-Me-Lots + 1x Birchnut + 1x Berry\n\nThe cook time is **40 seconds**.\n\n(Source: Beefalo_Treats.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: MISSING\nFACT 5: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Beefalo_Treats.txt",
+          "section": "Beefalo Treats"
+        },
+        {
+          "rank": 2,
+          "file": "Beefalo_Treats.txt",
+          "section": "Beefalo Treats > Examples"
+        },
+        {
+          "rank": 3,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Domestication (timer/attribute)"
+        },
+        {
+          "rank": 4,
+          "file": "Beefalo_Hat.txt",
+          "section": "Beefalo Hat"
+        },
+        {
+          "rank": 5,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Skill Tree > Rider"
+        },
+        {
+          "rank": 6,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Hunger and food"
+        },
+        {
+          "rank": 8,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Hunting"
+        },
+        {
+          "rank": 9,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Hunting"
+        },
+        {
+          "rank": 10,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Tips"
+        }
+      ]
+    },
+    {
+      "id": "BF3",
+      "question": "How long can you ride a fully domesticated beefalo?",
+      "type": "exact",
+      "group": "Beefalo",
+      "is_decline": false,
+      "key_facts": [
+        "A fully tamed Beefalo can be ridden for 13 minutes 20 seconds"
+      ],
+      "found": [
+        true
+      ],
+      "facts_found": 1,
+      "all_found": true,
+      "answer": "Based on the wiki, a fully tamed Beefalo has a buck timer of **13 minutes and 20 seconds** before it bucks its rider off.\n\nFor context, the timer scales with Domestication — at 100% domestication before the final taming feeding it's 4 minutes, and it reaches 13 minutes 20 seconds once fully tamed. Note that this timer is multiplied by **0.2 if the Beefalo is shaved or in heat** (and these stack), or by **1.3 for a Wigfrid** with the relevant skill.\n\n(Source: Beefalo.txt)",
+      "judge_raw": "FACT 1: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Beefalo.txt",
+          "section": "Beefalo"
+        },
+        {
+          "rank": 2,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > Overview > Mating Season vs. Taming"
+        },
+        {
+          "rank": 3,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Domestication (timer/attribute)"
+        },
+        {
+          "rank": 4,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Domestication (timer/attribute)"
+        },
+        {
+          "rank": 6,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > Overview"
+        },
+        {
+          "rank": 7,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Obedience"
+        },
+        {
+          "rank": 8,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Tendencies"
+        },
+        {
+          "rank": 9,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Tips"
+        },
+        {
+          "rank": 10,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Domestication (timer/attribute)"
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "question": "What are Wigfrid's perks and downsides?",
+      "type": "exact",
+      "group": "Characters",
+      "is_decline": false,
+      "key_facts": [
+        "Wigfrid deals 25% more damage and takes 25% less",
+        "Wigfrid gains Health and Sanity by attacking mobs",
+        "Wigfrid starts with the Battle Spear and Battle Helm",
+        "Wigfrid can only eat Meat and Goodies"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "answer": "## Wigfrid's Perks\n\n- **Starting gear**: Begins with a Battle Spear (42.5 damage, 200 uses) and Battle Helm (80% damage protection, nearly double Football Helmet durability)\n- **Damage bonus**: Deals **25% more damage** (melee and ranged)\n- **Damage reduction**: Takes **25% less damage** from physical, environmental (freezing, burning, overheating), and Planar damage\n- **Health & Sanity restoration**: Gains Health and Sanity **when attacking mobs** (not just killing), based on the formula: `Mob's damage × 0.25 × (Weapon damage ÷ Mob's Health)`\n- **Inspiration system**: Can perform **Battle Calls** to buff herself and nearby teammates (weapon durability, health/sanity per hit, fire immunity, etc.)\n- **Diet flexibility**: Can eat \"goodies\" such as Taffy, Jellybeans, and Volt Goat Chaud-Froid\n\n---\n\n## Wigfrid's Downsides\n\n- **Restricted diet**: Can only eat **Meat and Goodies** foods, severely limiting food options\n- **Low Hunger stat (120)**: Requires more frequent hunting and food carrying\n\n(Source: Wigfrid.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        },
+        {
+          "rank": 2,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid"
+        },
+        {
+          "rank": 3,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Disadvantages"
+        },
+        {
+          "rank": 4,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Skill Tree > Mystic Resilience"
+        },
+        {
+          "rank": 6,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Battle Calls"
+        },
+        {
+          "rank": 8,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Inspiration"
+        },
+        {
+          "rank": 9,
+          "file": "Battle_Spear.txt",
+          "section": "Battle Spear > Tips"
+        },
+        {
+          "rank": 10,
+          "file": "Battle_Spear.txt",
+          "section": "Battle Spear > Skill Tree > Bragi's Blessing II"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "question": "Among Wilson, Willow, Wolfgang, Wendy, Wickerbottom and Wigfrid, who has the highest base health, hunger and sanity?",
+      "type": "multi-page",
+      "group": "Characters",
+      "is_decline": false,
+      "key_facts": [
+        "Wolfgang and Wigfrid have the highest health (200)",
+        "Wolfgang has the highest hunger (200)",
+        "Wickerbottom has the highest sanity (250)"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "Here is the comparison:\n\n| Character | Health | Hunger | Sanity |\n|---|---|---|---|\n| Wilson | 150 | 150 | 200 |\n| Willow | 150 | 150 | 120 |\n| Wolfgang | 200 | 200 | 200 |\n| Wendy | — | — | — |\n| Wickerbottom | 125 | 150 | 250 |\n| Wigfrid | 200 | 120 | 120 |\n\n- **Highest Health**: **Wolfgang and Wigfrid** are tied at **200**\n- **Highest Hunger**: **Wolfgang** leads at **200**\n- **Highest Sanity**: **Wickerbottom** leads at **250**\n\n*(Note: Wendy's exact Health and Hunger stats are not available in the provided wiki excerpts.)*\n\n(Source: Wilson.txt, Willow.txt, Wolfgang.txt, Wickerbottom.txt, Wigfrid.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Sanity.txt",
+          "section": "Sanity > Character Specifics"
+        },
+        {
+          "rank": 2,
+          "file": "Wilson.txt",
+          "section": "Wilson"
+        },
+        {
+          "rank": 3,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid"
+        },
+        {
+          "rank": 4,
+          "file": "Willow.txt",
+          "section": "Willow"
+        },
+        {
+          "rank": 5,
+          "file": "Characters.txt",
+          "section": "Characters > List of Characters"
+        },
+        {
+          "rank": 6,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang"
+        },
+        {
+          "rank": 7,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        },
+        {
+          "rank": 8,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom"
+        },
+        {
+          "rank": 9,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Mightiness"
+        },
+        {
+          "rank": 10,
+          "file": "Food.txt",
+          "section": "Food > Favorite Food"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "question": "How does Wigfrid's sanity mechanic differ from Wendy's or Wilson's?",
+      "type": "multi-page",
+      "group": "Characters",
+      "is_decline": false,
+      "key_facts": [
+        "Wendy loses 25% less sanity from darkness and nearby monsters",
+        "Wilson restores 10 Sanity by shaving his beard",
+        "Wigfrid gains Sanity (and Health) by attacking or killing mobs"
+      ],
+      "found": [
+        true,
+        false,
+        false
+      ],
+      "facts_found": 1,
+      "all_found": false,
+      "answer": "## Wigfrid vs. Wendy vs. Wilson: Sanity Mechanics\n\n### Maximum Sanity\n- **Wigfrid**: 120\n- **Wendy**: 200\n- **Wilson**: 200\n\nWigfrid starts at a significant disadvantage with a much lower sanity cap.\n\n### Sanity Gain/Loss Mechanics\n\n**Wigfrid** gains both Health and Sanity from **attacking mobs** (not just killing them), calculated as:\n> Mob's damage × 0.25 × (Weapon damage ÷ Mob's Health)\n\nThis means combat actively restores her sanity, making her well-suited to aggressive playstyles.\n\n**Wendy** suffers **25% less sanity drain** from darkness and insanity auras specifically (0.75× modifier). However, other sanity drains like Rain, Dark Sword, or Monster Meat affect her at the **normal rate**.\n\n**Wilson** has no special sanity modifiers whatsoever — he neither gains sanity through unique mechanics nor has reduced sanity drain from any source.\n\n### Summary\nWigfrid compensates for her low sanity ceiling by **actively recovering sanity through combat**, Wendy mitigates drain from **darkness and monsters**, while Wilson has **no special sanity mechanics** at all.\n\n(Source: Wigfrid.txt, Wendy.txt, Sanity.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: MISSING",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Sanity.txt",
+          "section": "Sanity > Character Specifics"
+        },
+        {
+          "rank": 2,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        },
+        {
+          "rank": 3,
+          "file": "Wendy.txt",
+          "section": "Wendy"
+        },
+        {
+          "rank": 4,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Wendy.txt",
+          "section": "Wendy > Disadvantage"
+        },
+        {
+          "rank": 6,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid"
+        },
+        {
+          "rank": 7,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Wendy.txt",
+          "section": "Wendy"
+        },
+        {
+          "rank": 9,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 10,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Tips"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "question": "How does Wortox's soul mechanic work?",
+      "type": "decline",
+      "group": "Characters",
+      "is_decline": true,
+      "key_facts": [
+        "Says the wiki excerpts don't cover Wortox's soul mechanic"
+      ],
+      "found": [
+        true
+      ],
+      "facts_found": 1,
+      "all_found": true,
+      "answer": "The provided wiki excerpts do not contain information about Wortox's soul mechanic. The only mention of Wortox in the excerpts is a brief description stating he \"is an imp, can hop through time and space, and is less nourished by physical food.\" (Source: Characters.txt)",
+      "judge_raw": "FACT 1: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Mightiness"
+        },
+        {
+          "rank": 2,
+          "file": "Characters.txt",
+          "section": "Characters > List of Characters > DLC Character"
+        },
+        {
+          "rank": 3,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Mightiness"
+        },
+        {
+          "rank": 4,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Skill Tree > Chores"
+        },
+        {
+          "rank": 5,
+          "file": "Sanity.txt",
+          "section": "Sanity > Character Specifics"
+        },
+        {
+          "rank": 6,
+          "file": "Wendy.txt",
+          "section": "Wendy > Skill Tree > Vengeful Ghost"
+        },
+        {
+          "rank": 7,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Skill Tree > Training"
+        },
+        {
+          "rank": 8,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Disadvantages"
+        },
+        {
+          "rank": 9,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Perk"
+        },
+        {
+          "rank": 10,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Mightiness"
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "question": "What are the Celestial Champion's phases, and what changes in each?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "Phase 1 has 10,000 health",
+        "Phase 2 has 13,000 health",
+        "Phase 3 has 14,000 health",
+        "In phase 1 it rolls at players and summons Gestalts",
+        "In phase 2 it spins its legs, summons Greater Gestalts and creates Moonglass Spikes",
+        "In phase 3 it summons Gestalts, Greater Gestalts and Enlightening Snares"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 6,
+      "all_found": true,
+      "answer": "# Celestial Champion's Three Phases\n\n## Phase 1 (10,000 HP)\n- **Movement:** Rolls toward players at 5 units/sec, destroying structures and dealing damage\n- **Attacks:** Rolling ram + ground slams (AoE)\n- **Special:** Summons Gestalts every ~2,000 damage taken (starting below ~8,000 HP), gaining **80% damage reduction** while doing so\n- **Drops:** 5–7 Moon Rocks upon defeat\n\n## Phase 2 (13,000 HP)\n- **Movement:** Walks at 4.5 units/sec, spins at 7.6 units/sec\n- **Attacks:** Spinning leg attack, ground chops spawning **Greater Gestalts**, leg stabs creating **Moonglass Spikes**\n- **Special:** Can heal up to 20,000 HP if the area is unloaded\n- **Drops:** 2–4 Moon Rocks, 4–6 Moon Shards upon defeat\n\n## Phase 3 (14,000 HP)\n- **Movement:** Gains the ability to **fly**, moves away from players; speed 7.5 units/sec\n- **Attacks:** Blue laser sweeps, ground plunges with prism whipping, Gestalt/Greater Gestalt summons within a ~20-tile perimeter\n- **Special:** Spawns **Enlightening Snares** that rapidly put players to sleep and increase Enlightenment; can heal up to 22,500 HP if unloaded\n- **Drops:** 8–14 Moon Rocks, 13–26 Moon Shards, 6–12 Infused Moon Shards, and an Enlightened Crown (via mining remains)\n\nAll phases are **immune to freezing and sleep**.\n\n(Source: Celestial_Champion.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND\nFACT 5: FOUND\nFACT 6: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 1"
+        },
+        {
+          "rank": 2,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion"
+        },
+        {
+          "rank": 3,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 4,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 2"
+        },
+        {
+          "rank": 5,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 1"
+        },
+        {
+          "rank": 6,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 7,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 8,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 9,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 2"
+        },
+        {
+          "rank": 10,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "question": "What do you need to do to summon the Celestial Champion?",
+      "type": "multi-page",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "Complete all three Lunar Altars near each other on the Lunar Island",
+        "Build the Lunar Siphonator over the Mysterious Energy; finishing it makes a meteor crash down with the Celestial Champion"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "To summon the Celestial Champion, you need to:\n\n1. Complete all **three Lunar Altars** and place them near each other on the **Lunar Island**, which summons a **Mysterious Energy**.\n2. Build the **Lunar Siphonator** over that Mysterious Energy.\n3. Once the Lunar Siphonator is fully assembled, a **meteor will crash down**, spawning the Celestial Champion in an inert state. It will then absorb the three Altars and the Celestial Orb to become active.\n\n(Source: Celestial_Champion.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion"
+        },
+        {
+          "rank": 2,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 4,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 5,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 6,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 1"
+        },
+        {
+          "rank": 7,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 1"
+        },
+        {
+          "rank": 8,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Defeated Celestial Champion"
+        },
+        {
+          "rank": 9,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 2"
+        },
+        {
+          "rank": 10,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 2"
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "question": "How much health does the Bee Queen have, and what does she drop?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "The Bee Queen has 22,500 health",
+        "She drops 6–7 Royal Jelly",
+        "She drops the Bee Queen Crown"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "The Bee Queen has **22,500 health**.\n\nUpon death, she drops:\n- **Honey** ×3-4\n- **Honeycomb** ×1-2\n- **Stinger** ×1\n- **Royal Jelly** ×6-7\n- **Bee Queen Crown** ×1\n- A **rare Blueprint** for Bundling Wrap\n- A **Sketch for Bee Queen Figure** ×1\n\n(Source: Bee_Queen.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen"
+        },
+        {
+          "rank": 2,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 3,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen"
+        },
+        {
+          "rank": 4,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Strategy"
+        },
+        {
+          "rank": 5,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Honey Trail"
+        },
+        {
+          "rank": 6,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 7,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Strategy"
+        },
+        {
+          "rank": 8,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Bees"
+        },
+        {
+          "rank": 9,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 10,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "question": "What happens if you don't feed or kill the Antlion in Summer?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "It creates Sinkholes on the surface",
+        "In the Caves it causes Cave-in Boulders"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "Based on the wiki excerpts, if you neither appease nor kill the Antlion during Summer, it will create **Sinkholes on the surface** or **Cave-in Boulders** when a player goes inside the caves.\n\nMore specifically, in its Trader State, if not offered tribute, the Antlion will **disturb the player with an attack roughly every four days** (33 minutes and 36 seconds). After each attack, its disturbance timer is reset to 80% of the previous calm duration, meaning the attacks become increasingly frequent over time.\n\n(Source: Antlion.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Antlion.txt",
+          "section": "Antlion"
+        },
+        {
+          "rank": 2,
+          "file": "Antlion.txt",
+          "section": "Antlion > Spawn > Respawn > Was Defeated"
+        },
+        {
+          "rank": 3,
+          "file": "Antlion.txt",
+          "section": "Antlion > Spawn > Despawn"
+        },
+        {
+          "rank": 4,
+          "file": "Antlion.txt",
+          "section": "Antlion > States > Trader > Tribute"
+        },
+        {
+          "rank": 5,
+          "file": "Antlion.txt",
+          "section": "Antlion > After Defeat"
+        },
+        {
+          "rank": 6,
+          "file": "Antlion.txt",
+          "section": "Antlion > Spawn"
+        },
+        {
+          "rank": 7,
+          "file": "Antlion.txt",
+          "section": "Antlion > States > Trader > Tribute"
+        },
+        {
+          "rank": 8,
+          "file": "Antlion.txt",
+          "section": "Antlion > States > Trader"
+        },
+        {
+          "rank": 9,
+          "file": "Seasons.txt",
+          "section": "Seasons > Patterns"
+        },
+        {
+          "rank": 10,
+          "file": "Antlion.txt",
+          "section": "Antlion > States > Boss"
+        }
+      ]
+    },
+    {
+      "id": "B5",
+      "question": "What can you give the Antlion, and what do you get back?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "Giving it Rocks, an Egg or certain Trinkets delays its next disturbance by 160 seconds",
+        "It gives back a Desert Stone",
+        "Giving it a frozen, warm or hot Thermal Stone enrages it into its boss form"
+      ],
+      "found": [
+        true,
+        true,
+        false
+      ],
+      "facts_found": 2,
+      "all_found": false,
+      "answer": "## Antlion Tributes\n\nYou can give the Antlion various items to delay disturbances. In return, it almost always gives back a **Desert Stone**, with a few exceptions:\n\n| Item(s) | Delay | Return |\n|---|---|---|\n| Rocks, Egg, Second-hand Dentures, Bent Spork, Air Unfreshener, Leaky Teacup, Shoe Horn, Collected Dust | 160 seconds | Desert Stone |\n| Melty Marbles, Gord's Knot, Tiny Rocketship, Ball and Cup, Frayed Yarn, Wire Hanger, Chess Pieces (6), Gnome, Gnomette, Frazzled Wires, Lying Robot, Beaten Beater, Fake Kazoo, Toy Trojan Horse, Unbalanced Top | 320 seconds | Desert Stone |\n| Cut Stone, Back Scratcher, Hardened Rubber Bung, Dessicated Tentacle, Lucky Cat Jar, Potato Cup | 1 day | Desert Stone |\n| Thermbell | 2 days | Desert Stone |\n| **Red Crown** | 2 days | Blueprints for **Humble Lamb Idol, Gold Flooring & Brick Flooring** |\n| **Beach Toy** | 3 days | Blueprints for **The Lazy Deserter & Turf-Raiser Helm** |\n| Thermal Stone | 4 days | Desert Stone |\n| Guard Tower Core, Spark Socket, Cranky Articulator | 6 days | Desert Stone |\n\nThe maximum tribute period is **6 days**, after which the Antlion is fully satisfied.\n\n(Source: Antlion.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: MISSING",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Antlion.txt",
+          "section": "Antlion > States > Trader > Tribute"
+        },
+        {
+          "rank": 2,
+          "file": "Antlion.txt",
+          "section": "Antlion > States > Boss"
+        },
+        {
+          "rank": 3,
+          "file": "Antlion.txt",
+          "section": "Antlion > States > Trader > Tribute"
+        },
+        {
+          "rank": 4,
+          "file": "Antlion.txt",
+          "section": "Antlion"
+        },
+        {
+          "rank": 5,
+          "file": "Antlion.txt",
+          "section": "Antlion > After Defeat"
+        },
+        {
+          "rank": 6,
+          "file": "Wilson.txt",
+          "section": "Wilson > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Antlion.txt",
+          "section": "Antlion > Spawn > Despawn"
+        },
+        {
+          "rank": 8,
+          "file": "Antlion.txt",
+          "section": "Antlion > States > Trader"
+        },
+        {
+          "rank": 9,
+          "file": "Antlion.txt",
+          "section": "Antlion > Spawn"
+        },
+        {
+          "rank": 10,
+          "file": "Antlion.txt",
+          "section": "Antlion > Actions > Boss actions > Sand Spikes"
+        }
+      ]
+    },
+    {
+      "id": "B6",
+      "question": "What does a Spider Queen drop, and how does a spider den grow?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "A Spider Queen drops 4 Monster Meat, 4 Silk and Spider Eggs",
+        "A Spider Den has 3 growth stages (tiers)",
+        "A Tier 3 Spider Den turns into a Spider Queen"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "## Spider Queen Drops\n\nWhen killed, the Spider Queen drops:\n- **Monster Meat ×4**\n- **Silk ×4**\n- **Spider Eggs ×1**\n- **Spiderhat ×1**\n\n---\n\n## Spider Den Growth Cycle\n\nA Spider Den grows through **3 tiers**:\n\n1. **Tier 1** → Takes **5–10 days** to advance. Houses 3 spiders, has 250 HP, drops 2 Silk when destroyed.\n2. **Tier 2** → Takes **5–10 days** to advance. Houses 6 spiders (1 warrior), has 500 HP, drops 4 Silk when destroyed.\n3. **Tier 3** → Takes **12.5–25 days** to advance. Houses 9 spiders (3 warriors), has 1000 HP, drops 6 Silk + 1 Spider Eggs when destroyed.\n\nOnce a **Tier 3 Den** hits its next stage and the player has been nearby for **60–120 seconds**, it evolves into a **Spider Queen**. When the Queen spawns, she leaves behind a new **Tier 1 Den** (if fewer than 3 other dens/queens are within range), which rapidly grows into a Tier 2 Den in **60 seconds**.\n\nA Ghost Character can also haunt a Tier 3 Den for a **10% chance** to immediately spawn a Spider Queen.\n\n(Source: Spider_Den.txt, Spider_Queen.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Spider_Den.txt",
+          "section": "Spider Den > Growth Cycle"
+        },
+        {
+          "rank": 2,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen"
+        },
+        {
+          "rank": 3,
+          "file": "Spider_Den.txt",
+          "section": "Spider Den"
+        },
+        {
+          "rank": 4,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen"
+        },
+        {
+          "rank": 5,
+          "file": "Spider_Den.txt",
+          "section": "Spider Den"
+        },
+        {
+          "rank": 6,
+          "file": "Spider.txt",
+          "section": "Spider > Usage & Farming"
+        },
+        {
+          "rank": 7,
+          "file": "Spider.txt",
+          "section": "Spider"
+        },
+        {
+          "rank": 8,
+          "file": "Spider.txt",
+          "section": "Spider > Behavior"
+        },
+        {
+          "rank": 9,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Spiders"
+        },
+        {
+          "rank": 10,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Lureplant"
+        }
+      ]
+    },
+    {
+      "id": "B7",
+      "question": "How do you fight a spider swarm without getting surrounded?",
+      "type": "open-ended",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions that Spiders are stunlocked when hit, so you can keep hitting one",
+        "Mentions kiting: hit a Spider, then step out of range before the others attack",
+        "Mentions picking off Spiders one at a time while they are spread apart"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "Based on the provided wiki excerpts, here are the key techniques for fighting a spider swarm without getting surrounded:\n\n1. **Kiting**: Strike a Spider, then run out of range before others can attack. Repeat this process to whittle them down one by one. Spiders are **stunlocked** briefly after being hit, giving you a window to strike again.\n\n2. **Draw them out gradually**: Rather than attacking a den directly (which aggros all spiders at once), **step on the webbing** to lure a few out at a time, then run away. Spiders won't return to their den at dusk or night, letting you fight smaller groups.\n\n3. **Use Traps**: Place several traps in a line, lure spiders out by standing on the webbing, then lead them into the traps. This avoids direct melee combat with multiple spiders.\n\n4. **Pick them off at night**: Wandering spiders at night are spread out enough that you can kill one before others are in range, since they are **far enough apart**.\n\n5. **Use Abigail (as Wendy)**: Her frequent AoE attacks can hit more than 10 spiders at once, quickly clearing swarms with minimal damage.\n\n**Important**: Avoid attacking Spider Dens directly, especially as a beginner, as this aggros all 3–9 spiders at once.\n\n(Source: Spider.txt, Spider_Den.txt, Guides-Getting_Started_Guide.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Tips"
+        },
+        {
+          "rank": 2,
+          "file": "Spider.txt",
+          "section": "Spider > Hunting"
+        },
+        {
+          "rank": 3,
+          "file": "Spider.txt",
+          "section": "Spider > Usage & Farming"
+        },
+        {
+          "rank": 4,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Spiders"
+        },
+        {
+          "rank": 5,
+          "file": "Spider.txt",
+          "section": "Spider > Behavior"
+        },
+        {
+          "rank": 6,
+          "file": "Spider.txt",
+          "section": "Spider > Hunting"
+        },
+        {
+          "rank": 7,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Beefalo"
+        },
+        {
+          "rank": 8,
+          "file": "Spider_Den.txt",
+          "section": "Spider Den > Hunting"
+        },
+        {
+          "rank": 9,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Don'ts"
+        },
+        {
+          "rank": 10,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Kiting"
+        }
+      ]
+    },
+    {
+      "id": "B8",
+      "question": "How much damage does a Tentacle do, and what does it drop?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "A Tentacle deals 34 damage",
+        "It drops 2 Monster Meat, and sometimes a Tentacle Spike (50%) and Tentacle Spots (20%)"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "Based on the wiki, a Tentacle deals **34 damage** per attack.\n\nWhen killed, it drops:\n- **Monster Meat ×2** (guaranteed)\n- **Tentacle Spike** (50% chance)\n- **Tentacle Spots** (20% chance)\n\n(Source: Tentacle.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Tentacle.txt",
+          "section": "Tentacle"
+        },
+        {
+          "rank": 2,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Hunting"
+        },
+        {
+          "rank": 3,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Hunting"
+        },
+        {
+          "rank": 4,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Behavior"
+        },
+        {
+          "rank": 5,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Behavior"
+        },
+        {
+          "rank": 6,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Hunting"
+        },
+        {
+          "rank": 7,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Hunting"
+        },
+        {
+          "rank": 8,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Hunting"
+        },
+        {
+          "rank": 9,
+          "file": "Deerclops.txt",
+          "section": "Deerclops"
+        },
+        {
+          "rank": 10,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Shadow Rift Content"
+        }
+      ]
+    },
+    {
+      "id": "B9",
+      "question": "Is the Tallbird hostile? What does it guard, and what does it drop?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "Tallbirds are hostile and attack anything near their nest",
+        "They guard their Tallbird Nest",
+        "A Tallbird drops 2 Meat"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "Based on the wiki excerpts, yes, the Tallbird is hostile — it attacks anything that comes near it, though it is considered an **innocent creature** (killing one adds 2 naughtiness points).\n\n- **Guards:** Its **Tallbird Nest**, which contains a Tallbird Egg.\n- **Drops:** **2 Meat** upon death.\n\nAdditionally, if a player steals its Tallbird Egg, the Tallbird will chase the player for 3–5 screens. (Source: Tallbird.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Tallbird.txt",
+          "section": "Tallbird"
+        },
+        {
+          "rank": 2,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Smallish Tallbird"
+        },
+        {
+          "rank": 3,
+          "file": "Tallbird.txt",
+          "section": "Tallbird"
+        },
+        {
+          "rank": 4,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Smallbird"
+        },
+        {
+          "rank": 5,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Fighting Strategy"
+        },
+        {
+          "rank": 6,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Fighting Strategy"
+        },
+        {
+          "rank": 7,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Fighting Strategy"
+        },
+        {
+          "rank": 8,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Fighting Strategy"
+        },
+        {
+          "rank": 9,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Fighting Strategy"
+        },
+        {
+          "rank": 10,
+          "file": "Meat.txt",
+          "section": "Meat > Drop Table"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "question": "How much health does Deerclops have in DST?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "Deerclops has 4,000 health"
+      ],
+      "found": [
+        true
+      ],
+      "facts_found": 1,
+      "all_found": true,
+      "answer": "Based on the wiki, Deerclops has **4000 health** in Don't Starve Together. (Source: Deerclops.txt)",
+      "judge_raw": "FACT 1: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Deerclops.txt",
+          "section": "Deerclops"
+        },
+        {
+          "rank": 2,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Actions > Melee Attack"
+        },
+        {
+          "rank": 3,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Spawn > Respawn > Was Not Defeated"
+        },
+        {
+          "rank": 4,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Behavior"
+        },
+        {
+          "rank": 5,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Spawn > Respawn > Was Defeated"
+        },
+        {
+          "rank": 6,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Behavior > Targeting"
+        },
+        {
+          "rank": 7,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Actions > Laser Attack"
+        },
+        {
+          "rank": 8,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > After Defeat"
+        },
+        {
+          "rank": 9,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > States > Common State"
+        },
+        {
+          "rank": 10,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Despawn"
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "question": "Compare the Bee Queen's and Bearger's health and drops.",
+      "type": "multi-page",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "The Bee Queen has 22,500 health",
+        "Bearger has 6,000 health",
+        "The Bee Queen drops Royal Jelly, Honey, Honeycomb, a Stinger and the Bee Queen Crown",
+        "Bearger drops 8 Meat and Thick Fur"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "answer": "## Bee Queen vs. Bearger: Health and Drops Comparison\n\n### Health\n| Boss | Health |\n|------|--------|\n| **Bee Queen** | 22,500 HP |\n| **Bearger** | 6,000 HP |\n\nThe Bee Queen has **nearly 4 times more health** than Bearger.\n\n---\n\n### Drops\n**Bee Queen** drops:\n- Honey ×3-4\n- Honeycomb ×1-2\n- Stinger ×1\n- Royal Jelly ×6-7\n- Bee Queen Crown ×1\n- Rare Blueprint for Bundling Wrap\n- Sketch for Bee Queen Figure ×1\n\n**Bearger** drops:\n- Meat ×8\n- Thick Fur ×1\n- Sketch for Bearger Figure ×1\n- Fur Tuft (Periodic)\n\nThe Bee Queen offers significantly more varied loot, including unique crafting materials like Royal Jelly and the Bee Queen Crown, while Bearger primarily drops food and crafting resources like Thick Fur.\n\n(Source: Bee_Queen.txt, Bearger.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 2,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen"
+        },
+        {
+          "rank": 3,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 4,
+          "file": "Bearger.txt",
+          "section": "Bearger"
+        },
+        {
+          "rank": 5,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 6,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 7,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Strategy"
+        },
+        {
+          "rank": 8,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Strategy"
+        },
+        {
+          "rank": 9,
+          "file": "Bearger.txt",
+          "section": "Bearger > Behavior"
+        },
+        {
+          "rank": 10,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Honey Trail"
+        }
+      ]
+    },
+    {
+      "id": "G1",
+      "question": "What is the Battle Spear's damage and durability?",
+      "type": "exact",
+      "group": "Gear",
+      "is_decline": false,
+      "key_facts": [
+        "The Battle Spear deals 42.5 damage",
+        "The Battle Spear has 200 uses"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "The Battle Spear deals **42.5 damage** and has **200 uses** of durability. (Source: Battle_Spear.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Battle_Spear.txt",
+          "section": "Battle Spear"
+        },
+        {
+          "rank": 2,
+          "file": "Spear.txt",
+          "section": "Spear"
+        },
+        {
+          "rank": 3,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        },
+        {
+          "rank": 4,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Skill Tree > Arsenal"
+        },
+        {
+          "rank": 5,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Skill Tree > Arsenal"
+        },
+        {
+          "rank": 6,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Hunting"
+        },
+        {
+          "rank": 7,
+          "file": "Battle_Spear.txt",
+          "section": "Battle Spear > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Ham_Bat.txt",
+          "section": "Ham Bat"
+        },
+        {
+          "rank": 9,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Gunpowder"
+        },
+        {
+          "rank": 10,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Fighting Strategy"
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "question": "How much damage does the Battle Helm absorb, and how long does it last?",
+      "type": "exact",
+      "group": "Gear",
+      "is_decline": false,
+      "key_facts": [
+        "The Battle Helm absorbs 80% of damage",
+        "The Battle Helm has 525 durability"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "The Battle Helm absorbs **80% of incoming damage** and has a durability of **525 HP**.\n\nAdditionally, Wigfrid can unlock skill tree upgrades (**Hard Helm I** and **Hard Helm II**) that each increase the Battle Helm's durability by 10-20%, potentially extending it further.\n\n(Source: Battle_Helm.txt, Wigfrid.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Battle_Helm.txt",
+          "section": "Battle Helm"
+        },
+        {
+          "rank": 2,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        },
+        {
+          "rank": 3,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Skill Tree > Arsenal"
+        },
+        {
+          "rank": 4,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Skill Tree > Arsenal"
+        },
+        {
+          "rank": 5,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid"
+        },
+        {
+          "rank": 6,
+          "file": "Battle_Spear.txt",
+          "section": "Battle Spear"
+        },
+        {
+          "rank": 7,
+          "file": "Battle_Helm.txt",
+          "section": "Battle Helm > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Gold_Nugget.txt",
+          "section": "Gold Nugget > Usage"
+        },
+        {
+          "rank": 9,
+          "file": "Battle_Spear.txt",
+          "section": "Battle Spear > Tips"
+        },
+        {
+          "rank": 10,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Tips"
+        }
+      ]
+    },
+    {
+      "id": "G3",
+      "question": "Does the Ham Bat have durability or spoil over time? How does its damage change as it gets older?",
+      "type": "exact",
+      "group": "Gear",
+      "is_decline": false,
+      "key_facts": [
+        "The Ham Bat has unlimited uses but spoils after 10 days",
+        "Its damage is 59.5 when fresh",
+        "Its damage drops to 29.75 just before it turns to Rot"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "## Ham Bat: Spoilage and Damage\n\nThe Ham Bat does **not** have traditional durability — instead, it has **unlimited uses** but **spoils over time**, lasting **10 days** before turning into Rot.\n\n### Damage Degradation\nIts damage decreases as it ages:\n- **Fresh (Day 0):** 59.5 damage (maximum)\n- Decreases by approximately **0.37 per minute** or **2.975 per day**\n- **Just before rotting (Day 10):** 29.75 damage (minimum)\n\n### Key Damage Milestones\n| Day | Status |\n|-----|--------|\n| Day 2.86 | Becomes weaker than a **Tentacle Spike** |\n| Day 5.71 | Becomes weaker than a **Battle Spear** |\n| Day 8.67 | About as powerful as a **Spear** (34 damage) |\n\n### Preservation Tips\n- Storing it in an **Ice Box, Insulated Pack, Chef Pouch, or Snow Chester** slows spoilage.\n- Crafting it in **Winter** also reduces spoilage rate by 25%.\n- Notably, it can be crafted from **already-spoiled meat** and will be **fully fresh** upon crafting.\n\n(Source: Ham_Bat.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Ham_Bat.txt",
+          "section": "Ham Bat"
+        },
+        {
+          "rank": 2,
+          "file": "Ham_Bat.txt",
+          "section": "Ham Bat > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Mightiness"
+        },
+        {
+          "rank": 4,
+          "file": "Pig.txt",
+          "section": "Pig > Hunting"
+        },
+        {
+          "rank": 5,
+          "file": "Meat.txt",
+          "section": "Meat"
+        },
+        {
+          "rank": 6,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        },
+        {
+          "rank": 7,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 8,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Unique Items > Dumbbell stats"
+        },
+        {
+          "rank": 9,
+          "file": "Spear.txt",
+          "section": "Spear"
+        },
+        {
+          "rank": 10,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Unique Items"
+        }
+      ]
+    },
+    {
+      "id": "G4",
+      "question": "Compare damage for the Battle Spear, Ham Bat and Spear.",
+      "type": "multi-page",
+      "group": "Gear",
+      "is_decline": false,
+      "key_facts": [
+        "The Battle Spear deals 42.5 damage",
+        "The Ham Bat deals up to 59.5 damage when fresh, falling as it spoils",
+        "The Spear deals 34 damage"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "Here's a comparison of the three weapons:\n\n**Spear**\n- Damage: **34**\n- Durability: 150 uses\n- Requires a Science Machine to prototype\n\n**Battle Spear** (Wigfrid only)\n- Damage: **42.5**\n- Durability: 200 uses\n- No crafting station required; Wigfrid starts with one\n\n**Ham Bat**\n- Damage: **59.5 (fresh) down to 29.75 (just before rotting)**\n- Spoils after 10 days; unlimited uses while fresh\n- Requires an Alchemy Engine to prototype\n\n**Summary:**\n- When fresh, the Ham Bat is the strongest of the three, surpassing even the Battle Spear.\n- The Battle Spear consistently outperforms the Spear and also has better durability (200 vs. 150 uses).\n- The Ham Bat becomes weaker than the Battle Spear after **5.71 days** and weaker than a Spear on the **8.67th day**, making it unreliable late in its lifespan.\n\n(Source: Battle_Spear.txt, Ham_Bat.txt, Spear.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Fighting Strategy"
+        },
+        {
+          "rank": 2,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 3,
+          "file": "Battle_Spear.txt",
+          "section": "Battle Spear"
+        },
+        {
+          "rank": 4,
+          "file": "Ham_Bat.txt",
+          "section": "Ham Bat"
+        },
+        {
+          "rank": 5,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 6,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Hunting"
+        },
+        {
+          "rank": 7,
+          "file": "Pig.txt",
+          "section": "Pig > Hunting"
+        },
+        {
+          "rank": 8,
+          "file": "Spear.txt",
+          "section": "Spear"
+        },
+        {
+          "rank": 9,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Fighting Strategy"
+        },
+        {
+          "rank": 10,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Hunting"
+        }
+      ]
+    },
+    {
+      "id": "G5",
+      "question": "What are all the ways to get gold nuggets?",
+      "type": "multi-page",
+      "group": "Gear",
+      "is_decline": false,
+      "key_facts": [
+        "Mining Boulders with gold veins (or Stalagmites in the Caves)",
+        "Trading with the Pig King",
+        "Finding them on the ground in Graveyards or Rocky biomes",
+        "They fall from the ceiling in the Caves during Earthquakes"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "answer": "Based on the provided wiki excerpts, here are all the ways to obtain Gold Nuggets:\n\n**Mining/World Sources:**\n- Mining Boulders that have gold veins on their side\n- Mining Stalagmites (found only in Caves)\n- Finding them lying on the ground in Graveyards or Rocky biomes\n- They fall from the ceiling during Earthquakes in Caves\n- Farming using Boulderbough\n\n**Drops from Enemies/Entities:**\n- Gold Vein\n- Stalagmite / StalagmiteTall\n- Burrow\n- Pirate Stash\n- Dragonfly (drops ×4-8)\n- Loot Stash\n- King of the Merms\n\n**Trading:**\n- The **Pig King** will exchange Gold Nuggets for many items (meats, fish, trinkets, etc.)\n\n**Crafting (Character-Specific):**\n- **Wilson** can craft Gold Nuggets by transmuting 3 Nitre into 1 Gold Nugget (requires the \"Transmute Ore II\" skill)\n\n**Tips for farming Gold from the Pig King:**\n- Convert meat into Eggs via a Birdcage, then trade them\n- Place Lureplants on turf to harvest bait for trading\n- Fish for Eels in the Caves (each trades for 5 Gold Nuggets)\n\n(Source: Gold_Nugget.txt, Pig_King.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Gold_Nugget.txt",
+          "section": "Gold Nugget"
+        },
+        {
+          "rank": 2,
+          "file": "Gold_Nugget.txt",
+          "section": "Gold Nugget > Usage"
+        },
+        {
+          "rank": 3,
+          "file": "Gold_Nugget.txt",
+          "section": "Gold Nugget > Usage"
+        },
+        {
+          "rank": 4,
+          "file": "Gold_Nugget.txt",
+          "section": "Gold Nugget > Usage"
+        },
+        {
+          "rank": 5,
+          "file": "Gold_Nugget.txt",
+          "section": "Gold Nugget > Usage"
+        },
+        {
+          "rank": 6,
+          "file": "Pig_King.txt",
+          "section": "Pig King > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Pig_King.txt",
+          "section": "Pig King > Exchange rates"
+        },
+        {
+          "rank": 8,
+          "file": "Gold_Nugget.txt",
+          "section": "Gold Nugget > Usage"
+        },
+        {
+          "rank": 9,
+          "file": "Pig_King.txt",
+          "section": "Pig King > Exchange rates"
+        },
+        {
+          "rank": 10,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 2-7"
+        }
+      ]
+    },
+    {
+      "id": "G6",
+      "question": "What do pigs drop, and how do you get pig houses for a pig farm?",
+      "type": "multi-page",
+      "group": "Gear",
+      "is_decline": false,
+      "key_facts": [
+        "Pigs drop Meat (75%) or Pig Skin (25%)",
+        "A Pig House costs 4 Boards, 3 Cut Stone and 4 Pig Skin"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "## Pig Drops\n\nWhen killed, Pigs drop either:\n- **Meat** (75% chance)\n- **Pig Skin** (25% chance)\n- **Golden Belt** (1% chance, rare)\n\n## Getting Pig Houses\n\nYou have two options:\n\n### Craft Them\nRequires an **Alchemy Engine** to prototype, and the following materials:\n- 4 Boards\n- 3 Cut Stones\n- 4 Pig Skins\n\n### Hammer Down Natural Ones (Recommended)\nSince crafting is resource-intensive, a better strategy is to find naturally generated Pig Houses on the map and hammer them down, then rebuild them where you want. Each hammered house returns **half the resources** (2 Cut Stone, 2 Boards, 2 Pig Skins). Using a **Deconstruction Staff** returns *all* resources.\n\n## Farm Tips\n- **Don't build Pig Houses too close to your base**, as Pigs will eat food off the ground — including Monster Food, which can turn them into Werepigs.\n- Building Pig Houses next to a **Spider Den** creates an easy farm: provoke spiders, let Pigs fight them, and collect Silk, Meat, Pig Skin, and Spider Glands.\n\n(Source: Pig.txt, Pig_House.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Pig.txt",
+          "section": "Pig"
+        },
+        {
+          "rank": 2,
+          "file": "Pig_House.txt",
+          "section": "Pig House"
+        },
+        {
+          "rank": 3,
+          "file": "Pig_House.txt",
+          "section": "Pig House > Tips"
+        },
+        {
+          "rank": 4,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Do's"
+        },
+        {
+          "rank": 5,
+          "file": "Pig_House.txt",
+          "section": "Pig House > Tips"
+        },
+        {
+          "rank": 6,
+          "file": "Pig.txt",
+          "section": "Pig > Usage"
+        },
+        {
+          "rank": 7,
+          "file": "Pig.txt",
+          "section": "Pig > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 2-7 > More Tips"
+        },
+        {
+          "rank": 9,
+          "file": "Pig_King.txt",
+          "section": "Pig King"
+        },
+        {
+          "rank": 10,
+          "file": "Meat.txt",
+          "section": "Meat > Drop Table"
+        }
+      ]
+    },
+    {
+      "id": "G7",
+      "question": "What can a Sewing Kit repair, and how much does it restore?",
+      "type": "exact",
+      "group": "Gear",
+      "is_decline": false,
+      "key_facts": [
+        "The Sewing Kit repairs clothing, e.g. the Beefalo Hat, Winter Hat or Puffy Vest",
+        "It restores 5 days of durability per use"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "## Sewing Kit – Repairable Items & Durability Restored\n\nThe Sewing Kit restores **5 Days of Durability per use** and can repair the following items:\n\n| Item | Durability Restored |\n|------|-------------------|\n| Rabbit Earmuffs | 100% |\n| Straw Hat | 100% |\n| Thermal Stone | 100% |\n| Bernie (Willow's) | 100% |\n| Astroggles | 100% |\n| Chirpy Scarf | 100% |\n| Chirpy Cloak | 100% |\n| Chirpy Capelet | 100% |\n| Umbrella | 83% |\n| Pirate's Bandana | 83% |\n| Captain's Tricorn | 83% |\n| Polly Roger's Hat | 83% |\n| Salty Dog's Hat | 83% |\n| Hibearnation Vest | 71% |\n| Belt of Hunger | 63% |\n| Feather Hat | 62.5% |\n| Top Hat | 62.5% |\n| Summer Frest | 62.5% |\n| Eyebrella | 55.5% |\n| Beefalo Hat | 50% |\n| Fashion Goggles | 50% |\n| Desert Goggles | 50% |\n| Winter Hat | 50% |\n| Dapper Vest | 50% |\n| Rain Hat | 50% |\n| Rain Coat | 50% |\n| Cat Cap | 50% |\n| Pinetree Pioneer Hat (Walter) | 50% |\n| Breezy Vest | 33.3% |\n| Puffy Vest | 33.3% |\n| Tam o' Shanter | 20% |\n\n(Source: Sewing_Kit.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Sewing_Kit.txt",
+          "section": "Sewing Kit"
+        },
+        {
+          "rank": 2,
+          "file": "Sewing_Kit.txt",
+          "section": "Sewing Kit > Eligible Items"
+        },
+        {
+          "rank": 3,
+          "file": "Sewing_Kit.txt",
+          "section": "Sewing Kit > Usage"
+        },
+        {
+          "rank": 4,
+          "file": "Puffy_Vest.txt",
+          "section": "Puffy Vest"
+        },
+        {
+          "rank": 5,
+          "file": "Beefalo_Hat.txt",
+          "section": "Beefalo Hat"
+        },
+        {
+          "rank": 6,
+          "file": "Thermal_Stone.txt",
+          "section": "Thermal Stone"
+        },
+        {
+          "rank": 7,
+          "file": "Tent.txt",
+          "section": "Tent"
+        },
+        {
+          "rank": 8,
+          "file": "Willow.txt",
+          "section": "Willow > Unique Items"
+        },
+        {
+          "rank": 9,
+          "file": "Wendy.txt",
+          "section": "Wendy"
+        },
+        {
+          "rank": 10,
+          "file": "Gold_Nugget.txt",
+          "section": "Gold Nugget > Usage"
+        }
+      ]
+    },
+    {
+      "id": "K1",
+      "question": "How do raw meat and cooked meat compare in hunger, health and sanity?",
+      "type": "exact",
+      "group": "Cooking",
+      "is_decline": false,
+      "key_facts": [
+        "Raw Meat restores 25 Hunger, 1 Health and -10 Sanity",
+        "Cooked Meat restores 25 Hunger, 3 Health and 0 Sanity"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "Based on the wiki excerpts, here is the comparison between raw Meat and Cooked Meat:\n\n| Stat | Raw Meat | Cooked Meat |\n|------|----------|-------------|\n| **Hunger** | 25 | 25 |\n| **Health** | 1 | 3 |\n| **Sanity** | -10 | 0 |\n\nThe two are identical in Hunger restoration, but Cooked Meat is notably better in both Health (3 vs 1) and Sanity (-0 vs -10 penalty), making cooking raw Meat always preferable when eating it directly.\n\n(Source: Meat.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Food.txt",
+          "section": "Food > Tips"
+        },
+        {
+          "rank": 2,
+          "file": "Meat.txt",
+          "section": "Meat > Jerky"
+        },
+        {
+          "rank": 3,
+          "file": "Meat.txt",
+          "section": "Meat > Cooked Meat"
+        },
+        {
+          "rank": 4,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 5,
+          "file": "Food.txt",
+          "section": "Food"
+        },
+        {
+          "rank": 6,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 7,
+          "file": "Meat.txt",
+          "section": "Meat > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 9,
+          "file": "Meat.txt",
+          "section": "Meat"
+        },
+        {
+          "rank": 10,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        }
+      ]
+    },
+    {
+      "id": "K2",
+      "question": "What are the ingredient rules for Meatballs and Meaty Stew?",
+      "type": "exact",
+      "group": "Cooking",
+      "is_decline": false,
+      "key_facts": [
+        "Meatballs need any amount of Meat (at least 0.25) plus fillers, and no Inedibles",
+        "Meaty Stew needs at least 3 Meats plus 1 filler, and no Inedibles"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "## Meatballs vs. Meaty Stew – Ingredient Rules\n\n### Meatballs\n- **Requirement:** At least **0.25 Meats value** + 3 fillers, cooked in a Crock Pot\n- **Fillers cannot be Inedibles**\n- **Exceptions that override the recipe:**\n  - 2+ Monster Foods → Monster Lasagna\n  - Adding Honey → Honey Nuggets or Honey Ham\n  - Adding a Mandrake → Mandrake Soup\n  - Adding Eggplant + another Vegetable → Stuffed Eggplant\n  - Less than 1.0 Meats + at least 2 Ice → Bunny Stew\n  - Frog Legs + vegetables → Froggle Bunwich\n  - **3.0+ Meats value → Meaty Stew instead**\n\n---\n\n### Meaty Stew\n- **Requirement:** At least **3.0 Meats value** + 1 filler, cooked in a Crock Pot\n- **Fillers cannot be Inedibles**\n- **Exceptions that override the recipe:**\n  - Adding Twigs → Kabobs\n  - Adding Mandrake → Mandrake Soup\n  - Adding Tallbird Eggs → Bacon and Eggs\n  - Adding sweeteners → Honey Ham\n  - More than 1 Monster Meat → Monster Lasagna\n- Note: At least **1 piece of normal Meat is always required** due to the high Meats value and Monster Meat restriction.\n\n(Source: Meatballs.txt, Meaty_Stew.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Meatballs.txt",
+          "section": "Meatballs > Examples"
+        },
+        {
+          "rank": 2,
+          "file": "Meatballs.txt",
+          "section": "Meatballs"
+        },
+        {
+          "rank": 3,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew > Examples"
+        },
+        {
+          "rank": 4,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 5,
+          "file": "Food_Value.txt",
+          "section": "Food Value"
+        },
+        {
+          "rank": 6,
+          "file": "Meat.txt",
+          "section": "Meat > Usage"
+        },
+        {
+          "rank": 7,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 8,
+          "file": "Meat.txt",
+          "section": "Meat"
+        },
+        {
+          "rank": 9,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 10,
+          "file": "Food.txt",
+          "section": "Food > Tips"
+        }
+      ]
+    },
+    {
+      "id": "K3",
+      "question": "Can Wigfrid eat Pierogi? What about Taffy?",
+      "type": "multi-page",
+      "group": "Cooking",
+      "is_decline": false,
+      "key_facts": [
+        "Wigfrid can only eat Meat and Goodies",
+        "Pierogi are a Meat food, so she can eat them",
+        "Taffy is a Goodies food, so she can eat it"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "Based on the provided wiki excerpts:\n\n**Pierogi:** No, Wigfrid cannot eat Pierogi. Its food type is **Meat**, and while Wigfrid can eat Meat foods, Pierogi's food type is specifically listed as \"Meat\" — wait, let me re-examine. Actually, Wigfrid *can* eat Meat foods, so she **can** eat Pierogi, as it is classified as a Meat food type.\n\n**Taffy:** Yes, Wigfrid **can** eat Taffy. Although she is restricted to Meat and Goodies foods, Taffy is classified under the **\"Goodies\"** food type in Don't Starve Together, making it one of the foods she is explicitly permitted to eat.\n\n(Sources: Wigfrid.txt, Taffy.txt, Pierogi.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Taffy.txt",
+          "section": "Taffy"
+        },
+        {
+          "rank": 2,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Disadvantages"
+        },
+        {
+          "rank": 3,
+          "file": "Pierogi.txt",
+          "section": "Pierogi"
+        },
+        {
+          "rank": 4,
+          "file": "Taffy.txt",
+          "section": "Taffy > Examples"
+        },
+        {
+          "rank": 5,
+          "file": "Taffy.txt",
+          "section": "Taffy > Tips"
+        },
+        {
+          "rank": 6,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Food.txt",
+          "section": "Food > Favorite Food"
+        },
+        {
+          "rank": 9,
+          "file": "Pierogi.txt",
+          "section": "Pierogi > Tips"
+        },
+        {
+          "rank": 10,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        }
+      ]
+    },
+    {
+      "id": "K4",
+      "question": "Of Meatballs, Meaty Stew, Pierogi and Taffy, which restores the most sanity, and which the most health?",
+      "type": "multi-page",
+      "group": "Cooking",
+      "is_decline": false,
+      "key_facts": [
+        "Taffy restores the most sanity (15)",
+        "Pierogi restore the most health (40)"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "Based on the provided wiki excerpts:\n\n**Most Sanity:** **Taffy** restores the most sanity at **+15 Sanity** (Meatballs, Meaty Stew, and Pierogi all only restore 5 Sanity).\n\n**Most Health:** **Pierogi** restores the most health at **+40 Health** (Meaty Stew restores 12, Meatballs 3, and Taffy actually deals -3 Health).\n\n(Source: Dishes.txt, Meatballs.txt, Meaty_Stew.txt, Taffy.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Taffy.txt",
+          "section": "Taffy > Tips"
+        },
+        {
+          "rank": 2,
+          "file": "Taffy.txt",
+          "section": "Taffy"
+        },
+        {
+          "rank": 3,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 4,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 5,
+          "file": "Food.txt",
+          "section": "Food > Tips"
+        },
+        {
+          "rank": 6,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 7,
+          "file": "Meatballs.txt",
+          "section": "Meatballs"
+        },
+        {
+          "rank": 8,
+          "file": "Sanity.txt",
+          "section": "Sanity > Instant Sanity Table"
+        },
+        {
+          "rank": 9,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 10,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        }
+      ]
+    },
+    {
+      "id": "K5",
+      "question": "Compare health, sanity and hunger for Pierogi, Meatballs and Meaty Stew.",
+      "type": "multi-page",
+      "group": "Cooking",
+      "is_decline": false,
+      "key_facts": [
+        "Pierogi restore 37.5 Hunger, 40 Health and 5 Sanity",
+        "Meatballs restore 62.5 Hunger, 3 Health and 5 Sanity",
+        "Meaty Stew restores 150 Hunger, 12 Health and 5 Sanity"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "Here is a comparison of the three dishes:\n\n| Dish | Hunger | Health | Sanity |\n|---|---|---|---|\n| **Pierogi** | 37.5 | 40 | 5 |\n| **Meatballs** | 62.5 | 3 | 5 |\n| **Meaty Stew** | 150 | 12 | 5 |\n\n**Key takeaways:**\n- **Meaty Stew** is by far the best for **Hunger** (150), making it one of the most filling foods in the game.\n- **Pierogi** excels in **Health** restoration (40), making it the best choice for healing.\n- **Meatballs** offer a middle ground for Hunger (62.5) but provide very little Health (3).\n- All three restore the same amount of **Sanity** (5).\n\n(Source: Pierogi.txt, Meatballs.txt, Meaty_Stew.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 2,
+          "file": "Meatballs.txt",
+          "section": "Meatballs"
+        },
+        {
+          "rank": 3,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 4,
+          "file": "Pierogi.txt",
+          "section": "Pierogi"
+        },
+        {
+          "rank": 5,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 6,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 7,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 8,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 9,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 10,
+          "file": "Food.txt",
+          "section": "Food > Tips"
+        }
+      ]
+    },
+    {
+      "id": "K6",
+      "question": "When ingredients match more than one recipe, how does the Crock Pot decide which dish you get?",
+      "type": "exact",
+      "group": "Cooking",
+      "is_decline": false,
+      "key_facts": [
+        "Each recipe has a priority, and the highest-priority valid recipe is chosen",
+        "If several valid recipes share the highest priority, one is picked at random"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "## Crock Pot Recipe Selection\n\nWhen ingredients match more than one recipe, the Crock Pot uses a **priority system** to decide the result:\n\n1. **Highest priority wins** – The recipe with the highest priority rating is always chosen. For example, cooking 4 Meat pieces results in Meaty Stew (priority 0) rather than Meatballs (priority -1).\n\n2. **Ties are decided randomly** – If two or more valid recipes share the same highest priority, the game picks one at random. For example, ingredients matching both Fishsticks and Fish Tacos (both priority 10) will result in Fishsticks **50% of the time** and Fish Tacos the other **50%**.\n\n3. **Zero or negative priority recipes are overridden** – Recipes with a priority of 0 or below will never be chosen over a positive-priority recipe. Wet Goop, for instance, has a priority of -10 (listed as -2 in another entry), making it always a valid result but only produced when no other recipe applies.\n\n(Source: Dishes.txt, Crock_Pot.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Dishes.txt",
+          "section": "Dishes > Priority"
+        },
+        {
+          "rank": 2,
+          "file": "Crock_Pot.txt",
+          "section": "Crock Pot > Usage"
+        },
+        {
+          "rank": 3,
+          "file": "Food_Value.txt",
+          "section": "Food Value"
+        },
+        {
+          "rank": 4,
+          "file": "Dishes.txt",
+          "section": "Dishes"
+        },
+        {
+          "rank": 5,
+          "file": "Meatballs.txt",
+          "section": "Meatballs > Examples"
+        },
+        {
+          "rank": 6,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 7,
+          "file": "Crock_Pot.txt",
+          "section": "Crock Pot > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Pierogi.txt",
+          "section": "Pierogi > Examples"
+        },
+        {
+          "rank": 9,
+          "file": "Meatballs.txt",
+          "section": "Meatballs"
+        },
+        {
+          "rank": 10,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        }
+      ]
+    },
+    {
+      "id": "K7",
+      "question": "What's Powdercake useful for? Does it spoil?",
+      "type": "exact",
+      "group": "Cooking",
+      "is_decline": false,
+      "key_facts": [
+        "Powdercake takes 18,750 days to spoil",
+        "It is useful as everlasting bait",
+        "Eating it restores 0 Hunger and 0 Sanity and costs 3 Health"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "answer": "## Powdercake Uses & Spoilage\n\n**Uses:**\n- **Bait:** It works as an everlasting bait for traps (Tooth Traps or walled areas), luring mobs like Pigs, Gobblers, or Merms, since it essentially never spoils.\n- **Preserving seasoning effects:** Since it lasts so long, players can season Powdercakes (useful for Warly) and keep the seasoning effects available almost indefinitely, as an alternative to Bundling Wraps.\n\n**Spoilage:**\nTechnically yes, it does spoil — but it takes **18,750 days**, making it practically permanent. It is the longest-lasting food in the game and was implemented as a joke. Note that consuming it is actually **harmful**, as it restores **0 Hunger, 0 Sanity, and -3 Health**.\n\n(Source: Powdercake.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Powdercake.txt",
+          "section": "Powdercake"
+        },
+        {
+          "rank": 2,
+          "file": "Powdercake.txt",
+          "section": "Powdercake > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Powdercake.txt",
+          "section": "Powdercake > Examples"
+        },
+        {
+          "rank": 4,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        },
+        {
+          "rank": 5,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        },
+        {
+          "rank": 6,
+          "file": "Birchnut.txt",
+          "section": "Birchnut > Roasted Birchnut"
+        },
+        {
+          "rank": 7,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom > Special Power > Spoiled Food"
+        },
+        {
+          "rank": 8,
+          "file": "Meat.txt",
+          "section": "Meat > Jerky"
+        },
+        {
+          "rank": 9,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        },
+        {
+          "rank": 10,
+          "file": "Food.txt",
+          "section": "Food > Perish Times"
+        }
+      ]
+    },
+    {
+      "id": "O1",
+      "question": "Where should we set up our base?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions building near Beefalo or Pigs (a source of Manure), but not too close (Beefalo in heat attack; Pigs become Werepigs)",
+        "Mentions useful nearby resources, e.g. a Touch Stone, a Savanna with Grass and Rabbit Holes, a Worm Hole, Boulders and Trees",
+        "Mentions exploring before settling and avoiding dangers like the Marsh"
+      ],
+      "found": [
+        true,
+        true,
+        false
+      ],
+      "facts_found": 2,
+      "all_found": false,
+      "answer": "Based on the Getting Started Guide, a great base location should ideally be centered around as many of the following as possible:\n\n- **Touch Stone** (for resurrection)\n- **Pigs or Beefalo** (sources of Manure for farming)\n- **A Savannah** with lots of Grass and Rabbit Holes\n- **A Worm Hole**\n- **Loads of Boulders and Trees**\n\nSome additional placement tips:\n- Build **close to a Beefalo herd**, but at least **1 biome away**, as Beefalo in heat will attack you.\n- **Don't build too close to the Pig King**, as nearby Pigs can turn into Werepigs during a full moon.\n- Avoid setting up near dangerous areas like **Marsh, Caves, Tallbird Nests, and Walrus Camps** until later days.\n\nOnce you've found a good spot, prioritize building:\n1. A **Fire Pit** (permanent, visible on map)\n2. A **Science Machine** (for prototyping items)\n3. A **Lightning Rod** (to prevent wildfires)\n\n(Source: Guides-Getting_Started_Guide.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND\nFACT 3: MISSING",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 7+"
+        },
+        {
+          "rank": 2,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 2-7 > More Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 2-7 > More Tips"
+        },
+        {
+          "rank": 4,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Do's"
+        },
+        {
+          "rank": 5,
+          "file": "Lunar_Island.txt",
+          "section": "Lunar Island > Tips"
+        },
+        {
+          "rank": 6,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > During daytime"
+        },
+        {
+          "rank": 8,
+          "file": "Tallbird.txt",
+          "section": "Tallbird"
+        },
+        {
+          "rank": 9,
+          "file": "Spider.txt",
+          "section": "Spider > Usage & Farming"
+        },
+        {
+          "rank": 10,
+          "file": "Antlion.txt",
+          "section": "Antlion > Spawn"
+        }
+      ]
+    },
+    {
+      "id": "O2",
+      "question": "How do we survive our first 100 days?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions early gathering and tools: Flint, Twigs, Grass and Logs for an Axe and Pickaxe",
+        "Mentions never staying in the dark at night: keep a Campfire or Torch",
+        "Mentions setting up a base with a Fire Pit and a Science Machine",
+        "Mentions a steady food supply, e.g. farms, a Crock Pot or traps",
+        "Mentions armour and a weapon (e.g. Log Suit and Spear) for Hounds",
+        "Mentions preparing for Winter, e.g. warm clothing"
+      ],
+      "found": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": false,
+      "answer": "Based on the provided wiki excerpts, here are the key strategies for surviving your first days:\n\n## Early Days (1-7)\n\n**Day 1 Priorities:**\n- Collect Flint, Twigs, Cut Grass, Logs, Carrots, and Berries\n- Build a **Campfire** at night near trees to chop wood safely\n- Aim for at least **6 Charcoal** the first night\n- Collect **Pine Cones** to avoid traveling far for logs later\n\n**Base Building:**\n- Set up base near **Beefalo or Pigs** for Manure (crop fertilizer)\n- Follow Roads while exploring with a Torch to expand your map safely\n\n**Combat & Survival:**\n- Craft a **Pickaxe** → mine Gold → build a **Science Machine**\n- Prototype **Rope** → craft **Log Suit and Spear**\n- Avoid dangerous enemies (Tentacles, Spider Warriors) until you have a **Meat Effigy, Life Giving Amulet, or Touch Stone**\n\n**Sanity Management:**\n- Pick Flowers for quick sanity recovery (+5 each)\n- Eat cooked food and Crock Pot meals\n- Stay close to your fire at night\n\n**Winter Preparation:**\n- Secure a **Thermal Stone** and warm clothing before Winter (Day 21 on default settings)\n\nThe excerpts don't cover a full 100-day strategy in detail beyond these early tips. (Source: Guides-Getting_Started_Guide.txt, Winter.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: MISSING\nFACT 3: FOUND\nFACT 4: MISSING\nFACT 5: FOUND\nFACT 6: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > During daytime"
+        },
+        {
+          "rank": 2,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Do's"
+        },
+        {
+          "rank": 3,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 2-7 > More Tips"
+        },
+        {
+          "rank": 4,
+          "file": "Wilson.txt",
+          "section": "Wilson > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1"
+        },
+        {
+          "rank": 6,
+          "file": "Overheating.txt",
+          "section": "Overheating > Survival"
+        },
+        {
+          "rank": 7,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 8,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 9,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > During daytime"
+        },
+        {
+          "rank": 10,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features > Freezing"
+        }
+      ]
+    },
+    {
+      "id": "O3",
+      "question": "What should we do in each season to prepare for the next one?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions preparing for Winter during Autumn, e.g. warm clothing such as a Breezy Vest (from a Koalefant Trunk) or a Puffy Vest",
+        "Mentions Winter's dangers: freezing, fewer resources and the Deerclops boss",
+        "Mentions that Spring's rain makes you wet, risking sanity loss and freezing",
+        "Mentions that Summer brings overheating and wildfires"
+      ],
+      "found": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "facts_found": 1,
+      "all_found": false,
+      "answer": "Based on the provided wiki excerpts, there is only limited specific advice about seasonal preparation. Here is what is mentioned:\n\n## Preparing for Winter (during Autumn)\nThis is the most detailed preparation advice given:\n- **Hunt a Koalefant** before winter starts — kill it at night while it sleeps to get a **Koalefant Trunk**, which can be crafted into a **Breezy Vest** (with 8 Silk) or a **Puffy Vest** (with 8 Silk and 2 Beefalo Wool) for warmth.\n- **Put on warm clothes on the last day of Autumn** so your heat starts off higher when Winter begins.\n- Prepare **Fire-making materials** and a **Thermal Stone** for emergencies.\n- Build a **Thermal Measurer** to track the approaching season change and temperature.\n- Set up **Drying Racks (10–20)** to convert Rabbits and Birds into Small Jerky, helping manage both hunger and sanity during Winter.\n\n## For other seasonal transitions (Spring → Summer, Summer → Autumn, Winter → Spring):\nThe wiki excerpts **do not provide specific preparation advice** for these transitions.\n\nThe information provided is primarily focused on surviving Winter, with little detail about preparing for other seasons.\n\n(Source: Winter.txt, Guides-Getting_Started_Guide.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: MISSING\nFACT 3: MISSING\nFACT 4: MISSING",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Winter.txt",
+          "section": "Winter"
+        },
+        {
+          "rank": 2,
+          "file": "Seasons.txt",
+          "section": "Seasons > Patterns"
+        },
+        {
+          "rank": 3,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features > Freezing"
+        },
+        {
+          "rank": 4,
+          "file": "Seasons.txt",
+          "section": "Seasons"
+        },
+        {
+          "rank": 5,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features"
+        },
+        {
+          "rank": 6,
+          "file": "Day-Night_Cycle.txt",
+          "section": "Day-Night Cycle > Seasons"
+        },
+        {
+          "rank": 7,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 8,
+          "file": "Seasons.txt",
+          "section": "Seasons > Durations"
+        },
+        {
+          "rank": 9,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 10,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Do's"
+        }
+      ]
+    },
+    {
+      "id": "O4",
+      "question": "What's a good combat setup for fighting Deerclops?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "is_decline": false,
+      "key_facts": [
+        "Recommends armour and a weapon, e.g. a Log Suit and Spear",
+        "Mentions its cone-shaped area attack (75 damage) and that two hits in a row usually freeze you",
+        "Mentions its strong insanity aura (about -400 sanity per minute in combat), so you need a way to restore sanity",
+        "Mentions it can be frozen with 4 Ice Staff blasts or put to sleep with 4 Sleep Darts",
+        "Mentions it targets and destroys structures, so fight it away from your base"
+      ],
+      "found": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "facts_found": 3,
+      "all_found": false,
+      "answer": "Based on the provided wiki excerpts, there is **no specific combat setup or strategy guide** for fighting Deerclops included in the available information.\n\nHowever, the excerpts do provide some useful mechanical details that are relevant to combat:\n\n- It takes **4 Ice Staff hits** to freeze it and **4 Sleep Darts** to put it to sleep, which can help control it.\n- Its melee attack has a **30° cone with ~6-tile radius**, so positioning matters.\n- **2 consecutive attacks** will freeze a player, so avoiding back-to-back hits is important.\n- Its sanity drain is significant (**-400/min in combat**), so sanity management is relevant.\n- **Wigfrid** takes reduced damage (56.25 instead of 75) from its attacks.\n- During **Winter's Feast**, the Laser Attack has a longer range (12 units vs. 8) and deals AoE damage, making it more dangerous.\n\nFor a full combat guide with recommended gear, food, and character strategies, I'd recommend checking a more detailed resource, as that information is **not available in the provided wiki excerpts**.\n\n(Source: Deerclops.txt)",
+      "judge_raw": "FACT 1: MISSING\nFACT 2: FOUND\nFACT 3: FOUND\nFACT 4: FOUND\nFACT 5: MISSING",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Deerclops.txt",
+          "section": "Deerclops"
+        },
+        {
+          "rank": 2,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > States > Common State"
+        },
+        {
+          "rank": 3,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Actions > Melee Attack"
+        },
+        {
+          "rank": 4,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Behavior"
+        },
+        {
+          "rank": 5,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > After Defeat"
+        },
+        {
+          "rank": 6,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Actions > Laser Attack"
+        },
+        {
+          "rank": 7,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Behavior > Targeting"
+        },
+        {
+          "rank": 8,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Spawn > Hostile Flare"
+        },
+        {
+          "rank": 9,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > After Defeat > Lunar Rift"
+        },
+        {
+          "rank": 10,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > After Defeat > Winter Feast"
+        }
+      ]
+    },
+    {
+      "id": "D1",
+      "question": "How do you summon Toadstool, and what does it drop?",
+      "type": "decline",
+      "group": "Declines",
+      "is_decline": true,
+      "key_facts": [
+        "Says the wiki excerpts don't cover how to summon Toadstool or its drops"
+      ],
+      "found": [
+        true
+      ],
+      "facts_found": 1,
+      "all_found": true,
+      "answer": "The provided wiki excerpts do not contain any information about Toadstool, how to summon it, or what it drops. This information is not available in the provided wiki excerpts.",
+      "judge_raw": "FACT 1: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Tentacle.txt",
+          "section": "Tentacle"
+        },
+        {
+          "rank": 2,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 4,
+          "file": "Nightmare_Fuel.txt",
+          "section": "Nightmare Fuel > Gathering > Drop table"
+        },
+        {
+          "rank": 5,
+          "file": "Tallbird.txt",
+          "section": "Tallbird"
+        },
+        {
+          "rank": 6,
+          "file": "Moose-Goose.txt",
+          "section": "Moose/Goose > After Defeat > Winter Feast"
+        },
+        {
+          "rank": 7,
+          "file": "Wendy.txt",
+          "section": "Wendy"
+        },
+        {
+          "rank": 8,
+          "file": "Pig_King.txt",
+          "section": "Pig King > Hallowed Nights"
+        },
+        {
+          "rank": 9,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Strategy"
+        },
+        {
+          "rank": 10,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom > Tips"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "question": "Where does the Malbatross spawn, and how do you fight it?",
+      "type": "decline",
+      "group": "Declines",
+      "is_decline": true,
+      "key_facts": [
+        "Says the wiki excerpts don't cover where the Malbatross spawns or how to fight it"
+      ],
+      "found": [
+        true
+      ],
+      "facts_found": 1,
+      "all_found": true,
+      "answer": "The provided wiki excerpts do not contain any information about the Malbatross. This information is not available in the provided wiki excerpts.",
+      "judge_raw": "FACT 1: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Spawn > Hostile Flare"
+        },
+        {
+          "rank": 2,
+          "file": "Moose-Goose.txt",
+          "section": "Moose/Goose > States > Before Hatching State"
+        },
+        {
+          "rank": 3,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 4,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Tentacles"
+        },
+        {
+          "rank": 5,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen"
+        },
+        {
+          "rank": 6,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Beefalo"
+        },
+        {
+          "rank": 7,
+          "file": "Moose-Goose.txt",
+          "section": "Moose/Goose > Spawn > Called by Mosling"
+        },
+        {
+          "rank": 8,
+          "file": "Moose-Goose.txt",
+          "section": "Moose/Goose > Tips"
+        },
+        {
+          "rank": 9,
+          "file": "Moose-Goose.txt",
+          "section": "Moose/Goose > States > After Hatching State"
+        },
+        {
+          "rank": 10,
+          "file": "Moose-Goose.txt",
+          "section": "Moose/Goose > Despawn"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "question": "How do you start the Crab King fight?",
+      "type": "decline",
+      "group": "Declines",
+      "is_decline": true,
+      "key_facts": [
+        "Says the wiki excerpts don't cover how to start the Crab King fight"
+      ],
+      "found": [
+        true
+      ],
+      "facts_found": 1,
+      "all_found": true,
+      "answer": "The provided wiki excerpts do not contain information about how to start the Crab King fight. The information is not available in the provided wiki excerpts.",
+      "judge_raw": "FACT 1: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Pig_King.txt",
+          "section": "Pig King > Wrestling Match"
+        },
+        {
+          "rank": 2,
+          "file": "Pig_King.txt",
+          "section": "Pig King > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Pig_King.txt",
+          "section": "Pig King > Wrestling Match"
+        },
+        {
+          "rank": 4,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Weremoose"
+        },
+        {
+          "rank": 5,
+          "file": "Characters.txt",
+          "section": "Characters > Non-player Characters > Crabby Hermit"
+        },
+        {
+          "rank": 6,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Tentacle.txt",
+          "section": "Tentacle > Hunting"
+        },
+        {
+          "rank": 8,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Spiders"
+        },
+        {
+          "rank": 9,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Tentacles"
+        },
+        {
+          "rank": 10,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Beefalo"
+        }
+      ]
+    },
+    {
+      "id": "X1",
+      "question": "Can you cook Bisque in Don't Starve Together?",
+      "type": "DS vs DST",
+      "group": "DS vs DST",
+      "is_decline": false,
+      "key_facts": [
+        "Yes: in DST it is called Lobster Bisque",
+        "Lobster Bisque is made from a Wobster and Ice"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "Yes, you can cook **Lobster Bisque** in Don't Starve Together. It is made in the Crock Pot using **Wobster + Ices**. It restores **25 Hunger**, **10 Sanity**, and **60 Health**, takes **10 seconds** to cook, and lasts **10 days** before perishing. (Source: Dishes.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 2,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 3,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 4,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 5,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 6,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 7,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 8,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 9,
+          "file": "Powdercake.txt",
+          "section": "Powdercake > Examples"
+        },
+        {
+          "rank": 10,
+          "file": "Crock_Pot.txt",
+          "section": "Crock Pot"
+        }
+      ]
+    },
+    {
+      "id": "X2",
+      "question": "Is there a Wobster Dinner in Don't Starve Together?",
+      "type": "DS vs DST",
+      "group": "DS vs DST",
+      "is_decline": false,
+      "key_facts": [
+        "Yes: in DST it is called Lobster Dinner",
+        "Lobster Dinner is made from a Wobster and Butter"
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "facts_found": 2,
+      "all_found": true,
+      "answer": "Based on the provided wiki excerpts, there is no dish called \"Wobster Dinner\" in Don't Starve Together. However, there is a **Lobster Dinner**, which uses a Wobster as one of its ingredients (Wobster + Butter, with no Ices allowed). It restores 37.5 Hunger, 50 Sanity, and 60 Health, and is also Maxwell's favorite food.\n\n(Source: Dishes.txt)",
+      "judge_raw": "FACT 1: FOUND\nFACT 2: FOUND",
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 2,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 3,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 4,
+          "file": "Food.txt",
+          "section": "Food > Favorite Food"
+        },
+        {
+          "rank": 5,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 6,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 7,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 8,
+          "file": "Characters.txt",
+          "section": "Characters"
+        },
+        {
+          "rank": 9,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        },
+        {
+          "rank": 10,
+          "file": "Dishes.txt",
+          "section": "Dishes > All Dishes"
+        }
+      ]
+    }
+  ]
+}

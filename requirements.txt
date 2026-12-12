@@ -8,3 +8,5 @@ tabulate
 beautifulsoup4
 streamlit
 pandas
+bm25s
+PyStemmer

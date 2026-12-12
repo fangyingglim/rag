@@ -1,12 +1,11 @@
 import os
-import re
 from pathlib import Path
 import psycopg
 from pgvector.psycopg import register_vector
 from dotenv import load_dotenv
 from embeddings import embed_question
+from bm25 import BM25Index
 from client import chat, CLAUDE_MODEL
-from prompts import PROMPT_V1
 from logger import Logger
 
 load_dotenv()
@@ -14,116 +13,96 @@ conn = psycopg.connect(os.getenv("DATABASE_URL"))
 register_vector(conn)
 logger = Logger()
 
-def retrieve_top_k(query_vector, top_k=5) -> list[tuple]:
-    # <=> means the cosine distance between two vectors,
-    # so embedding <=> %s means cosine distance between embedding and query_vector
-    cur = conn.execute(
-        """
-        SELECT text, source, embedding <=> %s AS cosine_distance 
-        FROM chunks 
-        ORDER BY embedding <=> %s
-        LIMIT %s
-        """, 
-        (query_vector, query_vector, top_k)
-    )
-    rows = cur.fetchall() # read the data
-    if not rows:
+# Hybrid search: vector search + BM25 keyword search, fused with weighted RRF (reciprocal rank fusion).
+# score = 1/(60 + vector rank) + 0.2 * 1/(60 + BM25 rank). RRF scores barely change from rank to rank
+# (rank 1 = 0.0164, rank 10 = 0.0143), so a BM25 #1 at weight 0.2 (+0.0033) can still lift a chunk ~15 vector places.
+# Weight 0.2 from the 2026-12-05 sweep (bm25s, vs vector-only by MRR): 0.1 = 5 better / 0 worse, 0.2 = 5 / 1,
+# 0.3 = 6 / 2 (best average, more losses), 0.5 = 6 / 6. Higher weights let keyword noise in.
+KEYWORD_WEIGHT = 0.2
+RRF_K = 60
+CANDIDATES = 50   # how deep each ranking goes before fusing
+_bm25_index = None
+
+
+def get_bm25_index() -> BM25Index | None:
+    # built once per process from the chunks table; re-run the script after a re-ingest
+    global _bm25_index
+    if _bm25_index is None:
+        rows = conn.execute("SELECT id, text FROM chunks ORDER BY id").fetchall()
+        if not rows:
+            return None
+        _bm25_index = BM25Index([chunk_id for chunk_id, _ in rows], [text for _, text in rows]) # builds the bm25 index to use in hybrid_search
+    return _bm25_index
+
+""" 
+Vector search gives 50 chunk ids, ranked by meaning.
+Keyword search (BM25) gives 50 chunk ids, ranked by shared words.
+Combine: each id gets a score from its rank in each list, and the top 10 by combined score are kept (best_ids).
+Fetch by id: one query loads the text, source and distance for those 10 ids.
+Reorder: the rows are put back in best_ids order, because the database returns them in any order.
+"""
+def hybrid_search(question: str, query_vector, top_k: int = 10, keyword_weight: float = KEYWORD_WEIGHT) -> list[tuple]:
+    bm25 = get_bm25_index()
+    if bm25 is None:
         logger.error("No chunks found in the database.")
         return []
-    return rows
 
-# v1: original reranker. Acts as a precision filter: keeps chunks that clearly answer the main question,
-# drops chunks that answer only part of it or conflict with another (e.g. the buddy-program chunk for
-# "new engineer's first week", the procurement rule for "exactly $100,000": both kept 0/5 times).
-# {n} is filled in with the number of candidates.
-RERANK_PROMPT_V1 = """You are a relevance judge. Your response must be ONLY numbers and commas, nothing else.
-    TASK: Given a question and candidate passages, return the numbers of relevant passages.
-    VALID RESPONSES: "1" or "1,3" or "0"
-    INVALID RESPONSES: Any text, any explanation, any sentence
-
-    CRITICAL: If you return anything except numbers 1-{n} and commas, the system will crash.
-    - Do NOT write sentences
-    - Do NOT write "passage 1" - write "1"
-    - Do NOT add periods, explanations, or any text
-    - If no passages match, return: 0
-    - Return ONLY the number(s) of relevant passages."""
-
-# v2: recall-oriented. Keeps anything that helps with any part of the question, including conflicts.
-# Reranker-only test (5 repeats each): buddy and procurement chunks kept 5/5, unrelated questions still
-# blocked 5/5, but near-miss questions now pass their closest chunk instead of being blocked, so
-# declining those relies on the generation prompt.
-RERANK_PROMPT_V2 = """You are a relevance judge for a company-policy search system. Your response must be ONLY numbers and commas, nothing else.
-TASK: Given a question and candidate passages, return the numbers of EVERY passage that helps answer the question.
-
-A passage helps if it does any of these:
-- answers the question or any part of it
-- adds a condition, exception, threshold or step that affects the answer
-- states a rule that conflicts with another passage on the same point (conflicts matter; keep both)
-
-If you are unsure whether a passage helps, include it.
-Return 0 only if no passage helps answer the question at all, for example when the question is about a topic the passages do not cover.
-
-VALID RESPONSES: "1" or "1,3,7" or "0". No words, no explanation."""
-
-
-def rerank(question: str, rows: list[tuple], system_prompt: str = RERANK_PROMPT_V2) -> list[tuple] | None:
-    candidates = "\n\n".join(
-        f"[{i+1}] (source: {Path(source).name})\n{text}"
-        for i, (text, source, dist) in enumerate(rows)
-    )
-    system_prompt = system_prompt.format(n=len(rows))
-    messages = [{"role": "user", "content": f"Question: {question}\n\nCandidates:\n{candidates}"}]
-    # TODO: change to a cheaper model as it only needs to rerank the chunks, it doesnt require much effort
-    # 100 not 20: with 15 candidates a reply like "1,4,7,9,10,11,12" can exceed 20 tokens and get cut mid-number
-    raw_response = chat(messages, model=CLAUDE_MODEL, system=system_prompt, max_tokens=100, temperature=0)
-    # use regex to strip away spaces and non numbers
-    raw = re.sub(r'[^\d,]', '', raw_response.strip())
-    if raw == "0" or raw == "":
-        return None
-    str_array = raw.split(",")
-    selected = [rows[int(x) - 1] for x in str_array if x and int(x) > 0 and int(x) <= len(rows)]
-    return selected or None
-
-def generate_answer(question, chunks, system_prompt=PROMPT_V1, model=CLAUDE_MODEL, xml_context=False, passage_numbers=False):
-    # xml_context=True is for prompts that reference <retrieved_documents> (V7+).
-    # passage_numbers=True adds passage="N" to each document, for prompts that refer to passages by number (V10).
-    # Both formats use the bare filename so citations look the same either way.
-    if xml_context:
-        docs = []
-        for i, c in enumerate(chunks, start=1):
-            passage = f' passage="{i}"' if passage_numbers else ""
-            docs.append(f'  <document source="{Path(c["source"]).name}"{passage}>\n    {c["text"]}\n  </document>')
-        context_xml = "\n".join(docs)
-        context = f"<retrieved_documents>\n{context_xml}\n</retrieved_documents>"
-        user_message = f"{context}\n\nQuestion: {question}"
-    else:
-        context = "\n\n---\n\n".join(f"[Source: {Path(c['source']).name}]\n{c['text']}" for c in chunks)
-        user_message = f"Context:\n{context}\n\nQuestion: {question}"
-
-    messages = [{"role": "user", "content": user_message}]
+    vector_ids = [row[0] for row in conn.execute(
+        "SELECT id FROM chunks ORDER BY embedding <=> %s LIMIT %s", (query_vector, CANDIDATES) # gets the first 50 chunk ids closest in distance to the question
+    ).fetchall()]
+    keyword_ids = bm25.top_ids(question, CANDIDATES) # splits the question into words (dropping stop words like "the", "and", "of"; common words like "how" stay but count for little) and scores every chunk on the words it shares with the question.
     
-    # chat() handles thinking blocks and extracts text content safely.
-    # 1500 not 1000: V10 writes a <used> list before the answer (about +75 to +165 tokens)
-    raw = chat(messages, model=model, system=system_prompt, max_tokens=1500)
+    # combines the rankings, scores them by rrf
+    scores = {}
+    for rank, chunk_id in enumerate(vector_ids, start=1):
+        scores[chunk_id] = 1 / (RRF_K + rank)
+    for rank, chunk_id in enumerate(keyword_ids, start=1):
+        scores[chunk_id] = scores.get(chunk_id, 0) + keyword_weight / (RRF_K + rank)
+    best_ids = sorted(scores, key=scores.get, reverse=True)[:top_k] # sorts the 100 chunks and only keeps the top k
 
-    # prompts that ask for <answer> tags (V10) put working text before the answer; return only the answer
-    match = re.search(r"<answer>(.*?)</answer>", raw, re.DOTALL)
-    if match:
-        return match.group(1).strip()
-    if "<answer>" in system_prompt:
-        # the model sometimes writes its <used> list and then the answer without <answer> tags (1 in 36 V11
-        # replies in testing); drop the working list so the user and the judge only see the answer
-        logger.error("prompt asks for <answer> tags but the reply has none; returning the reply without its <used> list")
-        return re.sub(r"<used>.*?</used>", "", raw, flags=re.DOTALL).strip()
-    return raw
+    rows = conn.execute(
+        "SELECT id, text, source, embedding <=> %s FROM chunks WHERE id = ANY(%s)", (query_vector, best_ids)
+    ).fetchall()
+    by_id = {chunk_id: (text, source, distance) for chunk_id, text, source, distance in rows}
+    return [by_id[chunk_id] for chunk_id in best_ids]
+
+
+GENERATION_PROMPT = """You are a helpful assistant answering questions about the game Don't Starve Together,
+using the wiki excerpts in <retrieved_documents>. Answer using ONLY those excerpts. Be concise and direct.
+
+<instructions>
+1. For multi-part questions (several items, characters or seasons), cover every part using any relevant facts,
+  hazards or mechanics in the excerpts, even if an excerpt doesn't frame them as direct advice.
+  Only say a part is not covered if the excerpts contain no information about that topic.
+2. If the excerpts don't mention something, say they don't cover it. Never conclude that something doesn't exist,
+  has no effect, or has a typical value just because the excerpts don't mention it. This applies to summaries and comparisons too.
+3. For advice, strategy or preparation questions, for each part, first name the relevant hazards, bosses and mechanics from the excerpts,
+  even when the excerpts also give preparation steps, then state what practical preparation follows from them.
+4. Always end your answer by citing the source document name in parentheses, e.g. (Source: Wigfrid.txt).
+5. If the excerpts do not contain the answer at all, say clearly that the information is not available in the provided wiki excerpts.
+6. Do not make up an answer. Don't add reasons, items or details from your own knowledge of the game, even if you're sure they're true. 
+  If the excerpts give no reason, state the point without one.
+7. For advice, strategy or preparation questions, write each part as two short lists:
+  "Dangers:" (the hazards, bosses and mechanics from the excerpts) and "Prepare:" (what to do about them).
+8. Being concise means no repetition, not leaving things out. When an excerpt lists several relevant hazards, items or steps,
+  include all of them. When it says what something is for or why it works, include that too.
+</instructions>"""
+
+
+def generate_answer(question: str, chunks: list[dict], system_prompt: str = GENERATION_PROMPT, model: str = CLAUDE_MODEL) -> str:
+    # the prompt refers to <retrieved_documents> and asks for the bare file name as the citation
+    docs = "\n".join(
+        f'  <document source="{Path(c["source"]).name}">\n    {c["text"]}\n  </document>' for c in chunks
+    )
+    user_message = f"<retrieved_documents>\n{docs}\n</retrieved_documents>\n\nQuestion: {question}"
+    return chat([{"role": "user", "content": user_message}], model=model, system=system_prompt, max_tokens=1500)
 
 
 """
 examples of question to ask:
- - How are new features safely deployed? (in-scope)
+ - What are Wigfrid's perks and downsides? (in-scope)
  - Who won the World Cup in 2022? (unrelated)
- - What is the penalty for submitting expenses late? (near-miss, there is a finance reimbursement policy but there's no mention of penalty)
- - How many sick days do employees get? (near-miss, HR docs exist but does not cover sick days specifically)
+ - How do you summon Toadstool, and what does it drop? (near-miss, a DST boss without a page in the corpus)
 """
 def main():
     while True:
@@ -131,22 +110,14 @@ def main():
         if question.lower() == "quit":
             break
 
-        query_vector = embed_question(question)
-        rows = retrieve_top_k(query_vector)
-
+        rows = hybrid_search(question, embed_question(question))
         if not rows:
             logger.log("No documents found in the database.\n")
             continue
 
-        best_chunks = rerank(question, rows)
+        chunks = [{"text": text, "source": source} for text, source, distance in rows]
+        logger.log(f"\nA: {generate_answer(question, chunks)}\n")
 
-        if best_chunks is None:
-            logger.log("I couldn't find anything relevant in the company documents.\n")
-            continue
 
-        retrieved = [{"text": r[0], "source": r[1]} for r in best_chunks]
-        answer = generate_answer(question, retrieved)
-        logger.log(f"\nA: {answer}\n")
-   
 if __name__ == "__main__":
     main()

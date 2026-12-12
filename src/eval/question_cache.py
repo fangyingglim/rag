@@ -19,15 +19,16 @@ def save_cache(vectors_by_text: dict) -> None:
     data = {"model": DEFAULT_VOYAGE_MODEL, "vectors": vectors_by_text}
     CACHE_EMBEDDED_QUESTIONS_FILE.write_text(json.dumps(data), encoding="utf-8")
 
-def get_subquery_vectors(sub_queries: list[str]) -> dict: # dict{text: vector}
+def get_question_vectors(texts: list[str]) -> dict: # dict{text: vector}
     cache = load_cache()
-    
-    not_cached = [text for text in sub_queries if text not in cache] # for the sub-queries, it doesnt have an id so we fake the dict format by using the sub-query text as both the id and the question
+
+    not_cached = [text for text in texts if text not in cache]
     if not_cached:
+        # embed_questions expects dicts with an id; the cache is keyed by text, so the text doubles as the id
         fake_dicts = [{"id": text, "question": text} for text in not_cached]
         id_to_vector = embed_questions(fake_dicts)
         for text in not_cached:
             cache[text] = id_to_vector[text].tolist()
         save_cache(cache)
-    logger.log(f"{len(sub_queries) - len(not_cached)} sub-queries from cache, {len(not_cached)} newly embedded")
-    return {text: np.array(cache[text]) for text in sub_queries}
+    logger.log(f"{len(texts) - len(not_cached)} questions from cache, {len(not_cached)} newly embedded")
+    return {text: np.array(cache[text]) for text in texts}

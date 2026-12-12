@@ -3,11 +3,10 @@ from pathlib import Path
 import psycopg # python to talk to postgres
 from pgvector.psycopg import register_vector # translator
 from dotenv import load_dotenv
-from embeddings import chunk, chunk_by_section, embed_chunks
+from embeddings import chunk_by_section, embed_chunks
 from logger import Logger
 
 load_dotenv()
-# CORPUS_FOLDER = Path("./synthetic_corpus/docs")
 CORPUS_FOLDER = Path("./dst_corpus/docs")
 conn = psycopg.connect(os.getenv("DATABASE_URL"))
 conn.execute("CREATE EXTENSION IF NOT EXISTS vector")

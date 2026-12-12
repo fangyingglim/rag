@@ -1,5 +1,5 @@
 {
-  "source": "Exported from the 'DST RAG Eval Questions' Sheet (revision 23), plus evidence phrases checked against the 488-chunk corpus (2026-12-05 rebuild)",
+  "source": "Exported from the 'DST RAG Eval Questions' Sheet (revision 23), plus evidence phrases checked against the 488-chunk corpus (2026-12-05 rebuild); alternative phrases and S2/W2 facts added in the 2026-12-05 evidence audit; key_facts drafted from the corpus and user-reviewed, and C2 (beginner characters, not covered by the corpus) dropped on 2026-12-06",
   "questions": [
     {
       "id": "S1",
@@ -10,7 +10,13 @@
         "Sanity.txt"
       ],
       "gold_status": "hand-graded",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Mentions that being in the dark, or at dusk and night, drains sanity",
+        "Mentions being near monsters (insanity auras, e.g. Spiders or Tentacles)",
+        "Mentions eating certain foods, e.g. raw Meat, Monster Meat or spoiled food",
+        "Mentions getting wet or rain"
+      ]
     },
     {
       "id": "S2",
@@ -18,16 +24,28 @@
       "type": "exact",
       "group": "Sanity",
       "expected_files": [
-        "Sanity.txt"
+        [
+          "Sanity.txt",
+          "Day-Night_Cycle.txt",
+          "Wolfgang.txt"
+        ]
       ],
       "gold_status": "verified",
       "evidence": [
         [
-          "Dusk, Night and Caves; Sanity (/min): -5"
+          "Dusk, Night and Caves; Sanity (/min): -5",
+          "While close to an active light source, sanity drains at 5/minute",
+          "In light or dim light; Other characters: -5 Sanity /min"
+        ],
+        [
+          "Total darkness; Sanity (/min): -50",
+          "Sanity drains at a rate of 50/minute",
+          "In darkness; Other characters: -50 Sanity /min"
         ]
       ],
       "key_facts": [
-        "You lose 5 sanity per minute at dusk, at night, and in caves"
+        "You lose 5 sanity per minute at dusk, at night, and in caves",
+        "You lose 50 sanity per minute in total darkness"
       ]
     },
     {
@@ -36,13 +54,19 @@
       "type": "exact",
       "group": "Sanity",
       "expected_files": [
-        "Sanity.txt",
+        [
+          "Sanity.txt",
+          "Guides-Getting_Started_Guide.txt"
+        ],
         "Shadow_Creature.txt"
       ],
       "gold_status": "verified",
       "evidence": [
         [
-          "attack the player when their sanity is below 15%"
+          "attack the player when their sanity is below 15%",
+          "will begin to attack a player with less than 15% Sanity",
+          "If their Sanity level drops below 15%, the character will start to hold their head in pain, and the Shadow Creatures will begin to attack",
+          "Present Crawling Horrors and Terrorbeaks will attack."
         ]
       ],
       "key_facts": [
@@ -61,11 +85,16 @@
       "gold_status": "verified",
       "evidence": [
         [
-          "Shadow Creatures drop Nightmare Fuel when killed"
+          "Shadow Creatures drop Nightmare Fuel when killed",
+          "Nightmare Fuel can be acquired by killing Crawling Horrors and Terrorbeaks"
         ],
         [
           "Nightmare Fuel is used to craft various Magic items"
         ]
+      ],
+      "key_facts": [
+        "Shadow Creatures drop Nightmare Fuel when killed",
+        "Nightmare Fuel is used to craft Magic items"
       ]
     },
     {
@@ -74,31 +103,30 @@
       "type": "exact",
       "group": "Sanity",
       "expected_files": [
-        "Dishes.txt"
+        [
+          "Dishes.txt",
+          "Sanity.txt"
+        ]
       ],
       "gold_status": "verified",
       "evidence": [
         [
-          "Dish: Ice Cream;"
+          "Dish: Ice Cream;",
+          "Eating Ice Cream, Lobster Dinner, Jelly Salad"
         ],
         [
-          "Dish: Jelly Salad;"
+          "Dish: Jelly Salad;",
+          "Eating Ice Cream, Lobster Dinner, Jelly Salad"
         ],
         [
-          "Dish: Lobster Dinner;"
-        ],
-        [
-          "Dish: Banana Pop;"
-        ],
-        [
-          "Dish: Banana Shake;"
-        ],
-        [
-          "Dish: Salsa Fresca;"
-        ],
-        [
-          "Dish: Vegetable Stinger;"
+          "Dish: Lobster Dinner;",
+          "Eating Ice Cream, Lobster Dinner, Jelly Salad"
         ]
+      ],
+      "key_facts": [
+        "Ice Cream restores 50 sanity",
+        "Jelly Salad restores 50 sanity",
+        "Lobster Dinner restores 50 sanity"
       ]
     },
     {
@@ -108,7 +136,10 @@
       "group": "Sanity",
       "expected_files": [
         "Wigfrid.txt",
-        "Taffy.txt",
+        [
+          "Taffy.txt",
+          "Sanity.txt"
+        ],
         "Meat.txt",
         "Dishes.txt"
       ],
@@ -120,10 +151,12 @@
         ],
         [
           "Restores: 25 Hunger (40 for Wanda), -3 Health (0 for Wanda), 15 Sanity",
-          "Dish: Taffy;"
+          "Dish: Taffy;",
+          "Eating Taffy, Pumpkin Cookies, Jerky"
         ],
         [
-          "Restores: 25 Hunger, 20 Health, 15 Sanity"
+          "Restores: 25 Hunger, 20 Health, 15 Sanity",
+          "Eating Taffy, Pumpkin Cookies, Jerky"
         ],
         [
           "Restores: 25 Hunger, 3 Health, 0 Sanity"
@@ -149,6 +182,10 @@
         [
           "Health & sanity gain = Mob's damage"
         ]
+      ],
+      "key_facts": [
+        "Wigfrid gains Health and Sanity by attacking mobs",
+        "The gain is Mob's damage × 0.25 × (Weapon damage ÷ Mob's Health)"
       ]
     },
     {
@@ -161,7 +198,13 @@
         "Guides-Getting_Started_Guide.txt"
       ],
       "gold_status": "hand-graded",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Mentions picking Carrots and Berries",
+        "Mentions cooking food, e.g. over a Campfire",
+        "Mentions trapping Rabbits",
+        "Mentions farming with Seeds (e.g. from Birds) or replanting Berry Bushes"
+      ]
     },
     {
       "id": "F2",
@@ -169,7 +212,11 @@
       "type": "exact",
       "group": "Food",
       "expected_files": [
-        "Food.txt"
+        [
+          "Food.txt",
+          "Ice_Box.txt",
+          "Guides-Getting_Started_Guide.txt"
+        ]
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -177,8 +224,14 @@
           "Stage: Stale; Freshness: 21-49%"
         ],
         [
-          "Container: Ice Box"
+          "Container: Ice Box",
+          "Items inside will spoil two times slower",
+          "it can be cut in half if it is placed in an Ice Box"
         ]
+      ],
+      "key_facts": [
+        "Food turns stale at 21–49% freshness and spoiled at 1–20%",
+        "An Ice Box halves the spoilage rate (food spoils twice as slowly)"
       ]
     },
     {
@@ -187,7 +240,10 @@
       "type": "multi-page",
       "group": "Food",
       "expected_files": [
-        "Ice_Box.txt",
+        [
+          "Ice_Box.txt",
+          "Guides-Getting_Started_Guide.txt"
+        ],
         "Dishes.txt",
         "Meatballs.txt",
         "Pierogi.txt",
@@ -198,11 +254,13 @@
       "evidence": [
         [
           "Perishables will only receive 50% of spoilage rate",
-          "Container: Ice Box"
+          "Container: Ice Box",
+          "it can be cut in half if it is placed in an Ice Box"
         ],
         [
           "Dish: Pierogi;",
-          "Restores: 37.5 Hunger, 40 Health, 5 Sanity"
+          "Restores: 37.5 Hunger, 40 Health, 5 Sanity",
+          "Pierogi have an exceptional spoilage time of 20 days"
         ],
         [
           "Dish: Meatballs;",
@@ -212,6 +270,13 @@
           "Dish: Meaty Stew;",
           "Restores: 150 Hunger, 12 Health, 5 Sanity"
         ]
+      ],
+      "key_facts": [
+        "An Ice Box halves the spoilage rate",
+        "Pierogi have a perish time of 20 days",
+        "Meatballs have a perish time of 10 days",
+        "Meaty Stew has a perish time of 10 days",
+        "Pierogi last the longest"
       ]
     },
     {
@@ -220,16 +285,25 @@
       "type": "exact",
       "group": "Food",
       "expected_files": [
-        "Tent.txt"
+        [
+          "Tent.txt",
+          "Sanity.txt"
+        ]
       ],
       "gold_status": "verified",
       "evidence": [
         [
-          "costs 1 Hunger per second"
+          "costs 1 Hunger per second",
+          "Sleeping in Tent, Siesta Lean-to; Sanity (/min): 60; Notes: Drains 60 & 20 Hunger /min respectively"
         ],
         [
           "At least 26 Hunger is required"
         ]
+      ],
+      "key_facts": [
+        "A Tent restores 1 Sanity and 2 Health per second",
+        "A Tent costs 1 Hunger per second",
+        "You need at least 26 Hunger to use a Tent"
       ]
     },
     {
@@ -245,12 +319,20 @@
       "gold_status": "verified",
       "evidence": [
         [
-          "warmest combination of equipment is a Puffy Vest"
+          "warmest combination of equipment is a Puffy Vest",
+          "along with the Beefalo Hat and the Hibearnation Vest, is one of the warmest"
         ],
         [
           "insulation factor of 240",
-          "240 Winter Insulation"
+          "240 Winter Insulation",
+          "Item: Puffy Vest; Insulation: 240",
+          "Item: Beefalo Hat; Insulation: 240"
         ]
+      ],
+      "key_facts": [
+        "Mentions staying near a heat source, e.g. a fire or a heated Thermal Stone",
+        "Names the Puffy Vest and Beefalo Hat as the warmest items",
+        "The Puffy Vest and Beefalo Hat give 240 insulation each"
       ]
     },
     {
@@ -259,7 +341,11 @@
       "type": "exact",
       "group": "Seasons",
       "expected_files": [
-        "Seasons.txt"
+        [
+          "Seasons.txt",
+          "Winter.txt",
+          "Deerclops.txt"
+        ]
       ],
       "gold_status": "verified",
       "evidence": [
@@ -267,8 +353,22 @@
           "Spring; Very Short: 5; Short: 12; Default: 20"
         ],
         [
-          "Winter; Very Short: 5; Short: 10; Default: 15"
+          "Winter; Very Short: 5; Short: 10; Default: 15",
+          "By default, Winter lasts for 15 days",
+          "the default winter length is 15 days"
+        ],
+        [
+          "Summer; Very Short: 5; Short: 10; Default: 15"
+        ],
+        [
+          "Autumn; Very Short: 5; Short: 12; Default: 20"
         ]
+      ],
+      "key_facts": [
+        "Spring lasts 20 days by default",
+        "Winter lasts 15 days by default",
+        "Summer lasts 15 days by default",
+        "Autumn lasts 20 days by default"
       ]
     },
     {
@@ -277,13 +377,23 @@
       "type": "multi-page",
       "group": "Seasons",
       "expected_files": [
-        "Seasons.txt"
+        [
+          "Seasons.txt",
+          "Moose-Goose.txt"
+        ]
       ],
       "gold_status": "verified",
       "evidence": [
         [
-          "- Moose/Goose in Spring"
+          "- Moose/Goose in Spring",
+          "She can appear 2–4 days into Spring"
         ]
+      ],
+      "key_facts": [
+        "Moose/Goose appears in Spring",
+        "Antlion appears in Summer",
+        "Bearger appears in Autumn",
+        "Deerclops appears in Winter"
       ]
     },
     {
@@ -293,7 +403,10 @@
       "group": "Seasons",
       "expected_files": [
         "Thermal_Stone.txt",
-        "Puffy_Vest.txt",
+        [
+          "Puffy_Vest.txt",
+          "Freezing.txt"
+        ],
         "Beefalo_Hat.txt"
       ],
       "gold_status": "corpus-checked",
@@ -303,8 +416,15 @@
         ],
         [
           "insulation factor of 240",
-          "240 Winter Insulation"
+          "240 Winter Insulation",
+          "Item: Puffy Vest; Insulation: 240",
+          "Item: Beefalo Hat; Insulation: 240"
         ]
+      ],
+      "key_facts": [
+        "Thermal Stones do not stack",
+        "The Puffy Vest gives 240 insulation",
+        "The Beefalo Hat gives 240 insulation"
       ]
     },
     {
@@ -318,11 +438,18 @@
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "becoming tame after about 20-25 days"
+          "becoming tame after about 20-25 days",
+          "gains 1/960 Domestication every 10 seconds (5% per day) whenever it is being ridden or its Hunger is above zero"
         ],
         [
           "loses 30% Domestication"
         ]
+      ],
+      "key_facts": [
+        "Domestication goes up while the Beefalo is ridden or its Hunger is above zero",
+        "Brushing it once a day adds extra Domestication",
+        "Attacking the Beefalo loses 30% Domestication",
+        "Domestication decays when the Beefalo is neither ridden nor fed"
       ]
     },
     {
@@ -331,7 +458,10 @@
       "type": "multi-page",
       "group": "Beefalo",
       "expected_files": [
-        "Beefalo_Treats.txt",
+        [
+          "Beefalo_Treats.txt",
+          "Dishes.txt"
+        ],
         "Forget-Me-Lots.txt",
         "Birchnut.txt"
       ],
@@ -339,14 +469,17 @@
       "evidence": [
         [
           "Food recipe: Inedible + Forget-Me-Lots (any kind) + Birchnut",
-          "Inedibles, Birchnut seed and Forget-Me-Lots"
+          "Inedibles, Birchnut seed and Forget-Me-Lots",
+          "Beefalo Treats: Birchnut + Forget-Me-Lots (any kind) + Inedible",
+          "Recipe Ingredients: Birchnut + Inedible + Forget-Me-Lots"
         ],
         [
           "harvested from a Forget-Me-Lots Plant",
           "Dropped by: Forget-Me-Lots Plant"
         ],
         [
-          "Dropped by: Birchnut Tree"
+          "Dropped by: Birchnut Tree",
+          "Birchnut trees yield 1 Birchnut at maximum"
         ]
       ],
       "key_facts": [
@@ -370,6 +503,9 @@
         [
           "13 minutes 20 seconds once tamed"
         ]
+      ],
+      "key_facts": [
+        "A fully tamed Beefalo can be ridden for 13 minutes 20 seconds"
       ]
     },
     {
@@ -389,19 +525,13 @@
         [
           "can only eat Meat and Goodies"
         ]
-      ]
-    },
-    {
-      "id": "C2",
-      "question": "Which characters are recommended for beginners, and why?",
-      "type": "how-to",
-      "group": "Characters",
-      "expected_files": [
-        "Characters.txt",
-        "Guides-Getting_Started_Guide.txt"
       ],
-      "gold_status": "hand-graded",
-      "evidence": []
+      "key_facts": [
+        "Wigfrid deals 25% more damage and takes 25% less",
+        "Wigfrid gains Health and Sanity by attacking mobs",
+        "Wigfrid starts with the Battle Spear and Battle Helm",
+        "Wigfrid can only eat Meat and Goodies"
+      ]
     },
     {
       "id": "C3",
@@ -436,6 +566,11 @@
         [
           "Wigfrid\nStatus: Health:"
         ]
+      ],
+      "key_facts": [
+        "Wolfgang and Wigfrid have the highest health (200)",
+        "Wolfgang has the highest hunger (200)",
+        "Wickerbottom has the highest sanity (250)"
       ]
     },
     {
@@ -445,20 +580,32 @@
       "group": "Characters",
       "expected_files": [
         "Wigfrid.txt",
-        "Wendy.txt",
+        [
+          "Wendy.txt",
+          "Sanity.txt"
+        ],
         "Wilson.txt"
       ],
       "gold_status": "verified",
       "evidence": [
         [
-          "Sanity Modifier: 0.75× drain"
+          "Sanity Modifier: 0.75× drain",
+          "Wendy: 0.75x Sanity is lost while in darkness or near monsters",
+          "Wendy suffers 25% less Sanity drain from Darkness"
         ],
         [
           "restore +10 Sanity"
         ],
         [
-          "Health & sanity gain = Mob's damage"
+          "Health & sanity gain = Mob's damage",
+          "Wigfrid: gains Sanity after killing Mobs",
+          "regain lost Health and Sanity from killing mobs"
         ]
+      ],
+      "key_facts": [
+        "Wendy loses 25% less sanity from darkness and nearby monsters",
+        "Wilson restores 10 Sanity by shaving his beard",
+        "Wigfrid gains Sanity (and Health) by attacking or killing mobs"
       ]
     },
     {
@@ -468,7 +615,10 @@
       "group": "Characters",
       "expected_files": [],
       "gold_status": "decline",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Says the wiki excerpts don't cover Wortox's soul mechanic"
+      ]
     },
     {
       "id": "B1",
@@ -489,6 +639,14 @@
         [
           "Health: 14000"
         ]
+      ],
+      "key_facts": [
+        "Phase 1 has 10,000 health",
+        "Phase 2 has 13,000 health",
+        "Phase 3 has 14,000 health",
+        "In phase 1 it rolls at players and summons Gestalts",
+        "In phase 2 it spins its legs, summons Greater Gestalts and creates Moonglass Spikes",
+        "In phase 3 it summons Gestalts, Greater Gestalts and Enlightening Snares"
       ]
     },
     {
@@ -504,6 +662,10 @@
         [
           "finishes assembling the Lunar Siphonator"
         ]
+      ],
+      "key_facts": [
+        "Complete all three Lunar Altars near each other on the Lunar Island",
+        "Build the Lunar Siphonator over the Mysterious Energy; finishing it makes a meteor crash down with the Celestial Champion"
       ]
     },
     {
@@ -517,11 +679,17 @@
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "Health: 22500"
+          "Health: 22500",
+          "At 100% to 75% health (22500 to 16875 hp)"
         ],
         [
           "Royal Jelly ×6-7"
         ]
+      ],
+      "key_facts": [
+        "The Bee Queen has 22,500 health",
+        "She drops 6–7 Royal Jelly",
+        "She drops the Bee Queen Crown"
       ]
     },
     {
@@ -535,8 +703,13 @@
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "creates Sinkholes on the surface"
+          "creates Sinkholes on the surface",
+          "On the surface, 4 sinkholes are spawned nearby"
         ]
+      ],
+      "key_facts": [
+        "It creates Sinkholes on the surface",
+        "In the Caves it causes Cave-in Boulders"
       ]
     },
     {
@@ -545,7 +718,10 @@
       "type": "exact",
       "group": "Bosses & mobs",
       "expected_files": [
-        "Antlion.txt"
+        [
+          "Antlion.txt",
+          "Thermal_Stone.txt"
+        ]
       ],
       "gold_status": "corpus-checked",
       "evidence": [
@@ -553,8 +729,14 @@
           "- Rocks, Egg, Second-hand Dentures, Bent Spork, Air Unfreshener, Leaky Teacup, Shoe Horn, Collected Dust: each delays the next disturbance by 160 seconds"
         ],
         [
-          "frozen, warm, or hot Thermal Stone enrages it"
+          "frozen, warm, or hot Thermal Stone enrages it",
+          "When offered frozen, warm or hot Thermal Stones, it will become enraged"
         ]
+      ],
+      "key_facts": [
+        "Giving it Rocks, an Egg or certain Trinkets delays its next disturbance by 160 seconds",
+        "It gives back a Desert Stone",
+        "Giving it a frozen, warm or hot Thermal Stone enrages it into its boss form"
       ]
     },
     {
@@ -574,6 +756,11 @@
         [
           "A Spider Den has 3 growth stages"
         ]
+      ],
+      "key_facts": [
+        "A Spider Queen drops 4 Monster Meat, 4 Silk and Spider Eggs",
+        "A Spider Den has 3 growth stages (tiers)",
+        "A Tier 3 Spider Den turns into a Spider Queen"
       ]
     },
     {
@@ -585,7 +772,12 @@
         "Spider.txt"
       ],
       "gold_status": "hand-graded",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Mentions that Spiders are stunlocked when hit, so you can keep hitting one",
+        "Mentions kiting: hit a Spider, then step out of range before the others attack",
+        "Mentions picking off Spiders one at a time while they are spread apart"
+      ]
     },
     {
       "id": "B8",
@@ -600,6 +792,10 @@
         [
           "Tentacle Spots 20%\nDamage: 34"
         ]
+      ],
+      "key_facts": [
+        "A Tentacle deals 34 damage",
+        "It drops 2 Monster Meat, and sometimes a Tentacle Spike (50%) and Tentacle Spots (20%)"
       ]
     },
     {
@@ -618,6 +814,11 @@
         [
           "Drops: Meat ×2\nDamage: 50"
         ]
+      ],
+      "key_facts": [
+        "Tallbirds are hostile and attack anything near their nest",
+        "They guard their Tallbird Nest",
+        "A Tallbird drops 2 Meat"
       ]
     },
     {
@@ -633,6 +834,9 @@
         [
           "Deerclops\nHealth: 4000"
         ]
+      ],
+      "key_facts": [
+        "Deerclops has 4,000 health"
       ]
     },
     {
@@ -647,11 +851,18 @@
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "Health: 22500"
+          "Health: 22500",
+          "At 100% to 75% health (22500 to 16875 hp)"
         ],
         [
           "Bearger\nHealth: 6000"
         ]
+      ],
+      "key_facts": [
+        "The Bee Queen has 22,500 health",
+        "Bearger has 6,000 health",
+        "The Bee Queen drops Royal Jelly, Honey, Honeycomb, a Stinger and the Bee Queen Crown",
+        "Bearger drops 8 Meat and Thick Fur"
       ]
     },
     {
@@ -673,6 +884,10 @@
           "Durability: 200 uses",
           "42.5 damage and has 200 uses"
         ]
+      ],
+      "key_facts": [
+        "The Battle Spear deals 42.5 damage",
+        "The Battle Spear has 200 uses"
       ]
     },
     {
@@ -681,16 +896,24 @@
       "type": "exact",
       "group": "Gear",
       "expected_files": [
-        "Battle_Helm.txt"
+        [
+          "Battle_Helm.txt",
+          "Wigfrid.txt"
+        ]
       ],
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "Protection: 80%"
+          "Protection: 80%",
+          "The Helm protects for 80% of incoming damage"
         ],
         [
           "Durability: 525 hp"
         ]
+      ],
+      "key_facts": [
+        "The Battle Helm absorbs 80% of damage",
+        "The Battle Helm has 525 durability"
       ]
     },
     {
@@ -709,6 +932,11 @@
         [
           "lowest damage of 29.75"
         ]
+      ],
+      "key_facts": [
+        "The Ham Bat has unlimited uses but spoils after 10 days",
+        "Its damage is 59.5 when fresh",
+        "Its damage drops to 29.75 just before it turns to Rot"
       ]
     },
     {
@@ -734,6 +962,11 @@
         [
           "Spear\nDamage: 34"
         ]
+      ],
+      "key_facts": [
+        "The Battle Spear deals 42.5 damage",
+        "The Ham Bat deals up to 59.5 damage when fresh, falling as it spoils",
+        "The Spear deals 34 damage"
       ]
     },
     {
@@ -742,7 +975,12 @@
       "type": "multi-page",
       "group": "Gear",
       "expected_files": [
-        "Gold_Nugget.txt",
+        [
+          "Gold_Nugget.txt",
+          "Guides-Getting_Started_Guide.txt",
+          "Meat.txt",
+          "Food.txt"
+        ],
         "Pig_King.txt"
       ],
       "gold_status": "corpus-checked",
@@ -751,8 +989,18 @@
           "mining Boulders (with gold veins"
         ],
         [
-          "Pig King will also exchange Gold Nuggets"
+          "Pig King will also exchange Gold Nuggets",
+          "make offerings to the Pig King in exchange for Gold Nuggets",
+          "The Pig King will give you Gold Nuggets in exchange for",
+          "Gold Nugget: given by the Pig King in trade for",
+          "as an offering to the Pig King for Gold Nuggets"
         ]
+      ],
+      "key_facts": [
+        "Mining Boulders with gold veins (or Stalagmites in the Caves)",
+        "Trading with the Pig King",
+        "Finding them on the ground in Graveyards or Rocky biomes",
+        "They fall from the ceiling in the Caves during Earthquakes"
       ]
     },
     {
@@ -772,6 +1020,10 @@
         [
           "A Pig House requires 4 Boards"
         ]
+      ],
+      "key_facts": [
+        "Pigs drop Meat (75%) or Pig Skin (25%)",
+        "A Pig House costs 4 Boards, 3 Cut Stone and 4 Pig Skin"
       ]
     },
     {
@@ -787,6 +1039,10 @@
         [
           "restore 5 Days of Durability per use"
         ]
+      ],
+      "key_facts": [
+        "The Sewing Kit repairs clothing, e.g. the Beefalo Hat, Winter Hat or Puffy Vest",
+        "It restores 5 days of durability per use"
       ]
     },
     {
@@ -805,6 +1061,10 @@
         [
           "Restores: 25 Hunger, 3 Health, 0 Sanity"
         ]
+      ],
+      "key_facts": [
+        "Raw Meat restores 25 Hunger, 1 Health and -10 Sanity",
+        "Cooked Meat restores 25 Hunger, 3 Health and 0 Sanity"
       ]
     },
     {
@@ -827,6 +1087,10 @@
           "Dish: Meaty Stew;",
           "Food recipe: at least 3.0 Meats value + 1 Filler"
         ]
+      ],
+      "key_facts": [
+        "Meatballs need any amount of Meat (at least 0.25) plus fillers, and no Inedibles",
+        "Meaty Stew needs at least 3 Meats plus 1 filler, and no Inedibles"
       ]
     },
     {
@@ -849,8 +1113,14 @@
           "Pierogi are a Meat Food Item"
         ],
         [
-          "Food type: Goodies"
+          "Food type: Goodies",
+          "eat food items classified as \"goodies\", such as Taffy"
         ]
+      ],
+      "key_facts": [
+        "Wigfrid can only eat Meat and Goodies",
+        "Pierogi are a Meat food, so she can eat them",
+        "Taffy is a Goodies food, so she can eat it"
       ]
     },
     {
@@ -883,6 +1153,10 @@
           "Dish: Taffy;",
           "Restores: 25 Hunger (40 for Wanda), -3 Health (0 for Wanda), 15 Sanity"
         ]
+      ],
+      "key_facts": [
+        "Taffy restores the most sanity (15)",
+        "Pierogi restore the most health (40)"
       ]
     },
     {
@@ -910,6 +1184,11 @@
           "Dish: Meaty Stew;",
           "Restores: 150 Hunger, 12 Health, 5 Sanity"
         ]
+      ],
+      "key_facts": [
+        "Pierogi restore 37.5 Hunger, 40 Health and 5 Sanity",
+        "Meatballs restore 62.5 Hunger, 3 Health and 5 Sanity",
+        "Meaty Stew restores 150 Hunger, 12 Health and 5 Sanity"
       ]
     },
     {
@@ -925,6 +1204,10 @@
         [
           "highest rated recipe will always be chosen"
         ]
+      ],
+      "key_facts": [
+        "Each recipe has a priority, and the highest-priority valid recipe is chosen",
+        "If several valid recipes share the highest priority, one is picked at random"
       ]
     },
     {
@@ -933,16 +1216,25 @@
       "type": "exact",
       "group": "Cooking",
       "expected_files": [
-        "Powdercake.txt"
+        [
+          "Powdercake.txt",
+          "Dishes.txt"
+        ]
       ],
       "gold_status": "corpus-checked",
       "evidence": [
         [
-          "18750 days to spoil"
+          "18750 days to spoil",
+          "Max perish time (days): 18750d"
         ],
         [
           "everlasting bait"
         ]
+      ],
+      "key_facts": [
+        "Powdercake takes 18,750 days to spoil",
+        "It is useful as everlasting bait",
+        "Eating it restores 0 Hunger and 0 Sanity and costs 3 Health"
       ]
     },
     {
@@ -954,7 +1246,12 @@
         "Guides-Getting_Started_Guide.txt"
       ],
       "gold_status": "hand-graded",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Mentions building near Beefalo or Pigs (a source of Manure), but not too close (Beefalo in heat attack; Pigs become Werepigs)",
+        "Mentions useful nearby resources, e.g. a Touch Stone, a Savanna with Grass and Rabbit Holes, a Worm Hole, Boulders and Trees",
+        "Mentions exploring before settling and avoiding dangers like the Marsh"
+      ]
     },
     {
       "id": "O2",
@@ -965,7 +1262,15 @@
         "Guides-Getting_Started_Guide.txt"
       ],
       "gold_status": "hand-graded",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Mentions early gathering and tools: Flint, Twigs, Grass and Logs for an Axe and Pickaxe",
+        "Mentions never staying in the dark at night: keep a Campfire or Torch",
+        "Mentions setting up a base with a Fire Pit and a Science Machine",
+        "Mentions a steady food supply, e.g. farms, a Crock Pot or traps",
+        "Mentions armour and a weapon (e.g. Log Suit and Spear) for Hounds",
+        "Mentions preparing for Winter, e.g. warm clothing"
+      ]
     },
     {
       "id": "O3",
@@ -977,7 +1282,13 @@
         "Guides-Getting_Started_Guide.txt"
       ],
       "gold_status": "hand-graded",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Mentions preparing for Winter during Autumn, e.g. warm clothing such as a Breezy Vest (from a Koalefant Trunk) or a Puffy Vest",
+        "Mentions Winter's dangers: freezing, fewer resources and the Deerclops boss",
+        "Mentions that Spring's rain makes you wet, risking sanity loss and freezing",
+        "Mentions that Summer brings overheating and wildfires"
+      ]
     },
     {
       "id": "O4",
@@ -988,7 +1299,14 @@
         "Deerclops.txt"
       ],
       "gold_status": "hand-graded",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Recommends armour and a weapon, e.g. a Log Suit and Spear",
+        "Mentions its cone-shaped area attack (75 damage) and that two hits in a row usually freeze you",
+        "Mentions its strong insanity aura (about -400 sanity per minute in combat), so you need a way to restore sanity",
+        "Mentions it can be frozen with 4 Ice Staff blasts or put to sleep with 4 Sleep Darts",
+        "Mentions it targets and destroys structures, so fight it away from your base"
+      ]
     },
     {
       "id": "D1",
@@ -998,7 +1316,9 @@
       "expected_files": [],
       "gold_status": "decline",
       "evidence": [],
-      "key_facts": []
+      "key_facts": [
+        "Says the wiki excerpts don't cover how to summon Toadstool or its drops"
+      ]
     },
     {
       "id": "D2",
@@ -1007,7 +1327,10 @@
       "group": "Declines",
       "expected_files": [],
       "gold_status": "decline",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Says the wiki excerpts don't cover where the Malbatross spawns or how to fight it"
+      ]
     },
     {
       "id": "D3",
@@ -1016,7 +1339,10 @@
       "group": "Declines",
       "expected_files": [],
       "gold_status": "decline",
-      "evidence": []
+      "evidence": [],
+      "key_facts": [
+        "Says the wiki excerpts don't cover how to start the Crab King fight"
+      ]
     },
     {
       "id": "X1",
@@ -1031,6 +1357,10 @@
         [
           "Dish: Lobster Bisque;"
         ]
+      ],
+      "key_facts": [
+        "Yes: in DST it is called Lobster Bisque",
+        "Lobster Bisque is made from a Wobster and Ice"
       ]
     },
     {
@@ -1046,8 +1376,12 @@
         [
           "Dish: Lobster Dinner;"
         ]
+      ],
+      "key_facts": [
+        "Yes: in DST it is called Lobster Dinner",
+        "Lobster Dinner is made from a Wobster and Butter"
       ]
     }
   ],
-  "evidence_note": "evidence = list of facts the question needs; each fact = list of acceptable phrases. A fact counts as found if ANY retrieved chunk contains ANY of its phrases (exact match). Empty for hand-graded and decline questions."
+  "evidence_note": "evidence = list of facts the question needs; each fact = list of acceptable phrases. A fact counts as found if ANY retrieved chunk contains ANY of its phrases (exact match). Empty for hand-graded and decline questions. expected_files entries are a file name or a list of either-of files (a group counts as found if any of its files is retrieved)."
 }

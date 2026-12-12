@@ -68,7 +68,9 @@ selected_id = st.selectbox("Question", list(result_by_id.keys()))
 selected = result_by_id[selected_id]
 
 st.write(f"**{selected['question']}**")
-st.caption(f"Expected files: {', '.join(selected['expected_files']) or 'none (decline)'}")
+# an entry is a file name or a list of either-of files
+expected = [" or ".join(g) if isinstance(g, list) else g for g in selected["expected_files"]]
+st.caption(f"Expected files: {', '.join(expected) or 'none (decline)'}")
 
 # each fact: found or not, and at which rank
 chunk_texts = [chunk["text"] for chunk in selected["retrieved"]]

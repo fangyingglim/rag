@@ -2,11 +2,11 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from ask import retrieve_top_k
-from eval.question_cache import get_subquery_vectors
+from ask import hybrid_search
+from eval.question_cache import get_question_vectors
 from eval.metrics import precision_at_k, recall_at_k, reciprocal_rank, average_precision, mean
 from logger import Logger
-from eval.decompose import decompose
+# from eval.decompose import decompose
 
 logger = Logger()
 QUESTIONS_FILE = Path("eval/dst_questions.json")
@@ -31,23 +31,23 @@ def fact_found(phrases: list[str], texts: list[str]) -> bool:
                 return True   # one matching phrase is enough
     return False
 
-# FIXME: make it more readable 
-def round_robin_merge(lists_of_rows: list[list], top_k: int) -> list:
-    seen_texts = set()
-    merged = []
-    for slot in range(top_k):
-        for rows in lists_of_rows:
-            if slot < len(rows):
-                text, source, distance = rows[slot]
-                if text not in seen_texts:
-                    seen_texts.add(text)
-                    merged.append((text, source, distance))
-                    if len(merged) == top_k:
-                        return merged
-    return merged
+# # FIXME: make it more readable 
+# def round_robin_merge(lists_of_rows: list[list], top_k: int) -> list:
+#     seen_texts = set()
+#     merged = []
+#     for slot in range(top_k):
+#         for rows in lists_of_rows:
+#             if slot < len(rows):
+#                 text, source, distance = rows[slot]
+#                 if text not in seen_texts:
+#                     seen_texts.add(text)
+#                     merged.append((text, source, distance))
+#                     if len(merged) == top_k:
+#                         return merged
+#     return merged
 
 ## FIXME: is the scoring valid?
-def score_question(rows: list[tuple], expected_files: set[str], evidence: list[list[str]]) -> dict:
+def score_question(rows: list[tuple], expected_files: list[str | list[str]], evidence: list[list[str]]) -> dict:
     """
     Example (illustrative values, K4 - 5 expected files, 4 evidence facts):
     {
@@ -82,9 +82,14 @@ def score_question(rows: list[tuple], expected_files: set[str], evidence: list[l
     retrieved_files = [Path(source).name for _, source, _ in rows]
     retrieved_texts = [text for text, _, _ in rows]
     
-    # for each retrieved rank, record which expected file (if any) it matched, as a set — empty set means no match at that rank
+    # expected_files entries are a file name or a list of either-of files, e.g.
+    #   ["Shadow_Creature.txt", ["Sanity.txt", "Guides-Getting_Started_Guide.txt"]]
+    # a group counts as found when any of its files is retrieved, so file recall needs one file per group.
+    file_groups = [g if isinstance(g, list) else [g] for g in expected_files]
+
+    # for each retrieved rank, record which expected file group (if any) it matched, as a set of group indexes — empty set means no match at that rank
     file_matched_per_rank = [
-        {file_name} if file_name in expected_files else set()
+        {i for i, group in enumerate(file_groups) if file_name in group}
         for file_name in retrieved_files
     ]
     # same for evidence: for each retrieved chunk (in rank order), record which facts it contains.
@@ -102,9 +107,9 @@ def score_question(rows: list[tuple], expected_files: set[str], evidence: list[l
     
     # --- file level ---
     file_precision_at = {k: precision_at_k(file_matched_per_rank, k) for k in HIT_KS}
-    file_recall_at = {k: recall_at_k(file_matched_per_rank, k, len(expected_files)) for k in HIT_KS}
+    file_recall_at = {k: recall_at_k(file_matched_per_rank, k, len(file_groups)) for k in HIT_KS}
     file_mrr = reciprocal_rank(file_matched_per_rank)
-    file_map = average_precision(file_matched_per_rank, len(expected_files))
+    file_map = average_precision(file_matched_per_rank, len(file_groups))
 
     # --- evidence level ---
     evidence_precision_at = {k: precision_at_k(evidence_matched_per_rank, k) for k in HIT_KS}
@@ -134,7 +139,7 @@ def score_question(rows: list[tuple], expected_files: set[str], evidence: list[l
         "evidence_average_precision": evidence_map,
     }
 
-def retrieve_k_chunks_and_score(questions: list[dict], sub_queries_per_question: list[list[str]], subquery_to_vector: dict) -> list[dict]:
+def retrieve_k_chunks_and_score(questions: list[dict], question_to_vector: dict) -> list[dict]:
     """
     Example (illustrative values):
         [
@@ -163,21 +168,13 @@ def retrieve_k_chunks_and_score(questions: list[dict], sub_queries_per_question:
         ]
     """ 
     results = []
-    for q, sub_queries in zip(questions, sub_queries_per_question): # we get the subqueries for each question like that
-        per_query_k = max(3, 10 // len(sub_queries) + 1)
-        lists_of_rows = [retrieve_top_k(subquery_to_vector[sq], top_k=per_query_k) for sq in sub_queries] # list of list[tuple(text, source, distance)]
-        
-        if len(sub_queries) > 1: # if there's 1 sub-query, it is the question itself
-            original_rows = retrieve_top_k(subquery_to_vector[q["question"]], top_k=per_query_k)
-            # original question goes last: its #1 is often a broad chunk. Putting it first took rank 1 from the
-            # sub-queries' closer matches (evidence hit@1 0.778 -> 0.689); last keeps it as a fallback.
-            lists_of_rows.append(original_rows)
+    for q in questions:
+        # one hybrid search (vector + BM25 keyword, see ask.hybrid_search) on the whole question.
+        # Replaced query decomposition + round-robin on 2026-12-05: one hybrid query matched or beat it
+        # (hit@1 0.822 vs 0.800, MRR 0.897 vs 0.888) without the extra LLM call or sub-query drift.
+        rows = hybrid_search(q["question"], question_to_vector[q["question"]], top_k=10)
 
-        # Round-robin not sorted by distance, a distance score only ranks results within one sub-query.
-        # Round-robin keeps each sub-query's own ranking and gives every item a fair share of the 10 slots.
-        rows = round_robin_merge(lists_of_rows, top_k=10) # flattens the list
-
-        score = score_question(rows, set(q["expected_files"]), q["evidence"])
+        score = score_question(rows, q["expected_files"], q["evidence"])
         results.append({
             "id": q["id"],
             "question": q["question"],
@@ -236,18 +233,12 @@ def main():
     questions = load_questions() # list of question dicts
     logger.log(f"Loaded {len(questions)} questions")
    
-    # 1.1 sometimes, a single question is multiple questions in disguise. we break down the question that can be answered independently
-    # this ensures that:
-    # - we are able to retrieve the relevant context for each sub question
-    # - there is reasoning for the final answer, for each answer based on the contexts retrieved for each sub question
-    sub_queries_per_question = [decompose(q["question"]) for q in questions] # list of list of sub-questions
-    all_texts = list({text for q, sqs in zip(questions, sub_queries_per_question) for text in [q["question"], *sqs]})
-    # Cached ones are read from file; only new or reworded questions are sent to Voyage (in one request).
-    subquery_to_vector = get_subquery_vectors(all_texts) # we get back a dict of {text: vector} where query text is the key
+    # 2 embed the questions. Cached ones are read from file; only new or reworded questions are sent to Voyage.
+    question_to_vector = get_question_vectors([q["question"] for q in questions]) # {question text: vector}
 
     # 3 loop over all questions, retrieve the chunks, score their retrieval, and return the results
-    results = retrieve_k_chunks_and_score(questions, sub_queries_per_question, subquery_to_vector)
-    
+    results = retrieve_k_chunks_and_score(questions, question_to_vector)
+
     # just a helper to summarise the entire results
     summary = summarise(results)
     logger.log(json.dumps(summary, indent=2))
@@ -269,7 +260,7 @@ def main():
     logger.log(f"decline    best distance: min {declines[0]:.3f}  median {declines[len(declines)//2]:.3f}  max {declines[-1]:.3f}")
     
     # 6 save result to render on localhost
-    save_results(summary, results, "decompose")
+    save_results(summary, results, "hybrid")
     
     
 if __name__ == "__main__":

@@ -37,3 +37,7 @@ rag.md
 
 # raw wiki API responses (~400 KB a page; rebuild with fetch_dst_wiki.py --refresh)
 src/dst_corpus/raw/
+
+# Brightloop prompts and prompt eval (kept local)
+src/prompts.py
+src/prompt_eval.py

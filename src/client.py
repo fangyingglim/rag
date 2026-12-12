@@ -50,15 +50,3 @@ def chat(messages, model=CLAUDE_MODEL, system=None, stop_sequences=[], max_token
     ]
 
     return "".join(text_blocks).strip()
-
-
-def add_user_message(messages: list, text: str) -> list:
-    """Add a user message to the conversation."""
-    messages.append({"role": "user", "content": text})
-    return messages
-
-
-def add_assistant_message(messages: list, text: str) -> list:
-    """Add an assistant message to the conversation."""
-    messages.append({"role": "assistant", "content": text})
-    return messages

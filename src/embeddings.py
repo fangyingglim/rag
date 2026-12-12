@@ -19,35 +19,6 @@ def readFile(path: str) -> str :
         content = f.read()
     return content
 
-# chunks by paragraph (there's separate, drop, prepend mode)
-def chunk(folder_path: Path, title_mode: str = "separate") -> list[dict]:
-    logger.log(f"chunking using `${title_mode}` mode")
-
-    assert title_mode in ("separate", "drop", "prepend"), f"unknown title_mode: {title_mode}"
-    chunks = []
-    for file_path in folder_path.glob("*.txt"):
-        text = readFile(file_path)
-        
-        # split on double newlines = paragraphs
-        # what `if p.strip()` does it if it strips and its "", it will return false and p.strip() wont run
-        paragraphs = [p.strip() for p in text.split("\n\n") if p.strip()]
-        
-        if title_mode == "separate":
-            body = paragraphs
-            title = None
-        else:
-            title, body = paragraphs[0], paragraphs[1:]
-
-        for index, paragraph in enumerate(body):
-            text = f"{title}\n\n{paragraph}" if title_mode == "prepend" else paragraph
-            chunks.append({
-                "text": text,
-                "source": str(file_path),
-                "chunk_id": f"{file_path}_{index}"
-            })
-    return chunks
-
-
 HEADING_RE = re.compile(r"^(#{2,6}) (.+)$")
 TITLE_SUFFIX = " (Don't Starve Together)"
 def chunk_by_section(folder_path: Path, max_chars: int = 1600) -> list[dict]:

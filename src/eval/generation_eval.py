@@ -1,16 +1,20 @@
+import argparse
 import json
 import re
+import time
 from datetime import datetime
 from pathlib import Path
 
+from agentic import agentic_answer, AGENTIC_MODEL, AGENTIC_PROMPT
 from ask import hybrid_search, generate_answer, GENERATION_PROMPT
-from client import chat
+from client import chat, CLAUDE_MODEL
 from eval.question_cache import get_question_vectors
 from eval.retrieval_eval import load_questions
 from logger import Logger
 
 logger = Logger()
 TOP_K = 10   # chunks passed to the model, same as the retrieval eval
+SECONDS_BETWEEN_SEARCHES = 21   # Voyage allows 3 requests a minute, and each extra search is one request
 
 # Checks the key facts, then looks for claims the retrieved chunks don't support.
 JUDGE_PROMPT = """You are grading an answer about the game Don't Starve Together.
@@ -88,23 +92,54 @@ def judge_answer(question: str, key_facts: list[str], answer: str, chunks: list[
     return [verdicts.get(i, False) for i in sorted(expected)], unsupported or [], raw, judge_error
 
 
-def check_questions(questions: list[dict], question_to_vector: dict) -> list[dict]:
-    """Retrieve, answer and judge every question. Each q is one entry from dst_questions.json."""
+def check_questions(questions: list[dict], question_to_vector: dict, agentic: bool = False, model: str = CLAUDE_MODEL) -> list[dict]:
+    """Retrieve, answer and judge every question. Each q is one entry from dst_questions.json.
+    agentic=True lets Claude search again before answering (always with AGENTIC_MODEL); model is for the normal path."""
     results = []
+    last_search_time = None   # when Claude last searched again, to stay under Voyage's limit of 3 calls/min
     for q in questions:
         question, key_facts = q["question"], q["key_facts"]
 
         # 1 retrieve
         rows = hybrid_search(question, question_to_vector[question], top_k=TOP_K) # list[(text, source, distance)]
-        chunks = [{"text": text, "source": source} for text, source, distance in rows]
 
         # 2 generate
-        answer = generate_answer(question, chunks)
+        agentic_details = {}
+        if agentic:
+            if last_search_time is not None:
+                time.sleep(max(0, SECONDS_BETWEEN_SEARCHES - (time.time() - last_search_time))) # we make sure at least 21 seconds have passed since the previous query
+            start = time.perf_counter()
+            result = agentic_answer(question, rows)
+            seconds = time.perf_counter() - start
+            if result["searches"]:
+                last_search_time = time.time()
+            answer, rows = result["answer"], result["rows"]   # rows now also holds the chunks from the extra searches
+            agentic_details = {
+                "searches": [
+                    {"queries": search["queries"], "failed": search["failed"],
+                     "new_chunks": [{"file": Path(source).name, "section": text.split("\n")[0]}
+                                    for text, source, distance in search["new_rows"]]}
+                    for search in result["searches"]
+                ],
+                "input_tokens": result["input_tokens"],
+                "output_tokens": result["output_tokens"],
+            }
+        else:
+            start = time.perf_counter()
+            answer = generate_answer(question, [{"text": text, "source": source} for text, source, distance in rows], model=model)
+            seconds = time.perf_counter() - start
 
-        # 3 judge
-        found, unsupported, raw_verdict, judge_error = judge_answer(question, key_facts, answer, chunks)
+        # 3 judge, with every chunk Claude saw
+        chunks = [{"text": text, "source": source} for text, source, distance in rows]
+        if answer.strip():
+            found, unsupported, raw_verdict, judge_error = judge_answer(question, key_facts, answer, chunks)
+        else:   # nothing to grade: the judge can write its own answer and pass it
+            logger.error(f"empty answer, scored 0: {question}")
+            found, unsupported, raw_verdict, judge_error = [False] * len(key_facts), [], "", False
         logger.log(f"{q['id']:<4} {sum(found)}/{len(found)} facts, {len(unsupported)} unsupported  {question}"
                    + ("  [JUDGE ERROR]" if judge_error else ""))
+        for search in agentic_details.get("searches", []):
+            logger.log(f"     searched for {search['queries']}" + ("  [SEARCH FAILED]" if search["failed"] else ""))
 
         # 4 keep everything we'll want to look at later
         results.append({
@@ -122,6 +157,8 @@ def check_questions(questions: list[dict], question_to_vector: dict) -> list[dic
             "answer": answer,
             "judge_raw": raw_verdict,
             "judge_error": judge_error,
+            "answer_seconds": round(seconds, 1), # counts the seconds for calls to Claude and the extra agentic voyage search or just the normal search
+            **agentic_details,
             "retrieved": [
                 {"rank": rank, "file": Path(source).name, "section": text.split("\n")[0]}
                 for rank, (text, source, distance) in enumerate(rows, start=1)
@@ -145,14 +182,17 @@ def summarise(results: list[dict]) -> dict:
     return {"overall": stats(results), "by_type": {t: stats(rs) for t, rs in sorted(by_type.items())}}
 
 
-def save_results(summary: dict, results: list[dict]) -> None:
+def save_results(summary: dict, results: list[dict], agentic: bool = False, model: str = CLAUDE_MODEL) -> None:
     now = datetime.now()
-    folder = Path("results/generation") / now.strftime("%Y%m%d_%H%M")
+    suffix = "_agentic" if agentic else ""
+    folder = Path("results/generation") / (now.strftime("%Y%m%d_%H%M") + suffix)
     if folder.exists():   # a run already saved this minute (quick tests): add seconds instead of overwriting it
-        folder = Path("results/generation") / now.strftime("%Y%m%d_%H%M%S")
+        folder = Path("results/generation") / (now.strftime("%Y%m%d_%H%M%S") + suffix)
     folder.mkdir(parents=True, exist_ok=True)
     data = {
-        "settings": {"retrieval": "hybrid_search", "top_k": TOP_K, "generation_prompt": GENERATION_PROMPT,
+        "settings": {"retrieval": "hybrid_search", "top_k": TOP_K, "agentic": agentic,
+                     "answer_model": AGENTIC_MODEL if agentic else model, "judge_model": CLAUDE_MODEL,
+                     "generation_prompt": AGENTIC_PROMPT if agentic else GENERATION_PROMPT,
                      "context_format": "xml_documents",
                      "judge_prompt": JUDGE_PROMPT},
         "summary": summary,
@@ -162,7 +202,7 @@ def save_results(summary: dict, results: list[dict]) -> None:
     logger.log(f"Saved {folder}/results.json")
 
 
-def main(ids: list[str] | None = None):
+def main(ids: list[str] | None = None, agentic: bool = False, model: str = CLAUDE_MODEL):
     # every question with key facts written (declines too: their key fact is that the answer says the wiki doesn't cover it)
     all_questions = [q for q in load_questions() if ids is None or q["id"] in ids] # all questions, or only the ids given
     questions_to_run = [q for q in all_questions if q.get("key_facts")]
@@ -174,13 +214,18 @@ def main(ids: list[str] | None = None):
     # cached question vectors, same as the retrieval eval (only new or reworded questions go to Voyage)
     question_to_vector = get_question_vectors([q["question"] for q in questions_to_run])
 
-    results = check_questions(questions_to_run, question_to_vector)
+    results = check_questions(questions_to_run, question_to_vector, agentic, model)
     summary = summarise(results)
     logger.log(json.dumps(summary, indent=2))
-    save_results(summary, results)
+    save_results(summary, results, agentic, model)
 
 
 if __name__ == "__main__":
-    import sys
-    # optional: run only some questions, e.g. python -m eval.generation_eval S2 S6
-    main(sys.argv[1:] or None)
+    # e.g. python -m eval.generation_eval                       all questions, one search each
+    #      python -m eval.generation_eval S2 S6 --agentic       only these, and Claude may search again
+    parser = argparse.ArgumentParser()
+    parser.add_argument("ids", nargs="*", help="question ids; leave out to run every question")
+    parser.add_argument("--agentic", action="store_true", help="let Claude search again before answering")
+    parser.add_argument("--model", default=CLAUDE_MODEL, help="answer model for the normal path (the judge doesn't change)")
+    args = parser.parse_args()
+    main(args.ids or None, args.agentic, args.model)

@@ -1,109 +1,202 @@
 # Documentation and findings — Don't Starve Together wiki RAG
 
-Earlier work on the synthetic Brightloop policy corpus is in `documentation-and-findings-brightloop.md`.
+# How the corpus is retrieved
 
-## Setup
+The corpus is 56 pages from [dontstarve.wiki.gg](https://dontstarve.wiki.gg) (CC BY-SA 4.0), fetched with `src/dst_corpus/fetch_dst_wiki.py`.
 
-- **Corpus:** 58 Don't Starve Together pages from dontstarve.wiki.gg (CC BY-SA 4.0), fetched and cleaned by `src/fetch_dst_wiki.py`.
-  - Removed: quotes, galleries, trivia, skins and "hits to kill" tables.
-  - Kept: infoboxes and tables, flattened into `Label: value; Label: value` lines. Merged table cells are carried down so every row is complete.
-- **Chunking:** `chunk_by_section` in `src/embeddings.py`. One chunk per section, up to 1600 characters. Each chunk starts with a `Page > Section` label, and oversized paragraphs are split by line. Result: **522 chunks**, median about 200 tokens, largest 713.
-- **Embeddings and search:** `voyage-3-large` (1024 numbers per vector). Chunks are embedded as `document` and questions as `query`. They're stored in pgvector and ranked by cosine distance.
-- **Eval set:** 57 questions in `src/eval/dst_questions.json`, exported from the eval Sheet.
+1. **Fetch:** get each page from the wiki's API. If a page has a Don't Starve Together (DST) version, we use that one.
+2. **Clean:** turn it into plain text. Quotes, galleries, trivia and bugs are dropped. Each table row becomes one line, so every number keeps its label, e.g. `Hunger: 37.5; Health: 40`.
+3. **Correct:** fix wrong, unclear or single-player-only text by hand, page by page.
 
-  | Type | Count |
-  |---|---|
-  | exact | 27 |
-  | multi-page | 16 |
-  | DS vs DST | 2 |
-  | how-to | 3 |
-  | open-ended | 5 |
-  | decline (the wiki slice can't answer) | 4 |
+The raw pages are saved, so we can change the cleaning without calling the wiki again.
 
-## Retrieval eval (Tier 0): design
+# How we chunk the corpus and why
 
-Each question retrieves its top 10 chunks, which are scored at two levels.
+Each section of a page becomes one chunk, which gives 488 chunks. Every chunk starts with its page and section:
 
-**File level (lenient): "did a chunk from the right page come back?"**
-- `first_hit_rank`: the rank of the first chunk from an expected file.
-- `hit@k`: was any expected file in the top k?
-- `coverage@k`: the share of expected files in the top k.
+```
+Meat > Cooked Meat
+Restores: 25 Hunger, 3 Health, 0 Sanity
+```
 
-**Evidence level (strict): "did the chunk with the actual answer come back?"**
-- Each question lists the **facts** its answer needs.
-- Each fact is a list of **exact phrases** copied from the corpus. A fact counts as found if *any* retrieved chunk contains *any* of its phrases.
-- Several phrases for one fact are alternatives: the same fact written in different places, for example the Dishes table row *or* the dish's own page. Facts that must all be found are listed as separate facts.
-- `evidence hit@k`: did any answer chunk appear in the top k?
-- `evidence coverage@k`: facts found in the top k ÷ number of facts.
-- `MRR`: the average of 1/rank of the first answer chunk (0 if none was found).
+- **Why by section:** a section is usually about one thing, so the chunk is too.
+- **Why the label:** "0 Sanity" means nothing unless you know it's about Cooked Meat. The label helps both the search and Claude.
+- **Long sections** are split at about 1,600 characters, between paragraphs or table rows, so a row is never cut in half.
 
-**Why two levels:** file labels are coarse. `Dishes.txt` alone is 17 chunks, so "the right file came back" doesn't mean "the right row came back". The gap between the two levels measures "right page, wrong chunk".
+# How is retrieval done and why we settled on hybrid search (vector search + bm25)
 
-**Scope:**
-- Evidence metrics cover the 45 questions that have evidence. Hand-graded questions have no single right sentence, and declines have no answer, so both are excluded.
-- File metrics cover the 53 answerable questions.
+1. **Vector search** finds the 50 chunks closest in meaning to the question (`voyage-3-large` embeddings, stored in pgvector).
+2. **BM25** finds the 50 chunks that best match the question's words.
+3. **Reciprocal rank fusion (RRF)** combines the two lists. A chunk scores more the higher it ranks: `1/(60 + vector rank) + 0.2 × 1/(60 + BM25 rank)`.
+4. The **top 10** chunks go to Claude.
 
-**Reproducibility:**
-- Question vectors are cached in `src/eval/cached_embedded_questions.json`, keyed by question text and model.
-- Voyage returns very slightly different vectors for the same text on different calls (one decline's distance changed from 0.517 to 0.518 between runs), so the cache keeps runs comparable.
+Vector search leads, and BM25 only nudges the order, which helps with exact names and numbers. 
+We chose the weight 0.2 because higher weights hurt more questions without clearly helping more.
 
-**Output:** each run saves to `src/results/retrieval/<timestamp>/results.json`. `src/eval/app.py` is a Streamlit viewer: run picker, metrics by k, a question table with a "missed at rank 1" filter, and a per-question drill-down showing each fact ✅/❌ and the 10 chunks.
+What we compared, on 45 questions:
 
-## Baseline results (run `20261201_1724`)
-
-| | @1 | @3 | @5 | @10 |
-|---|---|---|---|---|
-| File hit (53 answerable) | 91% | 100% | 100% | 100% |
-| Evidence hit (45 with evidence) | 69% | 96% | 98% | 100% |
-| Evidence coverage (45 with evidence) | 53% | 77% | 82% | 91% |
-
-- File MRR is 0.95 and evidence MRR is 0.81.
-
-| Type | n | Evidence hit@1 | Evidence coverage@5 |
+| Method | hit@1 | coverage@5 | MRR |
 |---|---|---|---|
-| exact | 27 | 78% | 86% |
-| multi-page | 16 | 50% | 73% |
-| DS vs DST | 2 | 100% | 100% |
+| BM25 only | 0.644 | 0.731 | 0.740 |
+| Vector only | 0.778 | 0.867 | 0.865 |
+| Vector + reranker (bge) | 0.778 | 0.842 | 0.859 |
+| Claude splits the question, one vector search per part | 0.800 | 0.898 | 0.888 |
+| **Hybrid (in use)** | **0.844** | 0.887 | **0.903** |
 
-## Findings
+- **Hybrid beat vector search alone** on all three scores.
+- **It roughly tied with splitting the question**, but it's simpler and needs no extra Claude call.
+- **The reranker didn't help.** It picked chunks on the right topic, not the ones with the exact fact.
 
-**1. Right page isn't the same as right chunk.** File hit@1 is 91%, but evidence hit@1 is only 69%. About a fifth of the time, the #1 chunk comes from a correct page but isn't the part that holds the answer.
+## what does bm25 do
 
-**2. Finding the answer is mostly solved, but ranking it first isn't.** An answer chunk reaches the top 5 for 98% of questions and the top 10 for 100%. The misses at rank 1 are mostly near misses: the answer is at rank 2–3 (S3, S4, S7, B11, K5).
+BM25 is keyword search. It scores a chunk by the words it shares with the question:
 
-**3. Coverage is the real gap, and it comes from crowding on multi-entity questions.**
-- 18% of facts are missing from the top 5, which is what gets sent to Claude.
-- Multi-page questions reach 73% coverage@5, against 86% for exact questions.
-- One question becomes one vector, which blends every item the question names. The item or table that matches best takes most of the slots. For example, K4 got 6 of its 10 chunks from `Dishes.txt`.
-- The worst cases at k=5:
+- **Rare words count more.** "Pierogi" is in few chunks, so a match means a lot. "Food" is everywhere, so it means little.
+- **Repeats count less each time.** The tenth "Pierogi" adds much less than the first.
+- **Long chunks are marked down a little**, so they don't win just by having more words.
 
-  | Question | Coverage@5 |
-  |---|---|
-  | S6 (Wigfrid: Taffy, Jerky, Cooked Meat) | 25% |
-  | BF2 (Beefalo Treats ingredients and sources) | 33% |
-  | C4 (Wigfrid vs Wendy vs Wilson sanity) | 33% |
-  | C3 (six characters' stats) | 33% |
-  | K2 (Meatballs and Meaty Stew recipes) | 50% |
-  | W4 (Thermal Stone vs vest vs hat) | 50% |
+Words are cut to their stem first, so "stones" matches "stone". BM25 can't match different words with the same meaning, which is what vector search is for.
 
-**4. "Which dishes restore the most sanity?" (S5) is a limit of vector search, not a bug.**
-- Answering means sorting the Dishes table by its Sanity column. No chunk *says* which dishes are highest; the rows just hold numbers.
-- The 7 top dishes are spread across 5 different chunks of `Dishes.txt`.
-- Embeddings match meaning, not numeric order. Coverage is 1 of 7.
-- Fixing this needs structured data (a queryable dishes table) or the whole table in context, not better embeddings.
+# How we do retrieval evaluation and the metrics used
 
-**5. A distance cutoff can't cleanly detect "the wiki doesn't cover this".**
-- The closest chunk's distance for answerable questions ranges from 0.23 to 0.60 (median 0.37).
-- For the 4 declines it's 0.518–0.546.
-- A cutoff around 0.51 catches all 4 declines, but it would also wrongly refuse 2 answerable questions (C2, O2).
-- It's usable as a soft signal, not a hard gate. Declines still have to be handled by the answering prompt.
+This checks whether the search found the right chunks. It doesn't call Claude.
 
-**6. Checking the checker: the viewer caught a false negative in the answer key.**
-- F3's rank-1 chunk was the Pierogi page, which states its perish time. But its evidence only accepted the Dishes table row, so the scorer marked the fact missing.
-- Adding the dish pages as alternative phrases moved F3's evidence rank from 7 to 1.
-- **Lesson:** evidence phrases need an alternative for every place a fact is written. Reading individual failures, not just averages, is how these scorer bugs show up.
+There are 56 questions in `src/eval/dst_questions.json`. For 45 of them, we list the facts the answer needs, with exact phrases from the corpus. A fact counts as found if a retrieved chunk contains one of its phrases.
 
-## Next
+The other 11 aren't scored here, because there's no exact text to look for:
 
-- **Query decomposition:** split multi-entity questions into one sub-query per item, retrieve for each, and merge round-robin. The target is coverage@5 on multi-page questions, compared against this baseline.
-- **Generation eval (Tier 1):** measure whether Claude's answers are correct, given these retrieved chunks.
+- **4 can't be answered from the corpus**, e.g. "How do you summon Toadstool?". They test whether Claude says so instead of making something up.
+- **7 are broad**, e.g. "How do we survive our first 100 days?". Many different chunks could help, so there isn't one right chunk.
+
+The generation eval covers all 56.
+
+| Metric | What it tells us | Latest |
+|---|---|---|
+| **hit@1** | How often the top chunk has a needed fact | 84% |
+| **coverage@5** | How many of the needed facts are in the top 5 | 89% |
+| **coverage@10** | Same, for the 10 chunks Claude gets | 97% |
+| **MRR** | How high the first useful chunk ranks (1.0 = always first) | 0.90 |
+
+# How is generation done
+
+Claude (Sonnet 4.6) gets the question and the 10 chunks, each with its file name. The prompt tells it to answer only from those chunks, cite its sources, and say when something isn't covered.
+
+We changed the prompt whenever the eval showed a problem:
+
+| Version | What changed | Why |
+|---|---|---|
+| v1 | Use only the context, and cite the source | Starting point |
+| v2 | Rules for multi-part questions, missing information and advice | v1 had no rules for these, and scored 48/56 |
+| v5 | Numbered rules, and use any relevant fact for each part | It said Spring and Summer weren't covered when they were |
+| v9 | Advice is written as "Dangers" and "Prepare" | It gave Winter preparation but skipped Winter's dangers |
+| v10 | No details from Claude's own knowledge of the game | It added a reason that wasn't in any chunk |
+| **v11 (in use)** | Being concise doesn't mean leaving things out | It dropped small details, like needing an Axe |
+| v12–v14 | Taking notes first, and other wordings | No clear improvement, so we dropped them |
+
+The full history is in `src/generation_prompt_history.md`.
+
+# How we do generation evaluation and the metrics used
+
+This checks whether the answer is right. Each question has a list of key facts, and a second Claude call (the judge) checks the answer against them.
+
+| Metric | What it tells us | Baseline |
+|---|---|---|
+| **Questions passed** | Answers with every key fact | 49 of 56 |
+| **Facts found** | Key facts stated, across all answers | 149 of 159 |
+| **Unsupported claims** | Claims the chunks don't back up | 1 |
+
+The judge needed fixing too:
+
+| Version | What changed | Why |
+|---|---|---|
+| v1 | Marks each key fact as found or missing | Starting point |
+| v2 | Has to quote the answer | So we can check its decisions |
+| v3 | Also looks for unsupported claims | "Wilson has no sanity advantages at all" was wrong, but passed |
+| **v4 (in use)** | Every part of a fact must be there | "A Fire Pit and a Science Machine" passed without the Fire Pit |
+
+- **Scores from different judge versions can't be compared.** v4 is the strictest.
+- **Answers change a little between runs**, so a difference of one or two facts may be chance.
+
+Every version is in `src/judge_prompt_history.md`.
+
+# How it evolved to agentic RAG
+
+**The problem:** five questions kept failing because the one search missed a chunk they needed. For example, to say where Beefalo Treats ingredients come from, you first have to read the recipe to know what they are. One search can't do that.
+
+**The change:** Claude can now search again before it answers. This is in `src/agentic.py`:
+
+1. The normal hybrid search runs first, and Claude gets the 10 chunks.
+2. If a fact is missing, Claude calls our `search_wiki` tool with up to 3 searches. If nothing is missing, it answers straight away.
+3. We run the searches and send back the new chunks, up to 5 per search.
+4. Claude writes the final answer. It only gets one extra round, to limit cost and time.
+
+**What we learned building it:**
+
+- **Claude has to be told to search.** When we added the search rule after the normal prompt, it ignored it and answered "not covered". Building the rule into the main instructions, and moving to Sonnet 5.5, fixed that in our tests.
+- **Claude has to know the limit.** It tried to search a second time, couldn't, and gave an empty answer. Telling it that it only gets one search fixed that.
+- **The judge can't be trusted with an empty answer.** It once wrote its own answer and passed it, so empty answers now score 0 automatically.
+
+**Results:** we tested 9 questions: the five failing ones, three that already passed, and one the corpus can't answer.
+
+| | Normal search, Sonnet 4.6 | Normal search, Sonnet 5.5 | Agentic search, Sonnet 5.5 |
+|---|---|---|---|
+| Questions passed | 4 of 9 | 4 of 9 | **7 of 9** |
+| Facts found | 26 of 34 | 23 of 34 | **29 of 34** |
+| Cost per answer | about 1.5 cents | about 1.5 cents | about 3 cents |
+| Average time | not recorded | 6.7 seconds | 7.9 seconds |
+
+- **Fixed three of the five:** S6 (Cooked Meat's sanity), C4 (Wilson's beard) and BF2 (Beefalo Treats ingredients).
+- **The extra search made the difference, not the newer model.** Sonnet 5.5 with the normal search still failed all three.
+- **Still failing:** O2 (first 100 days) and O4 (Deerclops). These are broad questions, and Claude searches again but not for the missing facts.
+- **The questions that already passed still pass.**
+
+**Full test:** all 56 questions.
+
+| | Normal search, Sonnet 4.6 | Agentic search, Sonnet 5.5 |
+|---|---|---|
+| Questions passed | 49 of 56 | **54 of 56** |
+| Facts found | 149 of 159 | **155 of 159** |
+| Unsupported claims | 1 | 2 |
+| Cost per answer | about 1.6 cents | about 2.1 cents |
+| Average time | not recorded | 5.1 seconds |
+
+- **Nothing got worse:** every question that passed before still passes.
+- **Claude searched again on 14 of the 56 questions**, so most answers cost no extra search.
+- **S6, C4 and BF2 were fixed by the extra search.** F1 and O1 now pass too, but Claude didn't search on those, so that's the newer model or chance.
+- **O2 and O4 still fail.**
+
+This is one run, and answers change a little each time.
+
+
+## Known problems with retrieval and/or generation
+o4: What's a good combat setup for fighting Deerclops?
+- fact 1 retrieval miss: "Recommends armour and a weapon, e.g. a Log Suit and Spear", it retrieved only from deerclops.txt
+- fact 3 generation miss: "strong insanity aura (about -400 sanity per minute in combat), so you need a way to restore sanity". The answer gives the -400 but doesn't say to restore sanity.
+- fact 5 generation miss: "targets and destroys structures, so fight it away from your base". The answer says it destroys structures but not to move the fight.
+- for facts 3 and 5, Deerclops.txt doesn't give this advice, so the model has to work it out. Each was missed in 1 of 2 v11 runs.
+
+o3: What should we do in each season to prepare for the next one?
+- prompt v11 update: 4/4 in the full run. Fact 2 (Winter's dangers) is fixed.
+- still flaky: fact 3 generation miss in 2 of 3 v11 runs, the answer leaves out Spring's freezing risk
+- agentic update: 4/4 in the full run and in the 9-question run before it, Spring's freezing risk is included
+
+o2: How do we survive our first 100 days?
+- fact 3 retrieval miss: "Mentions setting up a base with a Fire Pit and a Science Machine". The Fire Pit part is missing because the chunk that says it ranks 11th and we only send the top 10.
+- still flaky: fact 1 generation miss in 1 of 3 v11 runs, the answer leaves out the Axe
+
+b7: 
+- prompt v11 update: 3/3 in the full run. Fact 3 (pick off Spiders that are spread apart) is fixed.
+- still flaky: fact 1 generation miss in 1 of 2 v11 runs, the answer says Spiders are stunlocked but not that you can keep hitting one
+- agentic update: 3/3 in all 3 runs, without searching again
+
+o1: Where should we set up our base?
+- fact 3 generation miss: "Mentions exploring before settling and avoiding dangers like the Marsh"
+- two facts in one key fact; only the Marsh part is mentioned, "explore first" was missed in all 3 v11 runs
+- still flaky: fact 1 generation miss in 2 of 3 v11 runs, the answer leaves out that Beefalo/Pigs give Manure
+- agentic update: 3/3 in the full run, "explore first" and Manure are both included. Claude didn't search again, so it's the newer model or chance. Only one agentic run so far.
+
+f1: What are reliable early-game food sources?
+- fact 2 generation miss: "Mentions cooking food, e.g. over a Campfire". The evidence was retrieved (chunk 10), but the answer only mentions the Crock Pot. Only one v11 run so far.
+- agentic update: 4/4 in the full run, the answer mentions cooking over the Campfire. Claude didn't search again, so it's the newer model or chance. Only one agentic run so far.
+
+S6, C4 and BF2 are fixed by agentic search, but normal search still misses them.

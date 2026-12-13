@@ -4,8 +4,8 @@ clean them to plain text, and save one .txt file per page.
 
 Run from src/:
     pip install beautifulsoup4
-    python fetch_dst_wiki.py             # rebuild docs/ from the raw cache; only pages not cached yet are fetched
-    python fetch_dst_wiki.py --refresh   # re-fetch every page at its latest revision, then rebuild
+    python dst_corpus/fetch_dst_wiki.py             # rebuild docs/ from the raw cache; only pages not cached yet are fetched
+    python dst_corpus/fetch_dst_wiki.py --refresh   # re-fetch every page at its latest revision, then rebuild
 
 Output (in ./dst_corpus/):
     raw/<slug>.json     the API's response for each title in PAGES, exactly as fetched (not committed:

@@ -26,9 +26,9 @@ def get_question_vectors(texts: list[str]) -> dict: # dict{text: vector}
     if not_cached:
         # embed_questions expects dicts with an id; the cache is keyed by text, so the text doubles as the id
         fake_dicts = [{"id": text, "question": text} for text in not_cached]
-        id_to_vector = embed_questions(fake_dicts)
+        id_to_vector_dict = embed_questions(fake_dicts)
         for text in not_cached:
-            cache[text] = id_to_vector[text].tolist()
+            cache[text] = id_to_vector_dict[text].tolist()
         save_cache(cache)
     logger.log(f"{len(texts) - len(not_cached)} questions from cache, {len(not_cached)} newly embedded")
     return {text: np.array(cache[text]) for text in texts}

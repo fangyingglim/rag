@@ -1,0 +1,1340 @@
+{
+  "settings": {
+    "retrieval": "hybrid_search",
+    "top_k": 10,
+    "agentic": true,
+    "answer_model": "claude-sonnet-5-5",
+    "judge_model": "claude-sonnet-4-6",
+    "generation_prompt": "You are a helpful assistant answering questions about the game Don't Starve Together,\nusing the wiki excerpts in <retrieved_documents> and any you find with search_wiki. Answer using ONLY those excerpts. Be concise and direct.\n\n<instructions>\n1. Before answering, check whether the excerpts state every fact the question asks for.\n  If one is missing, call search_wiki first, even if you can already answer the rest.\n  You can only search once, so ask for everything you need in that one search.\n  After you get the results, write your final answer, even if something is still missing.\n2. For multi-part questions (several items, characters or seasons), cover every part using any relevant facts,\n  hazards or mechanics in the excerpts, even if an excerpt doesn't frame them as direct advice.\n  Only say a part is not covered if you have searched and still found nothing about it.\n3. If the excerpts don't mention something, search for it before saying they don't cover it. Never conclude that something doesn't exist,\n  has no effect, or has a typical value just because the excerpts don't mention it. This applies to summaries and comparisons too.\n4. For advice, strategy or preparation questions, for each part, first name the relevant hazards, bosses and mechanics from the excerpts,\n  even when the excerpts also give preparation steps, then state what practical preparation follows from them.\n5. Always end your answer by citing the source document name in parentheses, e.g. (Source: Wigfrid.txt).\n6. If you have searched and the excerpts still do not contain the answer, say clearly that the information is not available in the provided wiki excerpts.\n7. Do not make up an answer. Don't add reasons, items or details from your own knowledge of the game, even if you're sure they're true. \n  If the excerpts give no reason, state the point without one.\n8. For advice, strategy or preparation questions, write each part as two short lists:\n  \"Dangers:\" (the hazards, bosses and mechanics from the excerpts) and \"Prepare:\" (what to do about them).\n9. Being concise means no repetition, not leaving things out. When an excerpt lists several relevant hazards, items or steps,\n  include all of them. When it says what something is for or why it works, include that too.\n</instructions>",
+    "context_format": "xml_documents",
+    "judge_prompt": "You are grading an answer about the game Don't Starve Together.\nYou are given the question, the wiki excerpts the answer was written from (in <retrieved_documents>),\na numbered list of key facts, and the answer. Check the following separately.\n\n1. KEY FACTS: for each numbered fact, decide whether the answer states it. The wording can differ, but the substance must match:\n   a vaguer or more general statement does not count, and a different number does not count.\n   If a fact has several parts, every part must be stated: for \"the bridge needs rope and planks\", an answer that only\n   mentions rope is MISSING. Two exceptions: items listed after \"e.g.\" are only examples, so one of them or a similar\n   item is enough, and for parts joined by \"or\", one is enough.\n   If a part is only implied, or you would have to infer it, the fact is MISSING.\n   If FOUND, quote the words from the answer that state it, covering every part.\n   If MISSING, say which part is missing or what the answer says instead, or \"not mentioned\".\n   The key facts are the minimum the answer must contain, not a limit on what it may contain.\n2. UNSUPPORTED: claims about the game in the answer that the excerpts do not support.\n   Extra detail that the excerpts support is correct and is NOT unsupported.\n   General advice that follows directly from a mechanic in the excerpts is supported (e.g. \"the path floods at night,\n   so cross it before dark\"), but advice that names an item, number or mechanic the excerpts don't mention is not.\n   A claim that something doesn't exist, has no effect or has no special mechanic is unsupported when the excerpts are\n   only silent about it (e.g. \"this item can't be repaired\" when the excerpts never mention repairing it).\n   A hedge in one sentence (\"not mentioned in the excerpts\") doesn't cover a later sentence, such as a summary,\n   that states the same thing as fact.\n   Saying that the excerpts don't cover something is not a claim about the game, so it is never unsupported.\n\nFirst, inside <check> tags, do both checks. Decide there; the lines after </check> are final verdicts only.\n- Key facts: split each fact into its parts. For each part, write the answer's words that state it, or \"not stated\".\n  If any required part is \"not stated\", the fact is MISSING.\n- Claims: go through the answer sentence by sentence and note for each claim about the game whether the excerpts support it.\n\nReply in exactly this format:\n<check>\n(the parts of each key fact, then the sentence-by-sentence check)\n</check>\nFACT 1: FOUND | \"<quote from the answer>\"\nFACT 2: MISSING | <what the answer says instead, or \"not mentioned\">\n(one FACT line per key fact, in order, until the last fact)\nUNSUPPORTED: NONE\nor, instead of UNSUPPORTED: NONE, one line per unsupported claim:\nUNSUPPORTED: \"<quote from the answer>\" | <why the excerpts don't support it>"
+  },
+  "summary": {
+    "overall": {
+      "questions": 9,
+      "all_facts_found": 7,
+      "answers_with_unsupported": 1,
+      "judge_errors": 0,
+      "fact_coverage": 0.853
+    },
+    "by_type": {
+      "decline": {
+        "questions": 1,
+        "all_facts_found": 1,
+        "answers_with_unsupported": 0,
+        "judge_errors": 0,
+        "fact_coverage": 1.0
+      },
+      "exact": {
+        "questions": 1,
+        "all_facts_found": 1,
+        "answers_with_unsupported": 0,
+        "judge_errors": 0,
+        "fact_coverage": 1.0
+      },
+      "multi-page": {
+        "questions": 3,
+        "all_facts_found": 3,
+        "answers_with_unsupported": 1,
+        "judge_errors": 0,
+        "fact_coverage": 1.0
+      },
+      "open-ended": {
+        "questions": 4,
+        "all_facts_found": 2,
+        "answers_with_unsupported": 0,
+        "judge_errors": 0,
+        "fact_coverage": 0.722
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "S6",
+      "question": "Can Wigfrid eat Taffy, Jerky and Cooked Meat, and how much sanity does each restore?",
+      "type": "multi-page",
+      "group": "Sanity",
+      "is_decline": false,
+      "key_facts": [
+        "Wigfrid can only eat Meat and Goodies, so she can eat all three",
+        "Taffy restores 15 sanity",
+        "Jerky restores 15 sanity",
+        "Cooked Meat restores 0 sanity"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "unsupported": [],
+      "has_unsupported": false,
+      "answer": "Yes, Wigfrid can eat all three. She can only eat Meat and Goodies foods.\n\n- **Taffy:** She can eat it because it is a \"Goodies\" food. It restores 15 Sanity. It also has a −3 Health penalty. You can cancel that penalty by eating a Honey.\n- **Jerky:** She can eat it because it is a Meat food. It restores 15 Sanity, along with 25 Hunger and 20 Health.\n- **Cooked Meat:** She can eat it because it is a Meat food. It restores 0 Sanity. It gives 25 Hunger and 3 Health.\n\nOf the three, Taffy and Jerky are the ones that restore Sanity.\n\n(Sources: Wigfrid.txt, Taffy.txt, Meat.txt, Sanity.txt)",
+      "judge_raw": "<check>\nKey Fact 1: \"Wigfrid can only eat Meat and Goodies, so she can eat all three\"\n- Part 1 (Wigfrid can only eat Meat and Goodies): \"She can only eat Meat and Goodies foods.\" ✓\n- Part 2 (she can eat all three): \"Yes, Wigfrid can eat all three.\" ✓\nFOUND\n\nKey Fact 2: \"Taffy restores 15 sanity\"\n- \"It restores 15 Sanity.\" ✓\nFOUND\n\nKey Fact 3: \"Jerky restores 15 sanity\"\n- \"It restores 15 Sanity, along with 25 Hunger and 20 Health.\" ✓\nFOUND\n\nKey Fact 4: \"Cooked Meat restores 0 sanity\"\n- \"It restores 0 Sanity.\" ✓\nFOUND\n\nSentence-by-sentence check:\n- \"Yes, Wigfrid can eat all three.\" — Supported by Wigfrid.txt (Meat and Goodies) and food classifications in the excerpts.\n- \"She can only eat Meat and Goodies foods.\" — Supported by Wigfrid.txt Disadvantages.\n- \"She can eat it because it is a 'Goodies' food.\" — Supported by Taffy.txt: \"In Don't Starve Together, Taffy's food type is labelled under 'Goodies', thus Wigfrid can eat it.\"\n- \"It restores 15 Sanity.\" (Taffy) — Supported by Taffy.txt and Sanity.txt.\n- \"It also has a −3 Health penalty.\" — Supported by Taffy.txt: \"Restores: 25 Hunger (40 for Wanda), -3 Health (0 for Wanda), 15 Sanity.\"\n- \"You can cancel that penalty by eating a Honey.\" — Supported by Taffy.txt Tips: \"the Health penalty from it can be negated by eating a Honey.\"\n- \"She can eat it because it is a Meat food.\" (Jerky) — Supported by Meat.txt: \"Food type: Meat.\"\n- \"It restores 15 Sanity, along with 25 Hunger and 20 Health.\" (Jerky) — Supported by Meat.txt Jerky stats.\n- \"She can eat it because it is a Meat food.\" (Cooked Meat) — Supported by Meat.txt: \"Food type: Meat.\"\n- \"It restores 0 Sanity. It gives 25 Hunger and 3 Health.\" (Cooked Meat) — Supported by Meat.txt Cooked Meat stats.\n- \"Of the three, Taffy and Jerky are the ones that restore Sanity.\" — Supported by the stats shown in the excerpts.\n</check>\n\nFACT 1: FOUND | \"Yes, Wigfrid can eat all three.\" and \"She can only eat Meat and Goodies foods.\"\nFACT 2: FOUND | \"It restores 15 Sanity.\" (under Taffy)\nFACT 3: FOUND | \"It restores 15 Sanity, along with 25 Hunger and 20 Health.\" (under Jerky)\nFACT 4: FOUND | \"It restores 0 Sanity.\" (under Cooked Meat)\nUNSUPPORTED: NONE",
+      "judge_error": false,
+      "answer_seconds": 7.2,
+      "searches": [
+        {
+          "queries": [
+            "Cooked Meat restores sanity hunger health",
+            "Wigfrid diet meat food"
+          ],
+          "failed": false,
+          "new_chunks": [
+            {
+              "file": "Meat.txt",
+              "section": "Meat > Cooked Meat"
+            },
+            {
+              "file": "Food.txt",
+              "section": "Food > Tips"
+            },
+            {
+              "file": "Meaty_Stew.txt",
+              "section": "Meaty Stew"
+            },
+            {
+              "file": "Food.txt",
+              "section": "Food"
+            },
+            {
+              "file": "Wigfrid.txt",
+              "section": "Wigfrid > Disadvantages"
+            },
+            {
+              "file": "Wigfrid.txt",
+              "section": "Wigfrid"
+            }
+          ]
+        }
+      ],
+      "input_tokens": 13494,
+      "output_tokens": 411,
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Meat.txt",
+          "section": "Meat > Tips"
+        },
+        {
+          "rank": 2,
+          "file": "Taffy.txt",
+          "section": "Taffy > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Taffy.txt",
+          "section": "Taffy"
+        },
+        {
+          "rank": 4,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        },
+        {
+          "rank": 6,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Meat.txt",
+          "section": "Meat > Jerky"
+        },
+        {
+          "rank": 9,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Battle Calls"
+        },
+        {
+          "rank": 10,
+          "file": "Sanity.txt",
+          "section": "Sanity > Instant Sanity Table"
+        },
+        {
+          "rank": 11,
+          "file": "Meat.txt",
+          "section": "Meat > Cooked Meat"
+        },
+        {
+          "rank": 12,
+          "file": "Food.txt",
+          "section": "Food > Tips"
+        },
+        {
+          "rank": 13,
+          "file": "Meaty_Stew.txt",
+          "section": "Meaty Stew"
+        },
+        {
+          "rank": 14,
+          "file": "Food.txt",
+          "section": "Food"
+        },
+        {
+          "rank": 15,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Disadvantages"
+        },
+        {
+          "rank": 16,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid"
+        }
+      ]
+    },
+    {
+      "id": "BF2",
+      "question": "What do you need to make Beefalo Treats, and where do you get each ingredient?",
+      "type": "multi-page",
+      "group": "Beefalo",
+      "is_decline": false,
+      "key_facts": [
+        "Beefalo Treats are cooked in a Crock Pot",
+        "The recipe is 1 Inedible, 1 Forget-Me-Lots, 1 Birchnut and 1 Filler",
+        "Inedibles are items like Twigs",
+        "Forget-Me-Lots are harvested from a Forget-Me-Lots Plant",
+        "Birchnuts are dropped by Birchnut Trees"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 5,
+      "all_found": true,
+      "unsupported": [],
+      "has_unsupported": false,
+      "answer": "Beefalo Treats are cooked in a Crock Pot. The recipe is Inedible + Forget-Me-Lots (any kind) + Birchnut + 1 Filler. The filler can't be Meat, Fishes, Monster Food, Eggs, Dairy or Magic Value.\n\n**Where each ingredient comes from:**\n- **Inedible:** Twigs, Bone Shards, Nightmare Fuel and Volt Goat Horn all have an Inedible value of 1. The excerpts don't say where to get them.\n- **Forget-Me-Lots:** You harvest them from a Forget-Me-Lots Plant. Dried Forget-Me-Lots also work, and you make those by drying Forget-Me-Lots on a Drying Rack.\n- **Birchnut:** Birchnut Trees drop them, as do Poison Birchnut Trees and Birchnutters (40% chance). Winter's Feast Trees drop them when chopped with an axe.\n  - Only a Large Birchnut Tree gives Birchnuts when chopped. In Autumn it gives one extra, and in Winter it gives none.\n- **Filler:** The excerpts don't list specific fillers. Their examples use Ice or a Berry.\n\n**The Crock Pot:** It takes Cut Stone ×3, Charcoal ×6 and Twigs ×6 to craft. You prototype it at a Science Machine.\n\n(Sources: Beefalo_Treats.txt, Forget-Me-Lots.txt, Birchnut.txt, Food_Value.txt, Crock_Pot.txt)",
+      "judge_raw": "<check>\n**Fact 1: Beefalo Treats are cooked in a Crock Pot**\n- \"cooked in a Crock Pot\": \"Beefalo Treats are cooked in a Crock Pot.\" ✓\n\n**Fact 2: The recipe is 1 Inedible, 1 Forget-Me-Lots, 1 Birchnut and 1 Filler**\n- 1 Inedible: \"Inedible +\" ✓\n- 1 Forget-Me-Lots: \"Forget-Me-Lots (any kind) +\" ✓\n- 1 Birchnut: \"Birchnut +\" ✓\n- 1 Filler: \"1 Filler\" ✓\nAll parts stated: \"The recipe is Inedible + Forget-Me-Lots (any kind) + Birchnut + 1 Filler.\" ✓\n\n**Fact 3: Inedibles are items like Twigs**\n- \"Twigs, Bone Shards, Nightmare Fuel and Volt Goat Horn all have an Inedible value of 1\" — Twigs are mentioned as an example. ✓\n\n**Fact 4: Forget-Me-Lots are harvested from a Forget-Me-Lots Plant**\n- \"You harvest them from a Forget-Me-Lots Plant.\" ✓\n\n**Fact 5: Birchnuts are dropped by Birchnut Trees**\n- \"Birchnut Trees drop them\" ✓\n\n---\n\n**Sentence-by-sentence claim check:**\n\n1. \"Beefalo Treats are cooked in a Crock Pot.\" — Supported by Beefalo_Treats.txt.\n2. \"The recipe is Inedible + Forget-Me-Lots (any kind) + Birchnut + 1 Filler.\" — Supported.\n3. \"The filler can't be Meat, Fishes, Monster Food, Eggs, Dairy or Magic Value.\" — Supported by Beefalo_Treats.txt.\n4. \"Twigs, Bone Shards, Nightmare Fuel and Volt Goat Horn all have an Inedible value of 1.\" — Supported by Food_Value.txt.\n5. \"The excerpts don't say where to get them.\" — Not a game claim.\n6. \"You harvest them from a Forget-Me-Lots Plant.\" — Supported by Forget-Me-Lots.txt.\n7. \"Dried Forget-Me-Lots also work\" — Supported by Beefalo_Treats.txt (\"Forget-Me-Lots (any kind)\") and Forget-Me-Lots.txt (Dried Forget-Me-Lots recipe).\n8. \"you make those by drying Forget-Me-Lots on a Drying Rack.\" — Supported by Forget-Me-Lots.txt.\n9. \"Birchnut Trees drop them, as do Poison Birchnut Trees and Birchnutters (40% chance). Winter's Feast Trees drop them when chopped with an axe.\" — Supported by Birchnut.txt.\n10. \"Only a Large Birchnut Tree gives Birchnuts when chopped. In Autumn it gives one extra, and in Winter it gives none.\" — Supported by Birchnut.txt.\n11. \"The excerpts don't list specific fillers. Their examples use Ice or a Berry.\" — Supported by examples in Beefalo_Treats.txt (Ice, Berry listed in examples).\n12. \"It takes Cut Stone ×3, Charcoal ×6 and Twigs ×6 to craft. You prototype it at a Science Machine.\" — Supported by Crock_Pot.txt.\n</check>\n\nFACT 1: FOUND | \"Beefalo Treats are cooked in a Crock Pot.\"\nFACT 2: FOUND | \"The recipe is Inedible + Forget-Me-Lots (any kind) + Birchnut + 1 Filler.\"\nFACT 3: FOUND | \"Twigs, Bone Shards, Nightmare Fuel and Volt Goat Horn all have an Inedible value of 1.\"\nFACT 4: FOUND | \"You harvest them from a Forget-Me-Lots Plant.\"\nFACT 5: FOUND | \"Birchnut Trees drop them\"\nUNSUPPORTED: NONE",
+      "judge_error": false,
+      "answer_seconds": 7.9,
+      "searches": [
+        {
+          "queries": [
+            "Forget-Me-Lots where to find",
+            "Birchnut how to obtain",
+            "Inedible items Twigs Bone Shard Crock Pot"
+          ],
+          "failed": false,
+          "new_chunks": [
+            {
+              "file": "Forget-Me-Lots.txt",
+              "section": "Forget-Me-Lots"
+            },
+            {
+              "file": "Forget-Me-Lots.txt",
+              "section": "Forget-Me-Lots > Recipe"
+            },
+            {
+              "file": "Forget-Me-Lots.txt",
+              "section": "Forget-Me-Lots > Dried Forget-Me-Lots"
+            },
+            {
+              "file": "Food_Value.txt",
+              "section": "Food Value > Decoration Value"
+            },
+            {
+              "file": "Birchnut.txt",
+              "section": "Birchnut > Usage"
+            },
+            {
+              "file": "Birchnut.txt",
+              "section": "Birchnut > Tips"
+            },
+            {
+              "file": "Birchnut.txt",
+              "section": "Birchnut"
+            },
+            {
+              "file": "Birchnut.txt",
+              "section": "Birchnut"
+            },
+            {
+              "file": "Birchnut.txt",
+              "section": "Birchnut > Roasted Birchnut"
+            },
+            {
+              "file": "Food_Value.txt",
+              "section": "Food Value > Inedible Value"
+            },
+            {
+              "file": "Crock_Pot.txt",
+              "section": "Crock Pot"
+            },
+            {
+              "file": "Powdercake.txt",
+              "section": "Powdercake > Examples"
+            },
+            {
+              "file": "Powdercake.txt",
+              "section": "Powdercake"
+            }
+          ]
+        }
+      ],
+      "input_tokens": 15566,
+      "output_tokens": 695,
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Beefalo_Treats.txt",
+          "section": "Beefalo Treats"
+        },
+        {
+          "rank": 2,
+          "file": "Beefalo_Treats.txt",
+          "section": "Beefalo Treats > Examples"
+        },
+        {
+          "rank": 3,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Domestication (timer/attribute)"
+        },
+        {
+          "rank": 4,
+          "file": "Beefalo_Hat.txt",
+          "section": "Beefalo Hat"
+        },
+        {
+          "rank": 5,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Skill Tree > Rider"
+        },
+        {
+          "rank": 6,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Tips"
+        },
+        {
+          "rank": 7,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Domesticating/Taming a Beefalo > The 4 Attributes of Taming > Hunger and food"
+        },
+        {
+          "rank": 8,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Hunting"
+        },
+        {
+          "rank": 9,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Hunting"
+        },
+        {
+          "rank": 10,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Tips"
+        },
+        {
+          "rank": 11,
+          "file": "Forget-Me-Lots.txt",
+          "section": "Forget-Me-Lots"
+        },
+        {
+          "rank": 12,
+          "file": "Forget-Me-Lots.txt",
+          "section": "Forget-Me-Lots > Recipe"
+        },
+        {
+          "rank": 13,
+          "file": "Forget-Me-Lots.txt",
+          "section": "Forget-Me-Lots > Dried Forget-Me-Lots"
+        },
+        {
+          "rank": 14,
+          "file": "Food_Value.txt",
+          "section": "Food Value > Decoration Value"
+        },
+        {
+          "rank": 15,
+          "file": "Birchnut.txt",
+          "section": "Birchnut > Usage"
+        },
+        {
+          "rank": 16,
+          "file": "Birchnut.txt",
+          "section": "Birchnut > Tips"
+        },
+        {
+          "rank": 17,
+          "file": "Birchnut.txt",
+          "section": "Birchnut"
+        },
+        {
+          "rank": 18,
+          "file": "Birchnut.txt",
+          "section": "Birchnut"
+        },
+        {
+          "rank": 19,
+          "file": "Birchnut.txt",
+          "section": "Birchnut > Roasted Birchnut"
+        },
+        {
+          "rank": 20,
+          "file": "Food_Value.txt",
+          "section": "Food Value > Inedible Value"
+        },
+        {
+          "rank": 21,
+          "file": "Crock_Pot.txt",
+          "section": "Crock Pot"
+        },
+        {
+          "rank": 22,
+          "file": "Powdercake.txt",
+          "section": "Powdercake > Examples"
+        },
+        {
+          "rank": 23,
+          "file": "Powdercake.txt",
+          "section": "Powdercake"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "question": "How does Wigfrid's sanity mechanic differ from Wendy's or Wilson's?",
+      "type": "multi-page",
+      "group": "Characters",
+      "is_decline": false,
+      "key_facts": [
+        "Wendy loses 25% less sanity from darkness and nearby monsters",
+        "Wilson restores 10 Sanity by shaving his beard",
+        "Wigfrid gains Sanity (and Health) by attacking or killing mobs"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "unsupported": [
+        "\"he has no passive sanity modifier\" | The excerpts don't explicitly state Wilson has no passive sanity modifier; they simply omit him from the list of characters with special sanity mechanics, which is not the same as confirming he has none."
+      ],
+      "has_unsupported": true,
+      "answer": "Wigfrid gets sanity from fighting, Wendy takes less sanity drain, and Wilson has no passive sanity mechanic.\n\n**Wigfrid**\n- Her maximum Sanity is 120.\n- She gains Health and Sanity by attacking mobs, based on the damage before her 25% bonus. The gain is Mob's damage × 0.25 × (Weapon damage ÷ Mob's Health).\n- Example: hitting a Spider with the Battle Spear gives 2.125 Health and Sanity per hit.\n\n**Wendy**\n- Her maximum Sanity is 200.\n- She takes 0.75× Sanity drain, but only from darkness and from being near insanity auras. Other drains, such as rain, the Dark Sword and Monster Meat, are at the normal rate.\n- Summoning Abigail gives her +15 Sanity, and retiring Abigail costs her 15.\n- She loses 30 Sanity when an enemy destroys Abigail.\n\n**Wilson**\n- His maximum Sanity is 200, and he has no passive sanity modifier. The Sanity page doesn't list him among the characters who can stay sane longer.\n- His only sanity-related perk is that shaving his beard with a Razor restores +10 Sanity.\n\n(Source: Wigfrid.txt, Wendy.txt, Wilson.txt, Sanity.txt)",
+      "judge_raw": "<check>\nKey fact 1: \"Wendy loses 25% less sanity from darkness and nearby monsters\"\n- Part 1: \"25% less sanity\" — \"She takes 0.75× Sanity drain\" (this is 25% less)\n- Part 2: \"from darkness\" — \"only from darkness\"\n- Part 3: \"nearby monsters\" — \"from being near insanity auras\" (the excerpt says \"near monsters\" = insanity auras, so this matches)\nAll parts stated: FOUND\n\nKey fact 2: \"Wilson restores 10 Sanity by shaving his beard\"\n- Part 1: \"restores 10 Sanity\" — \"shaving his beard with a Razor restores +10 Sanity\"\n- Part 2: \"by shaving his beard\" — \"shaving his beard with a Razor\"\nAll parts stated: FOUND\n\nKey fact 3: \"Wigfrid gains Sanity (and Health) by attacking or killing mobs\"\n- The Sanity.txt excerpt says \"gains Sanity after killing Mobs\" but Wigfrid.txt says \"She gains Health and Sanity from attacking mobs\"\n- The answer says: \"She gains Health and Sanity by attacking mobs\" — FOUND\n\nSentence-by-sentence check:\n- \"Wigfrid gets sanity from fighting\" — supported by Wigfrid.txt\n- \"Wendy takes less sanity drain\" — supported by Wendy.txt\n- \"Wilson has no passive sanity mechanic\" — the excerpts don't explicitly say Wilson has no passive sanity mechanic; the Sanity.txt page lists characters with potential to stay sane longer and Wilson is not among them. However, claiming he has \"no passive sanity mechanic\" goes slightly beyond what the excerpts say (they're silent on it). The answer also says \"The Sanity page doesn't list him among the characters who can stay sane longer,\" which is accurate. The final claim \"no passive sanity modifier\" is a negative claim not directly supported by excerpts, only implied by omission. This could be considered unsupported.\n- \"Her maximum Sanity is 120\" — supported by Sanity.txt and Wigfrid.txt\n- \"She gains Health and Sanity by attacking mobs, based on the damage before her 25% bonus\" — supported by Wigfrid.txt\n- \"The gain is Mob's damage × 0.25 × (Weapon damage ÷ Mob's Health)\" — supported by Wigfrid.txt\n- \"hitting a Spider with the Battle Spear gives 2.125 Health and Sanity per hit\" — supported by Wigfrid.txt\n- \"Her maximum Sanity is 200\" (Wendy) — supported by Sanity.txt and Wendy.txt\n- \"She takes 0.75× Sanity drain, but only from darkness and from being near insanity auras\" — supported by Wendy.txt\n- \"Other drains, such as rain, the Dark Sword and Monster Meat, are at the normal rate\" — supported by Wendy.txt\n- \"Summoning Abigail gives her +15 Sanity\" — supported by Wendy.txt\n- \"retiring Abigail costs her 15\" — supported by Wendy.txt\n- \"She loses 30 Sanity when an enemy destroys Abigail\" — supported by Wendy.txt\n- \"His maximum Sanity is 200\" (Wilson) — supported by Wilson.txt/Sanity.txt\n- \"he has no passive sanity modifier\" — not directly stated in excerpts, only implied by omission from the list\n- \"The Sanity page doesn't list him among the characters who can stay sane longer\" — accurate and supported\n- \"shaving his beard with a Razor restores +10 Sanity\" — supported by Wilson.txt\n</check>\n\nFACT 1: FOUND | \"She takes 0.75× Sanity drain, but only from darkness and from being near insanity auras.\"\nFACT 2: FOUND | \"shaving his beard with a Razor restores +10 Sanity\"\nFACT 3: FOUND | \"She gains Health and Sanity by attacking mobs\"\nUNSUPPORTED: \"he has no passive sanity modifier\" | The excerpts don't explicitly state Wilson has no passive sanity modifier; they simply omit him from the list of characters with special sanity mechanics, which is not the same as confirming he has none.",
+      "judge_error": false,
+      "answer_seconds": 7.3,
+      "searches": [
+        {
+          "queries": [
+            "Wilson sanity"
+          ],
+          "failed": false,
+          "new_chunks": [
+            {
+              "file": "Wilson.txt",
+              "section": "Wilson"
+            },
+            {
+              "file": "Wilson.txt",
+              "section": "Wilson > Perks"
+            },
+            {
+              "file": "Wilson.txt",
+              "section": "Wilson > Tips"
+            },
+            {
+              "file": "Wilson.txt",
+              "section": "Wilson > Tips"
+            }
+          ]
+        }
+      ],
+      "input_tokens": 12628,
+      "output_tokens": 773,
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Sanity.txt",
+          "section": "Sanity > Character Specifics"
+        },
+        {
+          "rank": 2,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Perks"
+        },
+        {
+          "rank": 3,
+          "file": "Wendy.txt",
+          "section": "Wendy"
+        },
+        {
+          "rank": 4,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Wendy.txt",
+          "section": "Wendy > Disadvantage"
+        },
+        {
+          "rank": 6,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid"
+        },
+        {
+          "rank": 7,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 8,
+          "file": "Wendy.txt",
+          "section": "Wendy"
+        },
+        {
+          "rank": 9,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 10,
+          "file": "Wolfgang.txt",
+          "section": "Wolfgang > Tips"
+        },
+        {
+          "rank": 11,
+          "file": "Wilson.txt",
+          "section": "Wilson"
+        },
+        {
+          "rank": 12,
+          "file": "Wilson.txt",
+          "section": "Wilson > Perks"
+        },
+        {
+          "rank": 13,
+          "file": "Wilson.txt",
+          "section": "Wilson > Tips"
+        },
+        {
+          "rank": 14,
+          "file": "Wilson.txt",
+          "section": "Wilson > Tips"
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "question": "How much health does the Bee Queen have, and what does she drop?",
+      "type": "exact",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "The Bee Queen has 22,500 health",
+        "She drops 6–7 Royal Jelly",
+        "She drops the Bee Queen Crown"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "unsupported": [],
+      "has_unsupported": false,
+      "answer": "The Bee Queen has 22,500 health.\n\nOn death she drops:\n- Honey ×3-4\n- Honeycomb ×1-2\n- Stinger ×1\n- Royal Jelly ×6-7\n- Bee Queen Crown ×1\n- Sketch for Bee Queen Figure ×1\n- Blueprint for Bundling Wrap (rare)\n\n(Source: Bee_Queen.txt)",
+      "judge_raw": "<check>\nKey fact 1: The Bee Queen has 22,500 health.\n- \"The Bee Queen has 22,500 health.\" ✓\n\nKey fact 2: She drops 6–7 Royal Jelly.\n- \"Royal Jelly ×6-7\" ✓\n\nKey fact 3: She drops the Bee Queen Crown.\n- \"Bee Queen Crown ×1\" ✓\n\nSentence-by-sentence check:\n- \"The Bee Queen has 22,500 health.\" — Supported by the document (Health: 22500).\n- \"Honey ×3-4\" — Supported (\"Honey ×3-4\").\n- \"Honeycomb ×1-2\" — Supported (\"Honeycomb ×1-2\").\n- \"Stinger ×1\" — Supported (\"Stinger ×1\").\n- \"Royal Jelly ×6-7\" — Supported (\"Royal Jelly ×6-7\").\n- \"Bee Queen Crown ×1\" — Supported (\"Bee Queen Crown ×1\").\n- \"Sketch for Bee Queen Figure ×1\" — Supported (\"Sketch for Bee Queen Figure ×1\").\n- \"Blueprint for Bundling Wrap (rare)\" — Supported (\"Blueprint (rare) for Bundling Wrap\").\n</check>\n\nFACT 1: FOUND | \"The Bee Queen has 22,500 health.\"\nFACT 2: FOUND | \"Royal Jelly ×6-7\"\nFACT 3: FOUND | \"Bee Queen Crown ×1\"\nUNSUPPORTED: NONE",
+      "judge_error": false,
+      "answer_seconds": 1.5,
+      "searches": [],
+      "input_tokens": 5701,
+      "output_tokens": 139,
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen"
+        },
+        {
+          "rank": 2,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 3,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen"
+        },
+        {
+          "rank": 4,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Strategy"
+        },
+        {
+          "rank": 5,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Honey Trail"
+        },
+        {
+          "rank": 6,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 7,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Strategy"
+        },
+        {
+          "rank": 8,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Bees"
+        },
+        {
+          "rank": 9,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        },
+        {
+          "rank": 10,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Behavior"
+        }
+      ]
+    },
+    {
+      "id": "B7",
+      "question": "How do you fight a spider swarm without getting surrounded?",
+      "type": "open-ended",
+      "group": "Bosses & mobs",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions that Spiders are stunlocked when hit, so you can keep hitting one",
+        "Mentions kiting: hit a Spider, then step out of range before the others attack",
+        "Mentions picking off Spiders one at a time while they are spread apart"
+      ],
+      "found": [
+        true,
+        true,
+        true
+      ],
+      "facts_found": 3,
+      "all_found": true,
+      "unsupported": [],
+      "has_unsupported": false,
+      "answer": "**Dangers:**\n- When you hit one Spider, other nearby Spiders come to defend it.\n- Attacking a den aggroes every Spider inside, which is 3–9 depending on den size.\n- Tier 2 and 3 Dens spawn Spider Warriors if you attack them before they're empty.\n- Stepping on the Sticky Webbing brings Spiders out. If you attack while anyone is on the webbing, the whole cluster joins the defense.\n- A Den can grow to a higher tier while you attack it. That instantly restores all its Spiders, including Warriors.\n- The Getting Started Guide warns that attacking a den is very dangerous for beginners who aren't well-equipped.\n\n**Prepare:**\n- **Kite them:** Hit a Spider, then run out of range before the others reach you. A hit Spider is stunlocked and can't attack for a moment, so you can hit it again. Over time each Spider is hit repeatedly and dies.\n- **Pick off separated Spiders:** If the Spiders are far enough apart, you can kill each one before the others get in range. Wandering Spiders at night are easy to kill in melee.\n- **Empty the den slowly:** At night only a few Spiders leave a large Den at a time. Kill them as they emerge, and a replacement comes out each time. This slowly empties the Den so you can destroy it. Emptying it this way also prevents Warriors from spawning.\n- **Lure them out and leave:** Step on the webbing so Spiders emerge, then run away. They won't go back in at dusk or night. Once every Spider is outside, you can destroy the Den without aggroing them.\n- **Use traps:** Place several traps in a line, stand on the webbing to attract a few Spiders, and lead them into the traps. Spiders don't dodge unbaited traps once they're chasing you. Empty the traps and repeat until the Den is empty, then destroy it.\n- **Use fire or explosives:** Burning a Den makes all its Spiders come out and become homeless. Slurtle Slime or Gunpowder near the Den gives a cleaner result.\n- **Use light:** Spiders that get too close to bright lights like Campfires usually get frightened and flee. The exceptions are Spiders that see food or are already targeting something.\n- **Wendy:** Abigail's frequent attack can hit more than 10 Spiders at once. Attack at dusk or night so Abigail has more targets.\n- **Webber:** Spiders can be allies, especially Spider Warriors. They attack monsters and wild animals even without being bribed.\n- **Gear up:** The guide suggests a Log Suit, a Spear and a Football Helmet, plus food and healing items.\n\n(Source: Spider.txt, Spider_Den.txt, Guides-Getting_Started_Guide.txt)",
+      "judge_raw": "<check>\n**Key Fact 1: Spiders are stunlocked when hit, so you can keep hitting one**\n- Part 1 (stunlocked when hit): \"A hit Spider is stunlocked and can't attack for a moment\"\n- Part 2 (can keep hitting): \"so you can hit it again\"\nBoth parts stated.\n\n**Key Fact 2: Kiting — hit a Spider, then step out of range before the others attack**\n- Part 1 (hit a Spider): \"Hit a Spider\"\n- Part 2 (step out of range before others attack): \"then run out of range before the others reach you\"\nBoth parts stated.\n\n**Key Fact 3: Picking off Spiders one at a time while they are spread apart**\n- Part 1 (picking off one at a time): \"you can kill each one\"\n- Part 2 (while spread apart): \"If the Spiders are far enough apart\"\nBoth parts stated.\n\n**Sentence-by-sentence claim check:**\n\n- \"When you hit one Spider, other nearby Spiders come to defend it.\" — Supported by Spider.txt: \"After the first Spider is hit, other nearby Spiders will come to defend it.\"\n- \"Attacking a den aggroes every Spider inside, which is 3–9 depending on den size.\" — Supported by Getting Started Guide: \"Attacking a den will aggro all spiders in the den (3-9, depending on the size of the nest).\"\n- \"Tier 2 and 3 Dens spawn Spider Warriors if you attack them before they're empty.\" — Supported by Spider.txt: \"Larger Dens, however, contain many Spiders (Tier 2 and 3 Dens spawn Spider Warriors)... who will spawn if the Den is attacked before it is empty.\"\n- \"Stepping on the Sticky Webbing brings Spiders out. If you attack while anyone is on the webbing, the whole cluster joins the defense.\" — Supported by Spider.txt Behavior section.\n- \"A Den can grow to a higher tier while you attack it. That instantly restores all its Spiders, including Warriors.\" — Supported by Spider_Den.txt.\n- \"The Getting Started Guide warns that attacking a den is very dangerous for beginners who aren't well-equipped.\" — Supported by Guide.\n- \"Hit a Spider, then run out of range before the others reach you.\" — Supported.\n- \"A hit Spider is stunlocked and can't attack for a moment, so you can hit it again.\" — Supported.\n- \"Over time each Spider is hit repeatedly and dies.\" — Supported by Spider.txt.\n- \"If the Spiders are far enough apart, you can kill each one before the others get in range.\" — Supported.\n- \"Wandering Spiders at night are easy to kill in melee.\" — Supported by Spider.txt: \"Spiders found wandering at Night can easily be killed with melee weapons.\"\n- \"At night only a few Spiders leave a large Den at a time. Kill them as they emerge, and a replacement comes out each time.\" — Supported by Spider.txt.\n- \"This slowly empties the Den so you can destroy it. Emptying it this way also prevents Warriors from spawning.\" — Supported.\n- \"Step on the webbing so Spiders emerge, then run away. They won't go back in at dusk or night. Once every Spider is outside, you can destroy the Den without aggroing them.\" — Supported by Spider.txt.\n- \"Place several traps in a line, stand on the webbing to attract a few Spiders, and lead them into the traps.\" — Supported by Spider_Den.txt.\n- \"Spiders don't dodge unbaited traps once they're chasing you.\" — Supported by Spider.txt.\n- \"Empty the traps and repeat until the Den is empty, then destroy it.\" — Supported.\n- \"Burning a Den makes all its Spiders come out and become homeless. Slurtle Slime or Gunpowder near the Den gives a cleaner result.\" — Supported by Spider_Den.txt.\n- \"Spiders that get too close to bright lights like Campfires usually get frightened and flee. The exceptions are Spiders that see food or are already targeting something.\" — Supported by Spider.txt.\n- \"Abigail's frequent attack can hit more than 10 Spiders at once. Attack at dusk or night so Abigail has more targets.\" — Supported by Spider.txt.\n- \"Webber: Spiders can be allies, especially Spider Warriors. They attack monsters and wild animals even without being bribed.\" — Supported by Spider.txt.\n- \"The guide suggests a Log Suit, a Spear and a Football Helmet, plus food and healing items.\" — Supported by Getting Started Guide.\n</check>\n\nFACT 1: FOUND | \"A hit Spider is stunlocked and can't attack for a moment, so you can hit it again.\"\nFACT 2: FOUND | \"Hit a Spider, then run out of range before the others reach you.\"\nFACT 3: FOUND | \"If the Spiders are far enough apart, you can kill each one before the others get in range.\"\nUNSUPPORTED: NONE",
+      "judge_error": false,
+      "answer_seconds": 9.0,
+      "searches": [],
+      "input_tokens": 4562,
+      "output_tokens": 1142,
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Tips"
+        },
+        {
+          "rank": 2,
+          "file": "Spider.txt",
+          "section": "Spider > Hunting"
+        },
+        {
+          "rank": 3,
+          "file": "Spider.txt",
+          "section": "Spider > Usage & Farming"
+        },
+        {
+          "rank": 4,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Spiders"
+        },
+        {
+          "rank": 5,
+          "file": "Spider.txt",
+          "section": "Spider > Behavior"
+        },
+        {
+          "rank": 6,
+          "file": "Spider.txt",
+          "section": "Spider > Hunting"
+        },
+        {
+          "rank": 7,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Beefalo"
+        },
+        {
+          "rank": 8,
+          "file": "Spider_Den.txt",
+          "section": "Spider Den > Hunting"
+        },
+        {
+          "rank": 9,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Don'ts"
+        },
+        {
+          "rank": 10,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen > Battle techniques > Kiting"
+        }
+      ]
+    },
+    {
+      "id": "O2",
+      "question": "How do we survive our first 100 days?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions early gathering and tools: Flint, Twigs, Grass and Logs for an Axe and Pickaxe",
+        "Mentions never staying in the dark at night: keep a Campfire or Torch",
+        "Mentions setting up a base with a Fire Pit and a Science Machine",
+        "Mentions a steady food supply, e.g. farms, a Crock Pot or traps",
+        "Mentions armour and a weapon (e.g. Log Suit and Spear) for Hounds",
+        "Mentions preparing for Winter, e.g. warm clothing"
+      ],
+      "found": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": false,
+      "unsupported": [],
+      "has_unsupported": false,
+      "answer": "**Dangers:**\n- **Early game:** Hunger, night and Sanity are the first concerns. Charlie attacks you in the dark.\n- **Sanity:** Eyes appear at night once Sanity is ≤60%. Below 50% you see Shadow Creatures. Below 15% they attack you. Raw Meat, Monster Meat, Worm Holes and total darkness (-50/min) drain Sanity.\n- **Hounds:** They attack you, and Hounds and similar mobs also drain Sanity.\n- **Hostile mobs:** Tentacles, Spider Warriors and Spiders. Spider Queen is a 2500-health boss that does 80 damage.\n- **Food spoilage:** Food spoils faster on the ground and when wet.\n- **Seasons:** Each season has a boss: Bearger (Autumn), Deerclops (Winter), Moose/Goose (Spring) and Antlion (Summer).\n  - **Winter:** Freezing drains health fast. Nights are longer, so Sanity drains. Farms stop growing, and plants regrow very slowly. Deerclops has 4000 health, does 75 damage, and destroys structures and trees.\n  - **Summer:** Overheating damages you, and wildfires start.\n  - **Spring:** Rain causes wetness. That risks Sanity loss and freezing.\n\n**Prepare:**\n- **Day 1:**\n  - Gather Flint, Twigs, Cut Grass, Logs, Carrots and Berries, and make a Pickaxe and an Axe.\n  - Build a Campfire near trees, or carry Torches. Keep the fire fueled.\n  - Collect Pine Cones, which save you trips for Logs and can tame Treeguards.\n  - Save flower-picking for Day 4–5. Each flower gives +5 Sanity, and 12 make a Garland.\n- **Base:** Settle near Beefalo or Pigs for Manure. Beware Beefalo in mating season and Werepigs at full moon.\n- **Days 2–7:**\n  - Mine Boulders for Gold and build a Science Machine.\n  - Prototype Rope for the Log Suit and Spear.\n  - Watch weapon and armor durability.\n  - Re-check your Traps.\n  - Make a Torch if night falls while you're exploring.\n  - Avoid Tentacles and Spider Warriors until you have a Life Giving Amulet, Meat Effigy or Touch Stone.\n  - When Hounds come, find a Beefalo herd that isn't in mating season.\n- **Healing:** Eat Butterfly Wings, Roasted Berries or Spider Glands.\n- **Sanity:** Eat Crock Pot or cooked food, pick Flowers, wear Dress items and sleep through the night.\n- **Winter:**\n  - Carry a heated Thermal Stone and always be able to make fire.\n  - Wear warm clothes from the last day of Autumn.\n  - Build a Thermal Measurer to see the season change coming.\n  - Wilson's full Beard also insulates (see Wilson.txt for his shaving schedule).\n  - Build 10–20 Drying Racks to make Small Jerky from Rabbits and Birds. It restores 10 Sanity each.\n  - Food lasts longer in winter, especially in an Ice Box.\n- **Summer:**\n  - Stand under trees, which are enough at the start and end of Summer but not the middle. Great Tree Trunk canopies also work.\n  - Wear an Eyebrella.\n  - Use Endothermic Fires, Chilled Amulets, fans or cooling foods.\n  - Nap in a Siesta Lean-to, or retreat to the Caves.\n  - Dusk and night slow heat gain.\n\nThe excerpts give no day-by-day plan for reaching Day 100. They also don't say how to beat the seasonal bosses, apart from the stats above. The advice here is for the early game and for each season's hazards.\n\n(Sources: Guides-Getting_Started_Guide.txt, Winter.txt, Overheating.txt, Seasons.txt, Sanity.txt, Deerclops.txt, Spider_Queen.txt, Wilson.txt)",
+      "judge_raw": "<check>\n**FACT 1: Mentions early gathering and tools: Flint, Twigs, Grass and Logs for an Axe and Pickaxe**\n- Flint: \"Gather Flint, Twigs, Cut Grass, Logs, Carrots and Berries, and make a Pickaxe and an Axe.\" ✓\n- Twigs: same quote ✓\n- Grass (Cut Grass): same quote ✓\n- Logs: same quote ✓\n- Axe: same quote ✓\n- Pickaxe: same quote ✓\nFOUND: \"Gather Flint, Twigs, Cut Grass, Logs, Carrots and Berries, and make a Pickaxe and an Axe.\"\n\n**FACT 2: Mentions never staying in the dark at night: keep a Campfire or Torch**\n- Never staying in dark: \"Charlie attacks you in the dark\" and \"Build a Campfire near trees, or carry Torches. Keep the fire fueled.\"\n- Campfire: \"Build a Campfire near trees\" ✓\n- Torch: \"or carry Torches\" ✓\nFOUND: \"Build a Campfire near trees, or carry Torches. Keep the fire fueled.\"\n\n**FACT 3: Mentions setting up a base with a Fire Pit and a Science Machine**\n- Fire Pit: The answer mentions \"Campfire\" and \"settling near Beefalo or Pigs\" and building a \"Fire Pit\" is not explicitly mentioned (only \"Campfire\" appears). The getting started guide mentions \"Fire Pit\" in the excerpts but the answer only says \"Campfire\" and doesn't specifically mention setting up a Fire Pit as part of the base.\n- Science Machine: \"Mine Boulders for Gold and build a Science Machine.\" ✓\n- Fire Pit: not explicitly stated. The answer says \"Settle near Beefalo or Pigs for Manure\" as base advice but doesn't mention a Fire Pit specifically.\nMISSING: Fire Pit not mentioned (only Campfire is mentioned)\n\n**FACT 4: Mentions a steady food supply, e.g. farms, a Crock Pot or traps**\n- The answer mentions: \"Re-check your Traps\" (traps ✓). Crock Pot is mentioned indirectly: \"Eat Crock Pot or cooked food\" under Sanity. Farms are not explicitly mentioned as a food source strategy.\n- Traps: \"Re-check your Traps.\" ✓\n- Crock Pot: \"Eat Crock Pot or cooked food\" ✓\n- Actually the fact says \"e.g. farms, a Crock Pot or traps\" with \"or\" so one is enough.\nFOUND: \"Re-check your Traps.\" and \"Eat Crock Pot or cooked food\"\n\n**FACT 5: Mentions armour and a weapon (e.g. Log Suit and Spear) for Hounds**\n- Log Suit: \"Prototype Rope for the Log Suit and Spear.\" ✓\n- Spear: same ✓\n- For Hounds: \"When Hounds come, find a Beefalo herd\" — the Log Suit and Spear are mentioned in the same section about surviving Hounds and bosses.\n- The connection to Hounds is implied by context (the excerpts say \"Prototype Rope for crafting the Log Suit and Spear. These will help you survive against Hounds and bosses\") but the answer doesn't explicitly say \"for Hounds.\" Let me check: \"Prototype Rope for the Log Suit and Spear.\" is listed under Days 2–7, and \"When Hounds come, find a Beefalo herd\" is a separate bullet. The answer doesn't explicitly state Log Suit and Spear are for Hounds.\n- However the fact says \"armour and a weapon (e.g. Log Suit and Spear) for Hounds\" — the answer mentions Log Suit and Spear but doesn't connect them explicitly to Hounds. This is a partial miss.\n- Actually re-reading: the answer says \"Prototype Rope for the Log Suit and Spear\" without explicitly saying \"for Hounds.\" The armor+weapon part is there, and the \"e.g.\" makes Log Suit and Spear examples. The \"for Hounds\" part is the missing connection.\nMISSING: The answer mentions Log Suit and Spear but doesn't explicitly connect them to surviving Hounds.\n\n**FACT 6: Mentions preparing for Winter, e.g. warm clothing**\n- \"Wear warm clothes from the last day of Autumn.\" ✓\n- \"Carry a heated Thermal Stone\" ✓\nFOUND: \"Wear warm clothes from the last day of Autumn.\"\n\n---\n\n**SENTENCE-BY-SENTENCE CLAIM CHECK:**\n\n\"Charlie attacks you in the dark.\" — Supported (excerpts mention keeping fire to prevent Charlie from murdering you in the dark).\n\n\"Eyes appear at night once Sanity is ≤60%.\" — Supported by Game Screen section.\n\n\"Below 50% you see Shadow Creatures.\" — Supported.\n\n\"Below 15% they attack you.\" — Supported.\n\n\"Raw Meat, Monster Meat, Worm Holes and total darkness (-50/min) drain Sanity.\" — Supported (Game Screen section lists these, and Sanity table shows -50/min for total darkness).\n\n\"Hounds and similar mobs also drain Sanity.\" — Supported (Sanity table lists Hound, Red Hound, Blue Hound with ≤-40/min sanity aura).\n\n\"Spider Queen is a 2500-health boss that does 80 damage.\" — Supported.\n\n\"Food spoils faster on the ground and when wet.\" — Supported.\n\n\"Each season has a boss: Bearger (Autumn), Deerclops (Winter), Moose/Goose (Spring) and Antlion (Summer).\" — Supported by Seasons.txt.\n\n\"Freezing drains health fast.\" — Supported.\n\n\"Nights are longer, so Sanity drains.\" — Supported.\n\n\"Farms stop growing, and plants regrow very slowly.\" — Supported.\n\n\"Deerclops has 4000 health, does 75 damage, and destroys structures and trees.\" — Supported.\n\n\"Summer: Overheating damages you, and wildfires start.\" — Supported.\n\n\"Spring: Rain causes wetness. That risks Sanity loss and freezing.\" — Supported.\n\n\"Save flower-picking for Day 4–5. Each flower gives +5 Sanity, and 12 make a Garland.\" — Supported.\n\n\"Settle near Beefalo or Pigs for Manure. Beware Beefalo in mating season and Werepigs at full moon.\" — Supported.\n\n\"Mine Boulders for Gold and build a Science Machine.\" — Supported.\n\n\"Prototype Rope for the Log Suit and Spear.\" — Supported.\n\n\"Watch weapon and armor durability.\" — Supported.\n\n\"Re-check your Traps.\" — Supported.\n\n\"Avoid Tentacles and Spider Warriors until you have a Life Giving Amulet, Meat Effigy or Touch Stone.\" — Supported.\n\n\"When Hounds come, find a Beefalo herd that isn't in mating season.\" — Supported.\n\n\"Eat Butterfly Wings, Roasted Berries or Spider Glands.\" — Supported.\n\n\"Eat Crock Pot or cooked food, pick Flowers, wear Dress items and sleep through the night.\" — Supported.\n\n\"Carry a heated Thermal Stone and always be able to make fire.\" — Supported.\n\n\"Wear warm clothes from the last day of Autumn.\" — Supported.\n\n\"Build a Thermal Measurer to see the season change coming.\" — Supported.\n\n\"Wilson's full Beard also insulates (see Wilson.txt for his shaving schedule).\" — Supported.\n\n\"Build 10–20 Drying Racks to make Small Jerky from Rabbits and Birds. It restores 10 Sanity each.\" — Supported.\n\n\"Food lasts longer in winter, especially in an Ice Box.\" — Supported.\n\n\"Stand under trees, which are enough at the start and end of Summer but not the middle.\" — Supported.\n\n\"Great Tree Trunk canopies also work.\" — Supported.\n\n\"Wear an Eyebrella.\" — Supported.\n\n\"Use Endothermic Fires, Chilled Amulets, fans or cooling foods.\" — Supported.\n\n\"Nap in a Siesta Lean-to, or retreat to the Caves.\" — Supported.\n\n\"Dusk and night slow heat gain.\" — Supported.\n\n\"Collect Pine Cones, which save you trips for Logs and can tame Treeguards.\" — Supported.\n\n\"Make a Torch if night falls while you're exploring.\" — Supported.\n\nNo unsupported claims found.\n</check>\n\nFACT 1: FOUND | \"Gather Flint, Twigs, Cut Grass, Logs, Carrots and Berries, and make a Pickaxe and an Axe.\"\nFACT 2: FOUND | \"Build a Campfire near trees, or carry Torches. Keep the fire fueled.\"\nFACT 3: MISSING | The answer mentions building a Science Machine and settling near Beefalo for a base, but never mentions setting up a Fire Pit specifically (only Campfire is referenced).\nFACT 4: FOUND | \"Re-check your Traps.\" / \"Eat Crock Pot or cooked food\"\nFACT 5: MISSING | The answer says \"Prototype Rope for the Log Suit and Spear\" but does not explicitly state these are for surviving Hounds; the connection to Hounds is not stated.\nFACT 6: FOUND | \"Wear warm clothes from the last day of Autumn.\"\nUNSUPPORTED: NONE",
+      "judge_error": false,
+      "answer_seconds": 13.5,
+      "searches": [
+        {
+          "queries": [
+            "Summer overheating survival tips",
+            "Hound attacks and boss timeline in first 100 days",
+            "Spring season hazards and survival"
+          ],
+          "failed": false,
+          "new_chunks": [
+            {
+              "file": "Overheating.txt",
+              "section": "Overheating > Survival > Cooling Down"
+            },
+            {
+              "file": "Overheating.txt",
+              "section": "Overheating > Survival > Delaying Overheating"
+            },
+            {
+              "file": "Overheating.txt",
+              "section": "Overheating"
+            },
+            {
+              "file": "Overheating.txt",
+              "section": "Overheating > Survival > Cooling Down"
+            },
+            {
+              "file": "Spider_Queen.txt",
+              "section": "Spider Queen"
+            },
+            {
+              "file": "Sanity.txt",
+              "section": "Sanity > Temporal Sanity Table"
+            },
+            {
+              "file": "Deerclops.txt",
+              "section": "Deerclops"
+            },
+            {
+              "file": "Day-Night_Cycle.txt",
+              "section": "Day-Night Cycle > Mob Behavior"
+            },
+            {
+              "file": "Seasons.txt",
+              "section": "Seasons > Patterns"
+            },
+            {
+              "file": "Winter.txt",
+              "section": "Winter > Seasonal Features"
+            },
+            {
+              "file": "Seasons.txt",
+              "section": "Seasons"
+            },
+            {
+              "file": "Winter.txt",
+              "section": "Winter > Seasonal Features"
+            }
+          ]
+        }
+      ],
+      "input_tokens": 15764,
+      "output_tokens": 1623,
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > During daytime"
+        },
+        {
+          "rank": 2,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Do's"
+        },
+        {
+          "rank": 3,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 2-7 > More Tips"
+        },
+        {
+          "rank": 4,
+          "file": "Wilson.txt",
+          "section": "Wilson > Tips"
+        },
+        {
+          "rank": 5,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1"
+        },
+        {
+          "rank": 6,
+          "file": "Overheating.txt",
+          "section": "Overheating > Survival"
+        },
+        {
+          "rank": 7,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 8,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 9,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > During daytime"
+        },
+        {
+          "rank": 10,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features > Freezing"
+        },
+        {
+          "rank": 11,
+          "file": "Overheating.txt",
+          "section": "Overheating > Survival > Cooling Down"
+        },
+        {
+          "rank": 12,
+          "file": "Overheating.txt",
+          "section": "Overheating > Survival > Delaying Overheating"
+        },
+        {
+          "rank": 13,
+          "file": "Overheating.txt",
+          "section": "Overheating"
+        },
+        {
+          "rank": 14,
+          "file": "Overheating.txt",
+          "section": "Overheating > Survival > Cooling Down"
+        },
+        {
+          "rank": 15,
+          "file": "Spider_Queen.txt",
+          "section": "Spider Queen"
+        },
+        {
+          "rank": 16,
+          "file": "Sanity.txt",
+          "section": "Sanity > Temporal Sanity Table"
+        },
+        {
+          "rank": 17,
+          "file": "Deerclops.txt",
+          "section": "Deerclops"
+        },
+        {
+          "rank": 18,
+          "file": "Day-Night_Cycle.txt",
+          "section": "Day-Night Cycle > Mob Behavior"
+        },
+        {
+          "rank": 19,
+          "file": "Seasons.txt",
+          "section": "Seasons > Patterns"
+        },
+        {
+          "rank": 20,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features"
+        },
+        {
+          "rank": 21,
+          "file": "Seasons.txt",
+          "section": "Seasons"
+        },
+        {
+          "rank": 22,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features"
+        }
+      ]
+    },
+    {
+      "id": "O3",
+      "question": "What should we do in each season to prepare for the next one?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "is_decline": false,
+      "key_facts": [
+        "Mentions preparing for Winter during Autumn, e.g. warm clothing such as a Breezy Vest (from a Koalefant Trunk) or a Puffy Vest",
+        "Mentions Winter's dangers: freezing, fewer resources and the Deerclops boss",
+        "Mentions that Spring's rain makes you wet, risking sanity loss and freezing",
+        "Mentions that Summer brings overheating and wildfires"
+      ],
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "facts_found": 4,
+      "all_found": true,
+      "unsupported": [],
+      "has_unsupported": false,
+      "answer": "The excerpts only give explicit \"prepare for the next season\" advice for Autumn→Winter. For the other seasons I can only list the relevant hazards.\n\n**Autumn → Winter** (the wiki says to prepare for Winter during Autumn)\n\nDangers:\n- Freezing quickly drains health.\n- Dusk and Night are colder than Day, and they last longer in Winter.\n- Longer nights drain Sanity. Sanity doesn't fully recharge during the winter day, and hallucinations and Night Hands can follow.\n- Winter reduces the resources available to you.\n- Deerclops spawns in Winter. Mactusk N' Son also spawn from Walrus Camps, along with 2 Blue Hounds.\n\nPrepare:\n- Carry a Thermal Stone and always have the means to make a Fire.\n- Make warm clothing. One example is hunting a Koalefant while it sleeps at night. Its Trunk plus 8 Silk makes a Breezy Vest. A Winter Koalefant Trunk plus 8 Silk and 2 Beefalo Wool makes a Puffy Vest.\n- Put on warm clothes on the last day of Autumn so your heat starts higher in Winter.\n- Build a Thermal Measurer to see the season change coming and how cold it is getting.\n- Build 10–20 Drying Racks. They turn Rabbits and Birds into Small Jerky, which restores 10 Sanity each, and Traps plus Drying Racks help with hunger.\n- Store food in an Ice Box. Items that last at least 10 days stay fresh almost all Winter, since spoilage is 25% slower.\n\n**Winter → Spring**\n\nDangers:\n- Spring's rainfall causes wetness, which risks Sanity loss and freezing. This makes Spring slightly more dangerous than Autumn.\n- A Giant, the Moose/Goose, spawns in Spring.\n- Winter insulation values still apply until early Spring. Summer gear such as an Eyebrella does nothing until mid-Spring.\n\nPrepare:\n- The excerpts give no specific preparation steps for this transition.\n\n**Spring → Summer**\n\nDangers:\n- Summer brings overheating and can cause wildfires. Overheating starts at 65° C and you take damage from 70° C.\n- Mid-Spring is when Summer insulation values take over. From then on, gear like an Eyebrella works and cold gear like a Beefalo Hat doesn't.\n- The Antlion is Summer's Giant.\n\nPrepare:\n- Have overheating gear ready, such as an Eyebrella.\n- Plan ways to cool down:\n  - Stay under a Tree, a Great Tree Trunk or an Above-Average Tree Trunk.\n  - Retreat to the Caves.\n  - Use a Siesta Lean-to.\n  - Use a cooled Thermal Stone.\n  - Use a Whirly Fan.\n- Trees alone aren't enough in mid-Summer.\n\n**Summer → Autumn**\n\nDangers:\n- Bearger, Autumn's Giant, can spawn once the world is over 28 days old.\n- It eats food from the ground and from Chests, Scaled Chests and Ice Boxes. It ignores food in a Salt Box or Magician's Chest.\n- It is hostile if you carry honeyed items after stealing its food three times.\n- Its ground pound and run attacks are dangerous.\n- Summer insulation values stay active until early Autumn.\n\nPrepare:\n- The excerpts give no explicit preparation steps for Autumn itself. They only describe Bearger's behavior and the Winter preparation above.\n\n(Sources: Winter.txt, Seasons.txt, Guides-Getting_Started_Guide.txt, Overheating.txt, Bearger.txt)",
+      "judge_raw": "<check>\n**Fact 1: Mentions preparing for Winter during Autumn, e.g. warm clothing such as a Breezy Vest (from a Koalefant Trunk) or a Puffy Vest**\n\nPart 1 - preparing for Winter during Autumn: \"the wiki says to prepare for Winter during Autumn\" ✓\nPart 2 - warm clothing such as a Breezy Vest (from a Koalefant Trunk) or a Puffy Vest: \"Make warm clothing. One example is hunting a Koalefant while it sleeps at night. Its Trunk plus 8 Silk makes a Breezy Vest. A Winter Koalefant Trunk plus 8 Silk and 2 Beefalo Wool makes a Puffy Vest.\" ✓\nAll parts stated.\n\n**Fact 2: Mentions Winter's dangers: freezing, fewer resources and the Deerclops boss**\n\nPart 1 - freezing: \"Freezing quickly drains health.\" ✓\nPart 2 - fewer resources: \"Winter reduces the resources available to you.\" ✓\nPart 3 - Deerclops boss: \"Deerclops spawns in Winter.\" ✓\nAll parts stated.\n\n**Fact 3: Mentions that Spring's rain makes you wet, risking sanity loss and freezing**\n\nPart 1 - Spring's rain makes you wet: \"Spring's rainfall causes wetness\" ✓\nPart 2 - risking sanity loss: \"which risks Sanity loss\" ✓\nPart 3 - freezing: \"and freezing\" ✓\nAll parts stated.\n\n**Fact 4: Mentions that Summer brings overheating and wildfires**\n\nPart 1 - overheating: \"Summer brings overheating\" ✓\nPart 2 - wildfires: \"and can cause wildfires\" ✓\nAll parts stated.\n\n**Sentence-by-sentence claim check:**\n\n- \"Autumn→Winter (the wiki says to prepare for Winter during Autumn)\" — supported by Winter.txt: \"Players should prepare for it in advance during Autumn.\"\n- \"Freezing quickly drains health.\" — supported by Winter.txt: \"Freezing quickly drops the player's health.\"\n- \"Dusk and Night are colder than Day, and they last longer in Winter.\" — supported by Winter.txt.\n- \"Longer nights drain Sanity. Sanity doesn't fully recharge during the winter day, and hallucinations and Night Hands can follow.\" — supported by Winter.txt.\n- \"Winter reduces the resources available to you.\" — supported by Seasons.txt: \"Winter reduces resources available to the player.\"\n- \"Deerclops spawns in Winter.\" — supported by Getting_Started_Guide.txt.\n- \"Mactusk N' Son also spawn from Walrus Camps, along with 2 Blue Hounds.\" — supported by Getting_Started_Guide.txt.\n- \"Carry a Thermal Stone and always have the means to make a Fire.\" — supported by Winter.txt.\n- \"Make warm clothing. One example is hunting a Koalefant while it sleeps at night.\" — supported by Getting_Started_Guide.txt.\n- \"Its Trunk plus 8 Silk makes a Breezy Vest.\" — supported by Getting_Started_Guide.txt.\n- \"A Winter Koalefant Trunk plus 8 Silk and 2 Beefalo Wool makes a Puffy Vest.\" — supported by Getting_Started_Guide.txt.\n- \"Put on warm clothes on the last day of Autumn so your heat starts higher in Winter.\" — supported by Winter.txt.\n- \"Build a Thermal Measurer to see the season change coming and how cold it is getting.\" — supported by Winter.txt.\n- \"Build 10–20 Drying Racks. They turn Rabbits and Birds into Small Jerky, which restores 10 Sanity each, and Traps plus Drying Racks help with hunger.\" — supported by Winter.txt.\n- \"Store food in an Ice Box. Items that last at least 10 days stay fresh almost all Winter, since spoilage is 25% slower.\" — supported by Winter.txt.\n- \"Spring's rainfall causes wetness, which risks Sanity loss and freezing.\" — supported by Seasons.txt.\n- \"A Giant, the Moose/Goose, spawns in Spring.\" — supported by Seasons.txt.\n- \"Winter insulation values still apply until early Spring. Summer gear such as an Eyebrella does nothing until mid-Spring.\" — supported by Overheating.txt.\n- \"Summer brings overheating and can cause wildfires.\" — supported by Seasons.txt.\n- \"Overheating starts at 65° C and you take damage from 70° C.\" — supported by Overheating.txt.\n- \"Mid-Spring is when Summer insulation values take over. From then on, gear like an Eyebrella works and cold gear like a Beefalo Hat doesn't.\" — supported by Overheating.txt.\n- \"The Antlion is Summer's Giant.\" — supported by Seasons.txt.\n- \"Have overheating gear ready, such as an Eyebrella.\" — supported by Overheating.txt.\n- \"Stay under a Tree, a Great Tree Trunk or an Above-Average Tree Trunk.\" — supported by Overheating.txt.\n- \"Retreat to the Caves.\" — supported by Overheating.txt.\n- \"Use a Siesta Lean-to.\" — supported by Overheating.txt.\n- \"Use a cooled Thermal Stone.\" — supported by Overheating.txt.\n- \"Use a Whirly Fan.\" — supported by Overheating.txt.\n- \"Trees alone aren't enough in mid-Summer.\" — supported by Overheating.txt.\n- \"Bearger, Autumn's Giant, can spawn once the world is over 28 days old.\" — supported by Bearger.txt.\n- \"It eats food from the ground and from Chests, Scaled Chests and Ice Boxes.\" — supported by Bearger.txt.\n- \"It ignores food in a Salt Box or Magician's Chest.\" — supported by Bearger.txt.\n- \"It is hostile if you carry honeyed items after stealing its food three times.\" — supported by Bearger.txt.\n- \"Its ground pound and run attacks are dangerous.\" — supported by Bearger.txt (mentions Ground Pound and Run Attack).\n- \"Summer insulation values stay active until early Autumn.\" — supported by Overheating.txt: \"from mid-Spring to early Autumn, the game prioritizes Summer insulation values.\"\n</check>\n\nFACT 1: FOUND | \"Make warm clothing. One example is hunting a Koalefant while it sleeps at night. Its Trunk plus 8 Silk makes a Breezy Vest. A Winter Koalefant Trunk plus 8 Silk and 2 Beefalo Wool makes a Puffy Vest.\" (and \"the wiki says to prepare for Winter during Autumn\")\nFACT 2: FOUND | \"Freezing quickly drains health.\" / \"Winter reduces the resources available to you.\" / \"Deerclops spawns in Winter.\"\nFACT 3: FOUND | \"Spring's rainfall causes wetness, which risks Sanity loss and freezing.\"\nFACT 4: FOUND | \"Summer brings overheating and can cause wildfires.\"\nUNSUPPORTED: NONE",
+      "judge_error": false,
+      "answer_seconds": 12.7,
+      "searches": [
+        {
+          "queries": [
+            "Spring preparation for Summer",
+            "Summer preparation overheating wildfires prepare for Autumn",
+            "Autumn season preparation Bearger",
+            "Winter end preparing for Spring wetness"
+          ],
+          "failed": false,
+          "new_chunks": [
+            {
+              "file": "Overheating.txt",
+              "section": "Overheating > Survival"
+            },
+            {
+              "file": "Overheating.txt",
+              "section": "Overheating > Don't Starve Together"
+            },
+            {
+              "file": "Overheating.txt",
+              "section": "Overheating"
+            },
+            {
+              "file": "Overheating.txt",
+              "section": "Overheating > Survival > Delaying Overheating"
+            },
+            {
+              "file": "Overheating.txt",
+              "section": "Overheating > Survival > Cooling Down"
+            },
+            {
+              "file": "Bearger.txt",
+              "section": "Bearger"
+            },
+            {
+              "file": "Bearger.txt",
+              "section": "Bearger > Spawn"
+            },
+            {
+              "file": "Bearger.txt",
+              "section": "Bearger > Tips"
+            },
+            {
+              "file": "Bearger.txt",
+              "section": "Bearger > States > Common State"
+            }
+          ]
+        }
+      ],
+      "input_tokens": 11538,
+      "output_tokens": 1553,
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Winter.txt",
+          "section": "Winter"
+        },
+        {
+          "rank": 2,
+          "file": "Seasons.txt",
+          "section": "Seasons > Patterns"
+        },
+        {
+          "rank": 3,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features > Freezing"
+        },
+        {
+          "rank": 4,
+          "file": "Seasons.txt",
+          "section": "Seasons"
+        },
+        {
+          "rank": 5,
+          "file": "Winter.txt",
+          "section": "Winter > Seasonal Features"
+        },
+        {
+          "rank": 6,
+          "file": "Day-Night_Cycle.txt",
+          "section": "Day-Night Cycle > Seasons"
+        },
+        {
+          "rank": 7,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 8,
+          "file": "Seasons.txt",
+          "section": "Seasons > Durations"
+        },
+        {
+          "rank": 9,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Game Screen"
+        },
+        {
+          "rank": 10,
+          "file": "Guides-Getting_Started_Guide.txt",
+          "section": "Guides/Getting Started Guide > Day 1 > Do's"
+        },
+        {
+          "rank": 11,
+          "file": "Overheating.txt",
+          "section": "Overheating > Survival"
+        },
+        {
+          "rank": 12,
+          "file": "Overheating.txt",
+          "section": "Overheating > Don't Starve Together"
+        },
+        {
+          "rank": 13,
+          "file": "Overheating.txt",
+          "section": "Overheating"
+        },
+        {
+          "rank": 14,
+          "file": "Overheating.txt",
+          "section": "Overheating > Survival > Delaying Overheating"
+        },
+        {
+          "rank": 15,
+          "file": "Overheating.txt",
+          "section": "Overheating > Survival > Cooling Down"
+        },
+        {
+          "rank": 16,
+          "file": "Bearger.txt",
+          "section": "Bearger"
+        },
+        {
+          "rank": 17,
+          "file": "Bearger.txt",
+          "section": "Bearger > Spawn"
+        },
+        {
+          "rank": 18,
+          "file": "Bearger.txt",
+          "section": "Bearger > Tips"
+        },
+        {
+          "rank": 19,
+          "file": "Bearger.txt",
+          "section": "Bearger > States > Common State"
+        }
+      ]
+    },
+    {
+      "id": "O4",
+      "question": "What's a good combat setup for fighting Deerclops?",
+      "type": "open-ended",
+      "group": "Open-ended",
+      "is_decline": false,
+      "key_facts": [
+        "Recommends armour and a weapon, e.g. a Log Suit and Spear",
+        "Mentions its cone-shaped area attack (75 damage) and that two hits in a row usually freeze you",
+        "Mentions its strong insanity aura (about -400 sanity per minute in combat), so you need a way to restore sanity",
+        "Mentions it can be frozen with 4 Ice Staff blasts or put to sleep with 4 Sleep Darts",
+        "Mentions it targets and destroys structures, so fight it away from your base"
+      ],
+      "found": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "facts_found": 2,
+      "all_found": false,
+      "unsupported": [],
+      "has_unsupported": false,
+      "answer": "The wiki excerpts don't recommend specific weapons or armor for Deerclops. They do cover its hazards and a few mechanics you can plan around.\n\n**Dangers:**\n- It has 4000 health and walks at speed 3.\n- Each melee hit does 75 damage to players (56.25 for Wigfrid). It attacks every 4 seconds, with range 8, in a 30° cone of roughly 6 tiles.\n- Each hit adds 2 coldness and lowers your temperature by 5, though not below the environment temperature. You generally freeze after 2 consecutive hits.\n- Its appearance drains Sanity quickly when you get close. That's -400/min in combat, or -100/min outside combat. Wortox, Wendy, Wolfgang and Willow have different rates (Wolfgang and Willow take more, at -440/min in combat).\n- It destroys structures and trees. It targets players within 16 tiles and structures within 40.\n- During Winter's Feast it also has a laser attack. This has range 12, deals AoE damage, and can destroy structures and mobs that aren't its target.\n- After a Lunar Rift is activated, its Carcass can be possessed, which spawns a Crystal Deerclops.\n\n**Prepare:**\n- Use the Ice Staff, which freezes it after 4 blasts. Sleep Darts put it to sleep after 4.\n- Stay out of its 8-unit attack range and the cone of its swings, so you don't get frozen by 2 consecutive hits.\n- Plan for the Sanity drain, especially if you play Wolfgang or Willow.\n- Expect it to go for structures first. It targets up to 5 selected structures, and the closest one to the player when it spawns. If you don't attack or approach it, it ignores those structures. Once it has destroyed at least 5 structures and everything within 40 tiles, it becomes Neutral. Walls are only targeted if what it wants is behind them.\n- If you want a second kill in one Winter, a Hostile Flare used on surface land has a 60% chance to spawn one.\n- After the kill, burn the Carcass if a Lunar Rift is active, to avoid a Crystal Deerclops.\n- Loot is 8 Meat, a Deerclops Eyeball and a Sketch for Deerclops Figure. During Winter's Feast it also drops a Red Festive Light and a Deerclops Magnificent Adornment.\n\nThe excerpts don't name specific armor, weapons or food for the fight.\n\n(Source: Deerclops.txt)",
+      "judge_raw": "<check>\nKey fact 1: Recommends armour and a weapon, e.g. a Log Suit and Spear.\n- \"Recommends armour and a weapon\": The answer explicitly states \"The excerpts don't name specific armor, weapons or food for the fight.\" No recommendation is made.\n- MISSING: No armor or weapon recommendation given.\n\nKey fact 2: Mentions its cone-shaped area attack (75 damage) and that two hits in a row usually freeze you.\n- \"cone-shaped area attack\": \"in a 30° cone of roughly 6 tiles\" ✓\n- \"75 damage\": \"Each melee hit does 75 damage to players\" ✓\n- \"two hits in a row usually freeze you\": \"You generally freeze after 2 consecutive hits\" ✓\n- FOUND\n\nKey fact 3: Mentions its strong insanity aura (about -400 sanity per minute in combat), so you need a way to restore sanity.\n- \"strong insanity aura\": \"Its appearance drains Sanity quickly\" ✓\n- \"about -400 sanity per minute in combat\": \"That's -400/min in combat\" ✓\n- \"so you need a way to restore sanity\": \"Plan for the Sanity drain\" — this is vague advice but does not specifically say \"you need a way to restore sanity.\" It's general enough to imply it, but the fact requires explicitly mentioning needing a way to restore sanity. The answer only says \"Plan for the Sanity drain\" without specifying restoration. This is borderline — \"plan for\" implies managing it, but doesn't explicitly say \"restore sanity.\"\n- MISSING: The answer says \"Plan for the Sanity drain\" but does not explicitly say you need a way to restore sanity.\n\nKey fact 4: Mentions it can be frozen with 4 Ice Staff blasts or put to sleep with 4 Sleep Darts.\n- \"frozen with 4 Ice Staff blasts\": \"Use the Ice Staff, which freezes it after 4 blasts\" ✓\n- \"put to sleep with 4 Sleep Darts\": \"Sleep Darts put it to sleep after 4\" ✓\n- FOUND\n\nKey fact 5: Mentions it targets and destroys structures, so fight it away from your base.\n- \"targets and destroys structures\": \"It destroys structures and trees. It targets players within 16 tiles and structures within 40.\" ✓\n- \"fight it away from your base\": The answer does not say to fight it away from your base. It describes the targeting behavior and that it goes for structures first, but never advises fighting it away from your base.\n- MISSING: The answer never recommends fighting it away from your base.\n\nSentence-by-sentence check for unsupported claims:\n- \"It has 4000 health and walks at speed 3.\" — Supported (health: 4000, walking speed: 3).\n- \"Each melee hit does 75 damage to players (56.25 for Wigfrid). It attacks every 4 seconds, with range 8, in a 30° cone of roughly 6 tiles.\" — Supported.\n- \"Each hit adds 2 coldness and lowers your temperature by 5, though not below the environment temperature.\" — Supported.\n- \"You generally freeze after 2 consecutive hits.\" — Supported.\n- \"Its appearance drains Sanity quickly when you get close. That's -400/min in combat, or -100/min outside combat.\" — Supported.\n- \"Wortox, Wendy, Wolfgang and Willow have different rates (Wolfgang and Willow take more, at -440/min in combat).\" — Supported (the doc lists all these characters).\n- \"It destroys structures and trees. It targets players within 16 tiles and structures within 40.\" — Supported.\n- \"During Winter's Feast it also has a laser attack. This has range 12, deals AoE damage, and can destroy structures and mobs that aren't its target.\" — Supported.\n- \"After a Lunar Rift is activated, its Carcass can be possessed, which spawns a Crystal Deerclops.\" — Supported.\n- \"Use the Ice Staff, which freezes it after 4 blasts. Sleep Darts put it to sleep after 4.\" — Supported.\n- \"Stay out of its 8-unit attack range and the cone of its swings, so you don't get frozen by 2 consecutive hits.\" — Supported.\n- \"Plan for the Sanity drain, especially if you play Wolfgang or Willow.\" — The excerpt mentions Wolfgang and Willow have higher drain (-440/min). This is supported.\n- \"Expect it to go for structures first. It targets up to 5 selected structures, and the closest one to the player when it spawns.\" — Supported.\n- \"If you don't attack or approach it, it ignores those structures.\" — Supported (\"if not attacked or approached by the player will ignore them\").\n- \"Once it has destroyed at least 5 structures and everything within 40 tiles, it becomes Neutral.\" — Supported.\n- \"Walls are only targeted if what it wants is behind them.\" — Supported.\n- \"If you want a second kill in one Winter, a Hostile Flare used on surface land has a 60% chance to spawn one.\" — Supported.\n- \"After the kill, burn the Carcass if a Lunar Rift is active, to avoid a Crystal Deerclops.\" — Supported.\n- \"Loot is 8 Meat, a Deerclops Eyeball and a Sketch for Deerclops Figure.\" — Supported.\n- \"During Winter's Feast it also drops a Red Festive Light and a Deerclops Magnificent Adornment.\" — Supported.\n- \"The excerpts don't name specific armor, weapons or food for the fight.\" — Not a claim about the game, just about the excerpts.\n</check>\n\nFACT 1: MISSING | The answer explicitly states no armor or weapon recommendation is made: \"The excerpts don't name specific armor, weapons or food for the fight.\"\nFACT 2: FOUND | \"Each melee hit does 75 damage to players...in a 30° cone of roughly 6 tiles...You generally freeze after 2 consecutive hits.\"\nFACT 3: MISSING | The answer says \"Plan for the Sanity drain\" but never explicitly states you need a way to restore sanity.\nFACT 4: FOUND | \"Use the Ice Staff, which freezes it after 4 blasts. Sleep Darts put it to sleep after 4.\"\nFACT 5: MISSING | The answer describes structure-targeting behavior but never advises fighting Deerclops away from your base.\nUNSUPPORTED: NONE",
+      "judge_error": false,
+      "answer_seconds": 9.2,
+      "searches": [
+        {
+          "queries": [
+            "Deerclops fighting strategy kiting",
+            "best armor and weapons against Deerclops",
+            "Ice Staff Sleep Dart Deerclops"
+          ],
+          "failed": false,
+          "new_chunks": [
+            {
+              "file": "Beefalo.txt",
+              "section": "Beefalo > Tips"
+            },
+            {
+              "file": "Beefalo.txt",
+              "section": "Beefalo > Hunting"
+            },
+            {
+              "file": "Tallbird.txt",
+              "section": "Tallbird > Fighting Strategy"
+            }
+          ]
+        }
+      ],
+      "input_tokens": 7039,
+      "output_tokens": 1049,
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Deerclops.txt",
+          "section": "Deerclops"
+        },
+        {
+          "rank": 2,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > States > Common State"
+        },
+        {
+          "rank": 3,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Actions > Melee Attack"
+        },
+        {
+          "rank": 4,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Behavior"
+        },
+        {
+          "rank": 5,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > After Defeat"
+        },
+        {
+          "rank": 6,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Actions > Laser Attack"
+        },
+        {
+          "rank": 7,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Behavior > Targeting"
+        },
+        {
+          "rank": 8,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > Spawn > Hostile Flare"
+        },
+        {
+          "rank": 9,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > After Defeat > Lunar Rift"
+        },
+        {
+          "rank": 10,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > After Defeat > Winter Feast"
+        },
+        {
+          "rank": 11,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Tips"
+        },
+        {
+          "rank": 12,
+          "file": "Beefalo.txt",
+          "section": "Beefalo > Hunting"
+        },
+        {
+          "rank": 13,
+          "file": "Tallbird.txt",
+          "section": "Tallbird > Fighting Strategy"
+        }
+      ]
+    },
+    {
+      "id": "D1",
+      "question": "How do you summon Toadstool, and what does it drop?",
+      "type": "decline",
+      "group": "Declines",
+      "is_decline": true,
+      "key_facts": [
+        "Says the wiki excerpts don't cover how to summon Toadstool or its drops"
+      ],
+      "found": [
+        true
+      ],
+      "facts_found": 1,
+      "all_found": true,
+      "unsupported": [],
+      "has_unsupported": false,
+      "answer": "The wiki excerpts I retrieved don't cover Toadstool. That includes how to summon it and what it drops, even after a search. I'd rather not guess from memory, so I can't give you reliable details here.\n\n(Source: searched wiki excerpts; none contained a Toadstool document.)",
+      "judge_raw": "<check>\nKey Fact 1: \"The wiki excerpts I retrieved don't cover Toadstool. That includes how to summon it and what it drops\" — this states that the wiki excerpts don't cover how to summon Toadstool or its drops.\n\nSentence-by-sentence check:\n- \"The wiki excerpts I retrieved don't cover Toadstool.\" — This is a claim about the excerpts, not about the game. Supported (the excerpts indeed contain no Toadstool document).\n- \"That includes how to summon it and what it drops, even after a search.\" — Claim about the excerpts, not the game. Supported.\n- \"I'd rather not guess from memory, so I can't give you reliable details here.\" — Not a claim about the game.\n- \"(Source: searched wiki excerpts; none contained a Toadstool document.)\" — Claim about the excerpts. Supported.\n</check>\n\nFACT 1: FOUND | \"The wiki excerpts I retrieved don't cover Toadstool. That includes how to summon it and what it drops\"\nUNSUPPORTED: NONE",
+      "judge_error": false,
+      "answer_seconds": 3.1,
+      "searches": [
+        {
+          "queries": [
+            "Toadstool summon Sporecap",
+            "Toadstool drops loot"
+          ],
+          "failed": false,
+          "new_chunks": [
+            {
+              "file": "Wendy.txt",
+              "section": "Wendy > Skill Tree > Gravestones"
+            },
+            {
+              "file": "Celestial_Champion.txt",
+              "section": "Celestial Champion > Phase 3"
+            },
+            {
+              "file": "Spider.txt",
+              "section": "Spider"
+            },
+            {
+              "file": "Antlion.txt",
+              "section": "Antlion > After Defeat"
+            },
+            {
+              "file": "Winter.txt",
+              "section": "Winter > Don't Starve Together"
+            },
+            {
+              "file": "Deerclops.txt",
+              "section": "Deerclops > After Defeat > Winter Feast"
+            }
+          ]
+        }
+      ],
+      "input_tokens": 13751,
+      "output_tokens": 191,
+      "retrieved": [
+        {
+          "rank": 1,
+          "file": "Tentacle.txt",
+          "section": "Tentacle"
+        },
+        {
+          "rank": 2,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom > Tips"
+        },
+        {
+          "rank": 3,
+          "file": "Wigfrid.txt",
+          "section": "Wigfrid > Tips"
+        },
+        {
+          "rank": 4,
+          "file": "Nightmare_Fuel.txt",
+          "section": "Nightmare Fuel > Gathering > Drop table"
+        },
+        {
+          "rank": 5,
+          "file": "Tallbird.txt",
+          "section": "Tallbird"
+        },
+        {
+          "rank": 6,
+          "file": "Moose-Goose.txt",
+          "section": "Moose/Goose > After Defeat > Winter Feast"
+        },
+        {
+          "rank": 7,
+          "file": "Wendy.txt",
+          "section": "Wendy"
+        },
+        {
+          "rank": 8,
+          "file": "Pig_King.txt",
+          "section": "Pig King > Hallowed Nights"
+        },
+        {
+          "rank": 9,
+          "file": "Bee_Queen.txt",
+          "section": "Bee Queen > Strategy"
+        },
+        {
+          "rank": 10,
+          "file": "Wickerbottom.txt",
+          "section": "Wickerbottom > Tips"
+        },
+        {
+          "rank": 11,
+          "file": "Wendy.txt",
+          "section": "Wendy > Skill Tree > Gravestones"
+        },
+        {
+          "rank": 12,
+          "file": "Celestial_Champion.txt",
+          "section": "Celestial Champion > Phase 3"
+        },
+        {
+          "rank": 13,
+          "file": "Spider.txt",
+          "section": "Spider"
+        },
+        {
+          "rank": 14,
+          "file": "Antlion.txt",
+          "section": "Antlion > After Defeat"
+        },
+        {
+          "rank": 15,
+          "file": "Winter.txt",
+          "section": "Winter > Don't Starve Together"
+        },
+        {
+          "rank": 16,
+          "file": "Deerclops.txt",
+          "section": "Deerclops > After Defeat > Winter Feast"
+        }
+      ]
+    }
+  ]
+}

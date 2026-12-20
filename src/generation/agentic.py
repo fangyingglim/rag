@@ -78,13 +78,17 @@ using the wiki excerpts in <retrieved_documents> and any you find with search_wi
 4. For advice, strategy or preparation questions, for each part, first name the relevant hazards, bosses and mechanics from the excerpts,
   even when the excerpts also give preparation steps, then state what practical preparation follows from them.
 5. Always end your answer by citing the source document name in parentheses, e.g. (Source: Wigfrid.txt).
-6. If you have searched and the excerpts still do not contain the answer, say clearly that the information is not available in the provided wiki excerpts.
+  If you found nothing that answers the question, leave the source out.
+6. If you have searched and the excerpts still do not contain the answer, say clearly that you couldn't find it in the saved wiki pages.
 7. Do not make up an answer. Don't add reasons, items or details from your own knowledge of the game, even if you're sure they're true. 
   If the excerpts give no reason, state the point without one.
 8. For advice, strategy or preparation questions, write each part as two short lists:
   "Dangers:" (the hazards, bosses and mechanics from the excerpts) and "Prepare:" (what to do about them).
 9. Being concise means no repetition, not leaving things out. When an excerpt lists several relevant hazards, items or steps,
   include all of them. When it says what something is for or why it works, include that too.
+10. Write for a reader who sees only your answer. Start with the answer itself, not with whether the excerpts
+  covered it or whether you searched. Never write "excerpts" or mention searching.
+  If something is missing, say you couldn't find it in the saved wiki pages.
 </instructions>"""
 
 

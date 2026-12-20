@@ -80,3 +80,23 @@ fastapi dev api.py
 
 Open http://127.0.0.1:8000/docs to try it. `POST /ask` takes a question and returns the agentic answer, its sources and the searches Claude made. `GET /health` checks the API is running.
 
+# How to run the web page
+
+Needs Node. Install the packages once, and build the page again after you change it:
+
+```bash
+cd rag/frontend
+npm install
+npm run build # makes the files in dist/, which FastAPI serves on the same port as the API (8000)
+```
+
+Then run the API as above and open http://127.0.0.1:8000.
+
+## While editing the page (two servers)
+To see changes as you save them, keep the API running and start the page in a second terminal, then open http://localhost:5173:
+
+```bash
+cd rag/frontend
+npm run dev # Vite serves the page on 5173 and passes /ask to the API on 8000
+```
+

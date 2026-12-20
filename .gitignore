@@ -31,3 +31,7 @@ rag.md
 
 # raw wiki API responses (~400 KB a page; rebuild with fetch_dst_wiki.py --refresh)
 src/dst_corpus/raw/
+
+# frontend packages and build output (npm install, npm run build)
+frontend/node_modules/
+frontend/dist/

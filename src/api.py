@@ -2,7 +2,8 @@ import time
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel, Field
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel, ConfigDict, Field
 from voyageai.error import VoyageError
 
 from generation.agentic import agentic_answer
@@ -12,9 +13,11 @@ from core.logger import Logger
 
 logger = Logger()
 app = FastAPI(title="Don't Starve Together wiki RAG")
+FRONTEND = Path(__file__).parent.parent / "frontend" / "dist"   # the web page, made by `npm run build` in frontend/
 
 
 class Question(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True)   # trim first, so a question of only spaces is rejected
     question: str = Field(min_length=1, max_length=500)   # a limit on length also limits the cost of one request
 
 
@@ -51,7 +54,7 @@ def health():
 @app.post("/ask", response_model=Answer)
 def ask(body: Question):   # agentic search
     start = time.perf_counter()
-    question = body.question.strip()
+    question = body.question
 
     try:
         question_vector = embed_question(question)
@@ -78,3 +81,8 @@ def ask(body: Question):   # agentic search
         output_tokens=result["output_tokens"],
         seconds=round(time.perf_counter() - start, 1),
     )
+
+
+# Last, because "/" matches every address: /ask, /health and /docs have to be checked first.
+if FRONTEND.exists():   # the API still works on its own before the page is built
+    app.mount("/", StaticFiles(directory=FRONTEND, html=True))

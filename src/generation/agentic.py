@@ -2,8 +2,8 @@
 Agentic RAG: Claude gets the first search results plus a search tool, and decides whether to answer or search again.
 Our code runs the searches, sends the new chunks back, and Claude writes the final answer.
 
-    python agentic.py                    # chat
-    python agentic.py "your question"    # one question
+    python -m generation.agentic                    # chat, from src/
+    python -m generation.agentic "your question"    # one question
 """
 import sys
 from pathlib import Path
@@ -11,10 +11,10 @@ from pathlib import Path
 from voyageai.error import VoyageError
 from anthropic.types import Message
 
-from ask import hybrid_search
-from client import send
-from embeddings import embed_question, embed_questions
-from logger import Logger
+from retrieval.search import hybrid_search
+from core.client import send
+from core.embeddings import embed_question, embed_questions
+from core.logger import Logger
 
 logger = Logger()
 
@@ -60,7 +60,7 @@ def add_assistant_message(messages, message): #something Claude generated
     messages.append(assistant_message)
 
 
-# GENERATION_PROMPT from ask.py, with its "say it isn't covered" rules changed to "search for it first".
+# GENERATION_PROMPT from generation/ask.py, with its "say it isn't covered" rules changed to "search for it first".
 # Written out in full: when a search rule was only added after the normal prompt, Claude answered without searching.
 AGENTIC_PROMPT = """You are a helpful assistant answering questions about the game Don't Starve Together,
 using the wiki excerpts in <retrieved_documents> and any you find with search_wiki. Answer using ONLY those excerpts. Be concise and direct.
@@ -130,7 +130,7 @@ def run_tools(response, rows: list[tuple], searches: list[dict]) -> list[dict]:
         if block.type != "tool_use":
             continue # if tool not called, move to next iteration
         
-        queries = block.input["queries"] # list of strings which are the questions claude wants to run to find the chunks
+        queries = block.input["queries"] # list of strings which are the questions claude wants to run to find the chunks e.g. ["Cooked Meat sanity restored", "Wigfrid can eat Meat food type"]
         
         try:
             new_rows = find_new_chunks(queries, rows)

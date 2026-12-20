@@ -10,3 +10,4 @@ streamlit
 pandas
 bm25s
 PyStemmer
+fastapi[standard]

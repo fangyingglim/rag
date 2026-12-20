@@ -5,12 +5,13 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-from agentic import agentic_answer, AGENTIC_MODEL, AGENTIC_PROMPT
-from ask import hybrid_search, generate_answer, GENERATION_PROMPT
-from client import chat, CLAUDE_MODEL
+from generation.agentic import agentic_answer, AGENTIC_MODEL, AGENTIC_PROMPT
+from generation.ask import generate_answer, GENERATION_PROMPT
+from retrieval.search import hybrid_search
+from core.client import chat, CLAUDE_MODEL
 from eval.question_cache import get_question_vectors
 from eval.retrieval_eval import load_questions
-from logger import Logger
+from core.logger import Logger
 
 logger = Logger()
 TOP_K = 10   # chunks passed to the model, same as the retrieval eval

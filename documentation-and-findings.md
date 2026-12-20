@@ -123,7 +123,7 @@ Every version is in `src/judge_prompt_history.md`.
 
 **The problem:** five questions kept failing because the one search missed a chunk they needed. For example, to say where Beefalo Treats ingredients come from, you first have to read the recipe to know what they are. One search can't do that.
 
-**The change:** Claude can now search again before it answers. This is in `src/agentic.py`:
+**The change:** Claude can now search again before it answers. This is in `src/generation/agentic.py`:
 
 1. The normal hybrid search runs first, and Claude gets the 10 chunks.
 2. If a fact is missing, Claude calls our `search_wiki` tool with up to 3 searches. If nothing is missing, it answers straight away.

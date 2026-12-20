@@ -1,8 +1,8 @@
 import json
 from pathlib import Path
 import numpy as np
-from embeddings import embed_questions, DEFAULT_VOYAGE_MODEL
-from logger import Logger
+from core.embeddings import embed_questions, DEFAULT_VOYAGE_MODEL
+from core.logger import Logger
 
 logger = Logger()
 CACHE_EMBEDDED_QUESTIONS_FILE = Path("eval/cached_embedded_questions.json")

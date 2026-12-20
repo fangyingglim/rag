@@ -1,7 +1,7 @@
 from dotenv import load_dotenv
 import anthropic
 import os
-from logger import Logger
+from core.logger import Logger
 
 load_dotenv()
 logger = Logger()

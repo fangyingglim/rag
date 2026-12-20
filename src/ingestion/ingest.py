@@ -3,8 +3,8 @@ from pathlib import Path
 import psycopg # python to talk to postgres
 from pgvector.psycopg import register_vector # translator
 from dotenv import load_dotenv
-from embeddings import chunk_by_section, embed_chunks
-from logger import Logger
+from core.embeddings import chunk_by_section, embed_chunks
+from core.logger import Logger
 
 load_dotenv()
 CORPUS_FOLDER = Path("./dst_corpus/docs")

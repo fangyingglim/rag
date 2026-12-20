@@ -2,10 +2,10 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from ask import hybrid_search
+from retrieval.search import hybrid_search
 from eval.question_cache import get_question_vectors
 from eval.metrics import precision_at_k, recall_at_k, reciprocal_rank, average_precision, mean
-from logger import Logger
+from core.logger import Logger
 # from eval.decompose import decompose
 
 logger = Logger()
@@ -169,7 +169,7 @@ def retrieve_k_chunks_and_score(questions: list[dict], question_to_vector: dict)
     """ 
     results = []
     for q in questions:
-        # one hybrid search (vector + BM25 keyword, see ask.hybrid_search) on the whole question.
+        # one hybrid search (vector + BM25 keyword, see retrieval/search.py) on the whole question.
         # Replaced query decomposition + round-robin on 2026-12-05: one hybrid query matched or beat it
         # (hit@1 0.822 vs 0.800, MRR 0.897 vs 0.888) without the extra LLM call or sub-query drift.
         rows = hybrid_search(q["question"], question_to_vector[q["question"]], top_k=10)

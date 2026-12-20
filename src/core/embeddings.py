@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from numpy.typing import NDArray
 from dotenv import load_dotenv
-from logger import Logger
+from core.logger import Logger
 
 load_dotenv()
 DEFAULT_VOYAGE_MODEL = "voyage-3-large"

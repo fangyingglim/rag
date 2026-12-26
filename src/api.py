@@ -1,11 +1,12 @@
 import time
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 from voyageai.error import VoyageError
 
+from limits import check_daily_limit, check_visitor
 from generation.agentic import agentic_answer
 from retrieval.search import hybrid_search
 from core.embeddings import embed_question
@@ -52,7 +53,9 @@ def health():
 
 
 @app.post("/ask", response_model=Answer)
-def ask(body: Question):   # agentic search
+def ask(body: Question, request: Request):   # agentic search
+    ip = request.client.host
+    check_visitor(ip)   # first, so a blocked visitor uses nothing
     start = time.perf_counter()
     question = body.question
 
@@ -66,6 +69,7 @@ def ask(body: Question):   # agentic search
     if not rows:
         raise HTTPException(status_code=503, detail="No documents found in the database.")
 
+    check_daily_limit()   # right before Claude, so a failed search doesn't use up one of today's questions
     result = agentic_answer(question, rows)
     if not result["answer"]:
         raise HTTPException(status_code=502, detail="Claude returned an empty answer. Try again.")
